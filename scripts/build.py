@@ -62,9 +62,9 @@ def home():
 <li>Calendario de fechas ocupadas: deja de contestar "¿tienen el 14?" mil veces.</li>
 <li>Panel para actualizar fotos, paquetes y fechas tú mismo.</li>
 <li>Los clientes te llegan directo a tu WhatsApp. Cero comisiones.</li></ul></div>
-<div class="precio"><span class="tag">PRECIO FUNDADOR</span>
-<div class="monto">{"$500"}<small> MXN / año</small></div><p>Menos de $42 al mes. Con una sola fecha que te llegue, ya se pagó.</p>
-<a class="btn blanco" data-ventas target="_blank" rel="noopener">Activar mi salón →</a></div>
+<div class="precio"><span class="tag">PARA SALONES</span>
+<div class="monto" style="font-size:clamp(2.4rem,4.5vw,3.4rem)">Activa tu perfil</div><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p>
+<a class="btn blanco" data-ventas target="_blank" rel="noopener">Quiero más información →</a></div>
 </div></section>
 <button class="milista" aria-label="Mi lista"><span>Mi lista</span><b>0</b></button>
 <script>window.SALONES={datos};</script>
@@ -109,7 +109,7 @@ def perfil(s):
 <div class="bloque resenas"><div class="g"><div class="logoG">G</div><div><h2 style="margin:0">Reseñas</h2><p>Lee lo que dicen quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Ver reseñas en Google →</a></div>
 
-<div class="dueno-banner"><div><h3>¿Este es tu salón?</h3><p>Sube tus fotos, paquetes y fechas ocupadas. Activa tu perfil por {"$500"} al año.</p></div>
+<div class="dueno-banner"><div><h3>¿Este es tu salón?</h3><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p></div>
 <a class="btn rosa" data-ventas target="_blank" rel="noopener">Activar perfil →</a></div>
 </div>
 

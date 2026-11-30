@@ -1,8 +1,7 @@
 /* EnQentra — lógica del sitio */
 const ENQ = {
   // WhatsApp del equipo de ventas (formato 52 + 10 dígitos). Vacío = el usuario elige contacto.
-  waVentas: '',
-  precio: '$500'
+  waVentas: ''
 };
 
 const PALETAS = [
