@@ -97,7 +97,7 @@ def perfil(s):
 
 <div class="wrap p-cuerpo"><div>
 <div class="bloque"><h2>Sobre el lugar</h2>
-<p>{e(s["nombre"])} es un {e(s["tipo"].lower())} en {e(s["zona"])}, Oaxaca, para {e(evs.lower())}. Elige tu fecha en el calendario y pregunta directo al lugar por WhatsApp por precios, paquetes y capacidad.</p></div>
+<p>{e(s["nombre"])} es un {e(s["tipo"].lower())} en {e(s["zona"])}, Oaxaca, para {e(evs.lower().replace("xv años","XV años"))}. Elige tu fecha en el calendario y pregunta directo al lugar por WhatsApp por precios, paquetes y capacidad.</p></div>
 
 <div class="bloque"><h2>Fotos</h2>
 <div class="galeria"><div><span>Las fotos de este lugar<br>llegan cuando el salón active su perfil</span></div><div></div><div></div><div></div><div></div></div></div>
@@ -130,7 +130,7 @@ def perfil(s):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {FOOT}"""
     titulo = f'{s["nombre"]} · {s["tipo"]} en {s["zona"]}, Oaxaca | EnQentra'
-    desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs.lower()}. Revisa ubicación y pregunta por tu fecha.'
+    desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs.lower().replace("xv años","XV años")}. Revisa ubicación y pregunta por tu fecha.'
     return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/') + cuerpo
 
 def main():
