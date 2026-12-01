@@ -117,6 +117,8 @@ try{const r=await fetch('/api/auth',{method:'POST',headers:H}); if(!r.ok) return
 const base=await fetch('/d/'+slug+'.json').then(r=>r.json());
 const extra=await fetch('/api/s/'+slug,{cache:'no-store'}).then(r=>r.json()).catch(()=>null);
 const D=Object.assign({fotos:[],recientes:[],ocupadas:[],descripcion:'',cap:null,desde:null,facebook:'',instagram:''},base,extra||{});
+for(const k of ['fotos','recientes','ocupadas']) if(!Array.isArray(D[k])) D[k]=[];
+for(const k of ['descripcion','facebook','instagram']) if(D[k]==null) D[k]='';
 $('#nombre').textContent=D.nombre||base.nombre; $('#ver').href='/'+slug+'/'; document.title='Panel · '+base.nombre;
 
 let sucio=false; const est=$('#estado'), gu=$('#guardar');
