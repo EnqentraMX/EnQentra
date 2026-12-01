@@ -1,5 +1,53 @@
 [
  {
+  "slug": "salon-los-magueyes",
+  "nombre": "Salón Los Magueyes",
+  "tipo": "Salón y jardín",
+  "zona": "San Jacinto Amilpas",
+  "direccion": "Camino Real s/n, Col. La República, San Jacinto Amilpas, Oax. C.P. 68285",
+  "mapa_q": "Camino Real, Colonia La República, San Jacinto Amilpas, Oaxaca 68285",
+  "tel": "+52 951 257 1015",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100089348062687",
+  "eventos": [
+   "Bodas",
+   "Infantiles",
+   "Cumpleaños",
+   "Baby shower",
+   "Posadas"
+  ],
+  "lema": "El lugar ideal para tus celebraciones",
+  "descripcion": "Agradable espacio para todo tipo de eventos, con amplias y cómodas instalaciones en un ambiente tranquilo, fresco y rodeado de naturaleza. Puedes realizar ceremonia civil, ceremonia religiosa y recepción de boda, además de fiestas infantiles, baby shower, cumpleaños y reuniones familiares. Incluye mobiliario básico para 50 personas, baños con insumos, área de barra para cocina y amplio estacionamiento. Promoción de fiestas de fin de año: renta de instalaciones desde $2,500 para 30 personas.",
+  "datos": [
+   [
+    "usuarios",
+    "Mobiliario para 50 personas"
+   ],
+   [
+    "ruta",
+    "Amplio estacionamiento"
+   ],
+   [
+    "bodas",
+    "Ceremonia civil, religiosa y recepción"
+   ],
+   [
+    "todos",
+    "Barra para cocina y baños con insumos"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-los-magueyes/f1.webp",
+   "/img/salon-los-magueyes/f2.webp",
+   "/img/salon-los-magueyes/f3.webp",
+   "/img/salon-los-magueyes/f4.webp",
+   "/img/salon-los-magueyes/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-palmeras",
   "nombre": "Jardín Palmeras",
   "tipo": "Jardín con alberca",
