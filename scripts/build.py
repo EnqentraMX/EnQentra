@@ -8,6 +8,8 @@ SALONES = json.loads((RAIZ / "data" / "salones.json").read_text(encoding="utf-8"
 DEMO = json.loads((RAIZ / "data" / "demo.json").read_text(encoding="utf-8"))
 DOMINIO = "https://enqentramx.com"
 WA_VENTAS = "529511836468"  # mismo WhatsApp que LicLink
+import hashlib
+VER = hashlib.md5((RAIZ / "data" / "salones.json").read_bytes()).hexdigest()[:8]
 e = html.escape
 
 # ---------- íconos (línea 24px) ----------
@@ -48,18 +50,18 @@ EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda":
 
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}
-<meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta name="theme-color" content="#120B24">
+<meta property="og:type" content="website"><meta property="og:site_name" content="EnQentra"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta name="theme-color" content="#120B24">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23FF2E7E'/><text x='50' y='70' text-anchor='middle' font-size='62' font-weight='800' fill='white' font-family='sans-serif'>Q</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=3"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=4"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra<small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>"""
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra</a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=3"></script></body></html>""" % WA_VENTAS
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=4"></script></body></html>""" % WA_VENTAS
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -107,7 +109,7 @@ def home():
 {FOOT}"""
     titulo = "EnQentra · Salones de eventos en Oaxaca: posadas, bodas, XV años, infantiles"
     desc = "Encuentra salones, jardines y quintas para tu posada o evento en Oaxaca. Elige fecha y pregunta directo por WhatsApp."
-    return HEAD.format(titulo=e(titulo), desc=e(desc), url=DOMINIO + "/", extra="") + cuerpo
+    return HEAD.format(titulo=e(titulo), desc=e(desc), url=DOMINIO + "/", extra="", og=DOMINIO + "/compartir.jpg?v=" + VER) + cuerpo
 
 def lista(evs):
     evs = [x.lower().replace("xv años", "XV años") for x in evs]
@@ -138,7 +140,7 @@ def perfil(s, todos):
     if activo:
         f = s["fotos"]
         galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("camara","ic mini")}{len(f)} fotos</span></div>
-<div class="galeria foto">{"".join(f'<a href="{e(u)}" target="_blank" rel="noopener"><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}" loading="lazy"></a>' for i,u in enumerate(f[:5]))}</div></div>'''
+<div class="galeria foto">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}" loading="lazy"></a>' for i,u in enumerate(f[:5]))}</div></div>'''
         datos = "".join(f'<div>{ic(i)}<span>{e(t)}</span></div>' for i, t in s.get("datos", []))
         sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
         rec = "".join(f'''<article class="evento"><img src="{e(r["foto"])}" alt="{e(r["tipo"])} en {e(s["nombre"])}" loading="lazy">
@@ -200,7 +202,7 @@ def perfil(s, todos):
     titulo = f'{s["nombre"]} · {s["tipo"]} en {s["zona"]}, Oaxaca | EnQentra'
     desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs}. Revisa ubicación y pregunta por tu fecha.'
     extra = '<meta name="robots" content="noindex,nofollow">' if s.get("demo") else ""
-    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/', extra=extra) + cuerpo
+    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/', extra=extra, og=f'{DOMINIO}/{s["slug"]}/compartir.jpg?v=' + VER) + cuerpo
 
 def main():
     # Posadas: los lugares para adultos también reciben posadas

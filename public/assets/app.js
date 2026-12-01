@@ -156,7 +156,32 @@ function iniciaPerfil(){
     f.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);p2()};}
 }
 
+/* Visor de fotos flotante */
+function visor(){
+  const fotos=[...document.querySelectorAll('[data-lb]')]; if(!fotos.length) return;
+  const urls=fotos.map(a=>a.getAttribute('href'));
+  const el=document.createElement('div'); el.className='visor'; el.setAttribute('role','dialog'); el.setAttribute('aria-modal','true');
+  el.innerHTML=`<button class="v-cerrar" aria-label="Cerrar">✕</button><button class="v-prev" aria-label="Anterior">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure><button class="v-next" aria-label="Siguiente">›</button>`;
+  document.body.appendChild(el);
+  const img=el.querySelector('img'), cap=el.querySelector('figcaption'); let i=0, x0=null;
+  const muestra=n=>{i=(n+urls.length)%urls.length; img.classList.remove('ok'); img.src=urls[i]; cap.textContent=`${i+1} / ${urls.length}`;};
+  img.onload=()=>img.classList.add('ok');
+  const abre=n=>{muestra(n); el.classList.add('ver'); document.documentElement.style.overflow='hidden';};
+  const cierra=()=>{el.classList.remove('ver'); document.documentElement.style.overflow='';};
+  fotos.forEach((a,n)=>a.addEventListener('click',ev=>{ev.preventDefault(); abre(n);}));
+  el.querySelector('.v-cerrar').onclick=cierra;
+  el.querySelector('.v-prev').onclick=ev=>{ev.stopPropagation(); muestra(i-1)};
+  el.querySelector('.v-next').onclick=ev=>{ev.stopPropagation(); muestra(i+1)};
+  el.addEventListener('click',ev=>{if(ev.target===el||ev.target.tagName==='FIGURE') cierra();});
+  document.addEventListener('keydown',ev=>{if(!el.classList.contains('ver')) return; if(ev.key==='Escape') cierra(); if(ev.key==='ArrowLeft') muestra(i-1); if(ev.key==='ArrowRight') muestra(i+1);});
+  el.addEventListener('touchstart',ev=>{x0=ev.touches[0].clientX},{passive:true});
+  el.addEventListener('touchend',ev=>{if(x0===null) return; const dx=ev.changedTouches[0].clientX-x0; if(Math.abs(dx)>50) muestra(i+(dx<0?1:-1)); x0=null;});
+  if(urls.length<2) el.classList.add('una');
+}
+
 document.addEventListener('DOMContentLoaded',()=>{
+  visor();
   document.querySelectorAll('.navidad').forEach(navidad);
   document.querySelectorAll('.luces').forEach(luces);
   if(document.body.dataset.pagina==='home') iniciaHome();
