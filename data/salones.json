@@ -1,5 +1,52 @@
 [
  {
+  "slug": "el-saloncito",
+  "nombre": "El Saloncito",
+  "tipo": "Salón con área techada",
+  "zona": "Santa María Atzompa",
+  "direccion": "Av. Forestal #103, Col. Forestal, Santa María Atzompa, Oax. C.P. 71220",
+  "mapa_q": "Avenida Forestal 103, Colonia Forestal, Santa María Atzompa, Oaxaca 71220",
+  "tel": "+52 951 335 4336",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61589436224469",
+  "eventos": [
+   "Cumpleaños",
+   "Bautizos",
+   "Graduaciones",
+   "Reuniones familiares"
+  ],
+  "lema": "¡Tu mejor opción!",
+  "descripcion": "¿Buscas un lugar para celebrar algún evento especial y convivir con la familia y amigos? Ahora contamos con un espacio más amplio: terreno de 28 x 8.50 metros con área techada de 8.50 x 12 metros, con espacio amplio para colocar mesas, sillas y decoración a tu gusto. Pregunta por disponibilidad y aparta tu fecha. También puedes llamar al 951 305 0226.",
+  "datos": [
+   [
+    "chispa",
+    "Terreno de 28 x 8.50 m"
+   ],
+   [
+    "todos",
+    "Área techada de 8.50 x 12 m"
+   ],
+   [
+    "usuarios",
+    "Decoración a tu gusto"
+   ],
+   [
+    "tel",
+    "Tel. alterno 951 305 0226"
+   ]
+  ],
+  "fotos": [
+   "/img/el-saloncito/f1.webp",
+   "/img/el-saloncito/f2.webp",
+   "/img/el-saloncito/f3.webp",
+   "/img/el-saloncito/f4.webp",
+   "/img/el-saloncito/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-casari",
   "nombre": "Salón Casari",
   "tipo": "Salón de eventos",
