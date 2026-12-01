@@ -11,22 +11,22 @@ e = H.escape
 MARCA = (RAIZ / "public" / "assets" / "marca.svg").read_text(encoding="utf-8")
 
 CSS = f"""
-@font-face{{font-family:B;font-weight:800;src:url('file://{F}/bricolage-grotesque-latin-800-normal.woff2')}}
-@font-face{{font-family:B;font-weight:600;src:url('file://{F}/bricolage-grotesque-latin-600-normal.woff2')}}
-@font-face{{font-family:D;font-weight:500;src:url('file://{F}/dm-sans-latin-500-normal.woff2')}}
-@font-face{{font-family:D;font-weight:700;src:url('file://{F}/dm-sans-latin-700-normal.woff2')}}
+@font-face{{font-family:B;font-weight:800;src:url('file://{F}/instrument-serif-latin-400-normal.woff2')}}
+@font-face{{font-family:B;font-weight:600;src:url('file://{F}/instrument-serif-latin-400-normal.woff2')}}
+@font-face{{font-family:D;font-weight:500;src:url('file://{F}/manrope-latin-500-normal.woff2')}}
+@font-face{{font-family:D;font-weight:700;src:url('file://{F}/manrope-latin-700-normal.woff2')}}
 *{{margin:0;padding:0;box-sizing:border-box}}
-body{{width:1200px;height:630px;overflow:hidden;font-family:D;color:#FFF6EA;
- background:radial-gradient(700px 400px at 0% 100%,rgba(255,46,126,.35),transparent 60%),radial-gradient(700px 500px at 60% 120%,rgba(123,59,245,.45),transparent 60%),#120B24;
+body{{width:1200px;height:630px;overflow:hidden;font-family:D;color:#F3EBDF;
+ background:radial-gradient(700px 400px at 0% 100%,rgba(181,83,44,.35),transparent 60%),radial-gradient(700px 500px at 60% 120%,rgba(122,62,42,.45),transparent 60%),#1E1512;
  display:flex;gap:44px;padding:46px 46px 46px 60px;position:relative}}
 .izq{{flex:1;display:flex;flex-direction:column;min-width:0}}
 .marca{{display:flex;align-items:center;gap:14px}}
 .logo{{display:flex;align-items:center;gap:12px}}
-.logo svg{{width:52px;height:52px;filter:drop-shadow(0 6px 14px rgba(255,46,126,.45))}}
-.wm{{font-family:B;font-weight:800;font-size:42px;letter-spacing:-2px;color:#fff;line-height:1}}
-.wm b{{background:linear-gradient(135deg,#FF2E7E,#B04BFF);-webkit-background-clip:text;background-clip:text;color:transparent}}
-.tag{{background:#FFB21A;color:#120B24;font-weight:700;font-size:20px;letter-spacing:1.5px;padding:10px 16px;border-radius:99px}}
-h1{{font-family:B;font-weight:800;font-size:{{fs}}px;line-height:.95;letter-spacing:-2.5px;margin-top:30px;color:#fff}}
+.logo svg{{width:52px;height:52px;filter:drop-shadow(0 6px 14px rgba(181,83,44,.45))}}
+.wm{{font-family:D;font-weight:700;font-size:42px;letter-spacing:-2px;color:#fff;line-height:1}}
+.wm b{{color:#E8A23B}}
+.tag{{background:#E8A23B;color:#1E1512;font-weight:700;font-size:20px;letter-spacing:1.5px;padding:10px 16px;border-radius:99px}}
+h1{{font-family:B;font-weight:400;font-size:{{fs}}px;line-height:.95;letter-spacing:-1px;margin-top:30px;color:#fff}}
 .sub{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:29px;margin-top:14px;opacity:.85;font-weight:500}}
 .chips{{display:flex;flex-wrap:wrap;gap:10px;max-height:58px;overflow:hidden;flex:none;margin-top:24px}}
 .chips span{{border:1.5px solid rgba(255,255,255,.3);padding:10px 20px;border-radius:99px;font-size:25px;font-weight:700}}
@@ -34,12 +34,12 @@ h1{{font-family:B;font-weight:800;font-size:{{fs}}px;line-height:.95;letter-spac
 .pie{{display:flex;gap:22px;white-space:nowrap;margin-top:18px;font-size:28px;font-weight:700;opacity:.95;align-items:center}}
 .pie svg{{width:30px;height:30px;vertical-align:-5px;margin-right:6px}}
 .der{{width:430px;flex:none;position:relative}}
-.foto{{width:100%;height:100%;border-radius:30px;overflow:hidden;border:4px solid #FFB21A;box-shadow:0 30px 60px rgba(0,0,0,.5)}}
+.foto{{width:100%;height:100%;border-radius:30px;overflow:hidden;border:4px solid #E8A23B;box-shadow:0 30px 60px rgba(0,0,0,.5)}}
 .foto img,.foto svg{{width:100%;height:100%;object-fit:cover;display:block}}
 .slogo{{position:absolute;left:-30px;bottom:30px;width:120px;height:120px;border-radius:50%;background:#fff;padding:5px;object-fit:contain;box-shadow:0 14px 30px rgba(0,0,0,.45)}}
 """
 WA = '<svg viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M4 20.5l1.4-4.2A8.3 8.3 0 1 1 8.4 19z"/></svg>'
-PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="#FF2E7E" stroke-width="2"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg>'
+PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="#B5532C" stroke-width="2"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg>'
 
 def tel_bonito(t):
     d = "".join(c for c in t if c.isdigit())[-10:]
@@ -54,7 +54,7 @@ def pagina_salon(s):
     else:
         der = f'<div class="foto" id="gen"></div>'
     logo = f'<img class="slogo" src="file://{PUB}{s["logo"]}">' if s.get("logo") else ""
-    n = s["nombre"]; fs = 104 if len(n) <= 16 else 86 if len(n) <= 24 else 70
+    n = s["nombre"]; fs = 116 if len(n) <= 16 else 96 if len(n) <= 24 else 78
     evs = [x for x in s["eventos"] if x != "Posadas"][:3]
     cap = next((t for i, t in s.get("datos", []) if i == "usuarios"), "")
     sub = " · ".join(x for x in [s["tipo"], cap] if x)

@@ -90,7 +90,8 @@
   ],
   "logo": "/img/salon-terracota/logo.webp",
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 200
  },
  {
   "slug": "jardin-de-ale",
@@ -136,7 +137,8 @@
    "/img/jardin-de-ale/f4.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "desde": 6500
  },
  {
   "slug": "salon-jardin-tlalixtac",
@@ -184,7 +186,9 @@
    "/img/salon-jardin-tlalixtac/f5.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 150,
+  "desde": 8500
  },
  {
   "slug": "el-saloncito",
@@ -282,7 +286,9 @@
    "/img/salon-casari/f4.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 100,
+  "desde": 3500
  },
  {
   "slug": "makami",
@@ -332,7 +338,8 @@
    "/img/makami/f5.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 60
  },
  {
   "slug": "quinta-las-gaviotas",
@@ -425,7 +432,9 @@
    "/img/salon-los-magueyes/f5.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 50,
+  "desde": 2500
  },
  {
   "slug": "jardin-palmeras",
@@ -476,7 +485,9 @@
   ],
   "logo": "/img/jardin-palmeras/logo.webp",
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 60,
+  "desde": 2500
  },
  {
   "slug": "los-rios-salon",
@@ -520,7 +531,8 @@
    "/img/los-rios-salon/f5.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "cap": 120
  },
  {
   "slug": "el-recreo-jardin",
@@ -615,7 +627,8 @@
    "/img/ensamble/f3.webp",
    "/img/ensamble/f4.webp",
    "/img/ensamble/f5.webp"
-  ]
+  ],
+  "cap": 150
  },
  {
   "slug": "cardenal-oaxaca",

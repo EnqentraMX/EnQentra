@@ -1,9 +1,8 @@
 /* EnQentra — lógica del sitio */
 const WA_VENTAS = window.ENQ_WA || '529511836468';
 const PALETAS = [
-  ['#FF2E7E','#7B3BF5','#FFB21A'], ['#14C4A2','#2F6BFF','#FFF6EA'], ['#FFB21A','#FF2E7E','#120B24'],
-  ['#7B3BF5','#120B24','#14C4A2'], ['#2F6BFF','#14C4A2','#FFB21A'], ['#FF7A2E','#FF2E7E','#FFF6EA'],
-  ['#120B24','#FF2E7E','#FFB21A'], ['#14C4A2','#FFB21A','#120B24']
+  ['#B5532C','#5E2A18','#E8A23B'], ['#3F5B4A','#1E2A22','#E9DCC6'], ['#8C3B22','#2A1A14','#D9A066'],
+  ['#6B4A3A','#231A16','#C9B79C'], ['#A8643A','#3A2318','#F1E4CF'], ['#4E6B57','#2B3A30','#E8A23B']
 ];
 const icon = (n, c='ic') => `<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales','Aniversarios':'corazon','Primera Comunión':'bautizos'};
@@ -72,29 +71,32 @@ function pintaLista(){const el=document.querySelector('.milista'); if(!el) retur
 
 /* ---------- HOME ---------- */
 function iniciaHome(){
-  const datos = (window.SALONES||[]).slice().sort((a,b)=>(b.activo?1:0)-(a.activo?1:0));
-  const grid = document.getElementById('grid'), conteo=document.getElementById('conteo');
-  const q = document.getElementById('q'), zonaSel=document.getElementById('zona');
+  const datos = (window.SALONES||[]);
+  const grid=document.getElementById('grid'), lista=document.getElementById('lista'), mas=document.getElementById('mas'), conteo=document.getElementById('conteo');
+  const q=document.getElementById('q'), zonaSel=document.getElementById('zona'), capSel=document.getElementById('cap');
   let evento='Todos', soloFav=false;
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
-
+  const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===200?c>100&&c<=200:c>200;};
+  const money=n=>'$'+n.toLocaleString('es-MX');
   function render(){
-    const txt=q.value.trim().toLowerCase(), z=zonaSel.value, f=favs();
-    const lista=datos.filter(s=>(evento==='Todos'||s.eventos.includes(evento))&&(z==='Todas'||s.zona===z)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
-    conteo.textContent = `${lista.length} ${lista.length===1?'lugar':'lugares'}${evento!=='Todos'?' para '+evento.toLowerCase().replace('xv años','XV años'):''}`;
-    grid.innerHTML = lista.length ? lista.map((s,i)=>`
-      <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*40}ms">
-        <div class="portada">${s.foto?`<img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">`:portada(s.slug,s.nombre)}<span class="tipo">${s.tipo}</span>${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
+    const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capSel.value, f=favs();
+    const ok=datos.filter(s=>(evento==='Todos'||s.eventos.includes(evento))&&(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
+    const top=ok.filter(s=>s.activo&&s.foto), base=ok.filter(s=>!(s.activo&&s.foto));
+    conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}${evento!=='Todos'?' para '+evento.toLowerCase().replace('xv años','XV años'):''}`;
+    grid.innerHTML = top.length ? top.map((s,i)=>`
+      <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*50}ms">
+        <div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
         <button class="fav ${f.includes(s.slug)?'on':''}" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
-        <div class="info"><h3>${s.nombre}</h3><div class="zona">${icon('pin','ic mini')}${s.zona}</div>
-        <div class="etiquetas">${s.eventos.filter(e=>e!=='Posadas').slice(0,3).map(e=>`<span>${icon(EV_ICON[e]||'todos','ic mini')}${e}</span>`).join('')}</div>
-        <span class="ver">Ver lugar ${icon('flecha','ic mini')}</span></div>
-      </a>`).join('') : `<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o tipo de evento.</p></div>`;
+        <div class="info"><span class="tipo2">${s.tipo}</span><h3>${s.nombre}</h3><div class="zona">${icon('pin','ic mini')}${s.zona}</div>
+        <div class="cifras"><span class="cap">${icon('usuarios','ic mini')}${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</span>${s.desde?`<span class="desde">Desde <b>${money(s.desde)}</b></span>`:''}</div></div>
+      </a>`).join('') : (base.length?'':`<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o capacidad.</p></div>`);
+    mas.style.display = base.length ? '' : 'none';
+    lista.innerHTML = base.map(s=>`<a class="fila" href="/${s.slug}/"><div><b>${s.nombre}</b><span>${s.tipo} · ${s.zona}</span></div><span class="ver">Ver ${icon('flecha','ic mini')}</span></a>`).join('');
   }
   function filtra(ev){document.querySelectorAll('.chip[data-ev]').forEach(c=>c.classList.toggle('on',c.dataset.ev===ev)); evento=ev; render();}
   document.querySelectorAll('.chip[data-ev]').forEach(ch=>ch.addEventListener('click',()=>filtra(ch.dataset.ev)));
   document.querySelectorAll('[data-filtro]').forEach(a=>a.addEventListener('click',()=>filtra(a.dataset.filtro)));
-  q.addEventListener('input',render); zonaSel.addEventListener('change',render);
+  [q,zonaSel,capSel].forEach(el=>el.addEventListener(el===q?'input':'change',render));
   document.getElementById('buscar').addEventListener('click',e=>{e.preventDefault();document.getElementById('salones').scrollIntoView();render()});
   grid.addEventListener('click',e=>{
     const b=e.target.closest('.fav'); if(!b) return; e.preventDefault();
@@ -103,9 +105,15 @@ function iniciaHome(){
   document.querySelector('.milista').addEventListener('click',()=>{soloFav=!soloFav;document.querySelector('.milista span').textContent=soloFav?'Ver todos':'Mi lista';document.getElementById('salones').scrollIntoView();render()});
   render(); pintaLista();
 
+  // carrusel de fotos reales
+  const sl=[...document.querySelectorAll('.slide')], dots=[...document.querySelectorAll('.dots i')], cap=document.querySelector('.slide-cap');
+  let k=0; const pon=n=>{sl[k].classList.remove('on');dots[k]&&dots[k].classList.remove('on');k=n;sl[k].classList.add('on');dots[k]&&dots[k].classList.add('on');
+    cap.href=sl[k].dataset.u; cap.querySelector('.sc-n').textContent=sl[k].dataset.n; cap.querySelector('.sc-z').textContent=sl[k].dataset.z;};
+  if(sl.length){pon(0); if(sl.length>1) setInterval(()=>pon((k+1)%sl.length),6000); dots.forEach((d,i)=>d.addEventListener('click',()=>pon(i)));}
+
   const palabras=['posada','boda','XV años','fiesta infantil','bautizo','graduación'];
   const g=document.querySelector('.gira'); let i=0;
-  setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2300);
+  setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2800);
   document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink('Hola, tengo un salón de eventos y quiero activar mi perfil en EnQentra.'));
 }
 
