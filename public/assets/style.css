@@ -365,3 +365,5 @@ footer .logo svg{width:30px;height:30px}footer .logo .wm{font-size:1.3rem;color:
 .galeria.foto:has(>a:nth-child(4):last-child)>a:last-child{grid-column:span 2}
 .galeria.foto:has(>a:nth-child(2):last-child){grid-template-columns:1fr 1fr;grid-template-rows:260px}
 .galeria.foto:has(>a:nth-child(2):last-child)>a:first-child{grid-row:auto}
+.galeria.foto:has(>a:only-child){grid-template-columns:1fr;grid-template-rows:340px}
+.galeria.foto:has(>a:only-child)>a{grid-row:auto}

@@ -1,5 +1,51 @@
 [
  {
+  "slug": "salon-terracota",
+  "nombre": "Salón Terracota",
+  "tipo": "Espacio para eventos",
+  "zona": "San Antonio de la Cal",
+  "direccion": "Calle Pinos, San Antonio de la Cal, Oax. C.P. 71236",
+  "mapa_q": "Calle Pinos, San Antonio de la Cal, Oaxaca 71236",
+  "tel": "+52 56 6400 4075",
+  "lat": null,
+  "lng": null,
+  "facebook": "",
+  "eventos": [
+   "Empresariales",
+   "Baby shower",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Tu espacio para celebrar",
+  "descripcion": "¿Planeas un evento especial? Contamos con un espacio amplio, techado y versátil, ideal para eventos corporativos, revelación de género, baby shower, cumpleaños, bautizos, reuniones familiares y mucho más. Capacidad aproximada para 200 personas. ¡Agenda tu fecha y solicita información!",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 200 personas"
+   ],
+   [
+    "todos",
+    "Espacio amplio y techado"
+   ],
+   [
+    "chispa",
+    "Salón nuevo"
+   ],
+   [
+    "empresariales",
+    "Eventos sociales y corporativos"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-terracota/f1.webp"
+  ],
+  "logo": "/img/salon-terracota/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-de-ale",
   "nombre": "Jardín de Ale",
   "tipo": "Jardín y salón",
