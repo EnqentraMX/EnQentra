@@ -1,5 +1,55 @@
 [
  {
+  "slug": "makami",
+  "nombre": "Makami",
+  "tipo": "Jardín con alberca",
+  "zona": "Xoxocotlán",
+  "direccion": "Tercera Privada de Santa María, Col. Santa Clara, Oaxaca de Juárez, Oax. C.P. 71233",
+  "tel": "+52 951 130 1555",
+  "lat": 17.025370160298,
+  "lng": -96.762876987583,
+  "facebook": "https://www.facebook.com/profile.php?id=61569861902297",
+  "eventos": [
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Pool party",
+   "Infantiles"
+  ],
+  "lema": "El espacio ideal para convivir",
+  "descripcion": "El espacio ideal para convivir con tu grupo de amigos en la zona de la alberca con calefacción. Capacidad máxima de 60 personas. Cuenta con wifi, bocina, refrigerador, regaderas con agua caliente, corral para niños y asador. Los precios incluyen mobiliario.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 60 personas"
+   ],
+   [
+    "chispa",
+    "Alberca con calefacción"
+   ],
+   [
+    "todos",
+    "Mobiliario incluido"
+   ],
+   [
+    "infantiles",
+    "Corral y área para niños"
+   ],
+   [
+    "cumpleanos",
+    "Asador, refrigerador y bocina"
+   ]
+  ],
+  "fotos": [
+   "/img/makami/f1.webp",
+   "/img/makami/f2.webp",
+   "/img/makami/f3.webp",
+   "/img/makami/f4.webp",
+   "/img/makami/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "quinta-las-gaviotas",
   "nombre": "Quinta Las Gaviotas",
   "tipo": "Jardín para eventos",
