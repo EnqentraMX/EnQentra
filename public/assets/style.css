@@ -352,3 +352,12 @@ section[id]{scroll-margin-top:72px}
 .wa-flot::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:onda 2s infinite}
 @keyframes onda{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
 @media (max-width:700px){.bajar{display:none}}
+
+/* logo nuevo */
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:1rem}
+.logo svg{width:36px;height:36px;flex:none;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.logo:hover svg{transform:rotate(-8deg) scale(1.06)}
+.logo .wm{font-family:var(--display);font-weight:800;font-size:1.6rem;letter-spacing:-.05em;line-height:1}
+.logo .wm b{background:linear-gradient(135deg,#FF2E7E,#B04BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{font-size:.62rem;font-weight:700;letter-spacing:.18em;opacity:.6;margin-left:2px;align-self:flex-end;padding-bottom:4px}
+footer .logo svg{width:30px;height:30px}footer .logo .wm{font-size:1.3rem;color:#fff}

@@ -11,6 +11,7 @@ WA_VENTAS = "529511836468"  # mismo WhatsApp que LicLink
 import hashlib
 VER = hashlib.md5((RAIZ / "data" / "salones.json").read_bytes()).hexdigest()[:8]
 e = html.escape
+MARCA = (RAIZ / "public" / "assets" / "marca.svg").read_text(encoding="utf-8").strip()
 
 # ---------- íconos (línea 24px) ----------
 ICONOS = {
@@ -52,17 +53,17 @@ EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda":
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}
 <meta property="og:type" content="website"><meta property="og:site_name" content="EnQentra"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta name="theme-color" content="#120B24">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23FF2E7E'/><text x='50' y='70' text-anchor='middle' font-size='62' font-weight='800' fill='white' font-family='sans-serif'>Q</text></svg>">
+<link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=5"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=6"></head>"""
 
-NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra<small>OAXACA</small></a>
-<nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>"""
+NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
+<nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
-FOOT = """<footer><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra</a>
+FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=5"></script></body></html>""" % WA_VENTAS
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=6"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
