@@ -1,5 +1,54 @@
 [
  {
+  "slug": "raices-party-room",
+  "nombre": "Raíces Party Room",
+  "tipo": "Salón con alberca y cancha",
+  "zona": "San Lorenzo Cacaotepec",
+  "direccion": "San Lorenzo Cacaotepec, Etla, Oax. C.P. 68264",
+  "tel": "+52 951 186 0962",
+  "lat": 17.15298,
+  "lng": -96.78204,
+  "facebook": "https://www.facebook.com/raicespartyroom/",
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "XV años",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Elegancia y diversión en un solo espacio",
+  "descripcion": "Descubre el lugar ideal para tus eventos más especiales. Combinamos elegancia y diversión en un solo espacio: alberca climatizada con chapoteadero, cancha de fútbol 7 y un amplio y elegante salón. Haz de tu cumpleaños una experiencia inolvidable en un espacio diseñado para disfrutar, convivir y festejar en grande. Informes y reservaciones por WhatsApp.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca climatizada con chapoteadero"
+   ],
+   [
+    "todos",
+    "Amplio y elegante salón"
+   ],
+   [
+    "infantiles",
+    "Cancha de fútbol 7"
+   ],
+   [
+    "pin",
+    "San Lorenzo Cacaotepec"
+   ]
+  ],
+  "fotos": [
+   "/img/raices-party-room/f1.webp",
+   "/img/raices-party-room/f2.webp",
+   "/img/raices-party-room/f3.webp",
+   "/img/raices-party-room/f4.webp"
+  ],
+  "logo": "/img/raices-party-room/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "el-campamento",
   "nombre": "Salón Jardín El Campamento",
   "tipo": "Salón jardín con alberca",
