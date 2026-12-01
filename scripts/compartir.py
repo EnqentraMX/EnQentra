@@ -28,6 +28,7 @@ body{{width:1200px;height:630px;overflow:hidden;font-family:D;color:#F3EBDF;
 .tag{{background:#E8A23B;color:#1E1512;font-weight:700;font-size:20px;letter-spacing:1.5px;padding:10px 16px;border-radius:99px}}
 h1{{font-family:B;font-weight:400;font-size:{{fs}}px;line-height:.95;letter-spacing:-1px;margin-top:30px;color:#fff}}
 .sub{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:29px;margin-top:14px;opacity:.85;font-weight:500}}
+.lema{{font-family:B;font-style:italic;font-size:42px;line-height:1.1;color:#E8A23B;margin-top:22px;max-height:94px;overflow:hidden;flex:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
 .chips{{display:flex;flex-wrap:wrap;gap:10px;max-height:58px;overflow:hidden;flex:none;margin-top:24px}}
 .chips span{{border:1.5px solid rgba(255,255,255,.3);padding:10px 20px;border-radius:99px;font-size:25px;font-weight:700}}
 .cta{{margin-top:auto;display:inline-flex;align-self:flex-start;background:#25D366;color:#fff;font-weight:700;font-size:30px;padding:18px 30px;border-radius:99px}}
@@ -57,11 +58,13 @@ def pagina_salon(s):
     n = s["nombre"]; fs = 116 if len(n) <= 16 else 96 if len(n) <= 24 else 78
     evs = [x for x in s["eventos"] if x != "Posadas"][:3]
     cap = next((t for i, t in s.get("datos", []) if i == "usuarios"), "")
-    sub = " · ".join(x for x in [s["tipo"], cap] if x)
+    sub = s["tipo"]
+    lema = s.get("lema") or f'El lugar para tu próximo evento en {s["zona"]}'
+
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS.replace('{fs}', str(fs))}</style></head><body>
 <div class="izq"><div class="marca"><div class="logo">{MARCA}<span class="wm">en<b>q</b>entra</span></div><span class="tag">SALONES EN OAXACA</span></div>
 <h1>{e(n)}</h1><p class="sub">{e(sub)}</p>
-<div class="chips">{"".join(f"<span>{e(x)}</span>" for x in evs)}</div>
+<p class="lema">“{e(lema)}”</p>
 <span class="cta">{"Ver fotos y preguntar fecha" if foto and foto.startswith("/") else "Ver salón y preguntar fecha"} →</span>
 <div class="pie"><span>{WA}{tel_bonito(s["tel"])}</span><span>{PIN}{e(s["zona"])}</span></div></div>
 <div class="der">{der}{logo}</div>

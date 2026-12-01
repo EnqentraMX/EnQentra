@@ -1,5 +1,53 @@
 [
  {
+  "slug": "quinta-placida",
+  "nombre": "Quinta Plácida",
+  "tipo": "Quinta con jardín y área techada",
+  "zona": "Nazareno, Xoxocotlán",
+  "direccion": "C. Álamos 209, Agencia de Nazareno, Xoxocotlán, Oax. C.P. 71233 (a pocos metros de la marisquería Los Delfines)",
+  "tel": "+52 951 250 6991",
+  "lat": 17.017643,
+  "lng": -96.755904,
+  "facebook": "https://www.facebook.com/Salondeeventosquintaplacida/",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Empresariales",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Creamos este lugar pensando en ti",
+  "descripcion": "Porque sabemos lo importante que será ese momento en tu vida, creamos este lugar pensando en ti. Recepción bajo área techada, amplia área verde, área de barra, cocina y estacionamiento privado. Además contamos con renta de mobiliario, cristalería, módulos, iluminación aérea y plantilla de meseros. Ponte en contacto con el equipo de Quinta Plácida y conoce nuestras instalaciones.",
+  "datos": [
+   [
+    "todos",
+    "Recepción bajo área techada"
+   ],
+   [
+    "chispa",
+    "Amplio jardín con iluminación aérea"
+   ],
+   [
+    "cumpleanos",
+    "Barra, cocina y meseros"
+   ],
+   [
+    "pin",
+    "Estacionamiento privado · Nazareno, Xoxo"
+   ]
+  ],
+  "fotos": [
+   "/img/quinta-placida/f1.webp",
+   "/img/quinta-placida/f2.webp",
+   "/img/quinta-placida/f3.webp",
+   "/img/quinta-placida/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "biaani-beu",
   "nombre": "Biaani Beu' · Luz de Luna",
   "tipo": "Jardín de eventos",
