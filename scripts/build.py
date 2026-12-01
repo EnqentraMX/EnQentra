@@ -38,6 +38,7 @@ ICONOS = {
  "buscar": '<circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/>',
  "flecha": '<path d="M5 12h14M13.5 6l6 6-6 6"/>',
  "candado": '<rect x="5" y="10.5" width="14" height="10.5" rx="2.5"/><path d="M8.3 10.5V7.4a3.7 3.7 0 0 1 7.4 0v3.1"/><circle cx="12" cy="15.6" r="1.2"/>',
+ "instagram": '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9"/>',
  "chispa": '<path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M6.3 17.7l2.4-2.4M15.3 8.7l2.4-2.4"/>',
 }
 SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + "".join(
@@ -46,7 +47,7 @@ def ic(n, cls="ic"): return f'<svg class="{cls}" aria-hidden="true"><use href="#
 
 EVENTOS = [("Todos", "todos"), ("Posadas", "posadas"), ("Bodas", "bodas"), ("XV años", "xv"), ("Infantiles", "infantiles"),
            ("Bautizos", "bautizos"), ("Cumpleaños", "cumpleanos"), ("Graduaciones", "graduaciones"), ("Empresariales", "empresariales")]
-EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos", "Aniversarios": "corazon", "Primera Comunión": "bautizos", "Eventos sociales": "todos"})
+EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos", "Aniversarios": "corazon", "Primera Comunión": "bautizos", "Eventos sociales": "todos", "Pool party": "chispa"})
 
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}
@@ -136,6 +137,7 @@ def perfil(s, todos):
     chips_ev = "".join(f"<span>{ic(EV_ICON.get(x,'todos'),'ic mini')}{e(x)}</span>" for x in s["eventos"])
     sello = ''
     fb = f'<a class="btn borde" href="{e(s["facebook"])}" target="_blank" rel="noopener">{ic("facebook")}Facebook</a>' if s.get("facebook") else ""
+    if s.get("instagram"): fb += f'<a class="btn borde" href="{e(s["instagram"])}" target="_blank" rel="noopener">{ic("instagram")}Instagram</a>'
 
     if activo:
         f = s["fotos"]

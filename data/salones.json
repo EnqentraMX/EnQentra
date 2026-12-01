@@ -1,5 +1,56 @@
 [
  {
+  "slug": "jardin-palmeras",
+  "nombre": "Jardín Palmeras",
+  "tipo": "Jardín con alberca",
+  "zona": "San Bartolo Coyotepec",
+  "direccion": "2da Privada de Constitución, San Bartolo Coyotepec, Oax.",
+  "tel": "+52 951 112 3129",
+  "lat": 16.960467831239,
+  "lng": -96.694085597992,
+  "facebook": "https://www.facebook.com/Jardinpalmeras.eventosociales",
+  "instagram": "https://www.instagram.com/jardinpalmerasoax",
+  "eventos": [
+   "Cumpleaños",
+   "Eventos sociales",
+   "Pool party"
+  ],
+  "lema": "El mejor lugar para tu evento",
+  "descripcion": "Disfruta de la alberca climatizada con chapoteadero en un espacio para hasta 60 personas. Incluye camastros y sombrilla, regadera al aire libre, asador, hielera y refrigerador, bocina Bluetooth, estacionamiento y 8 horas de uso. Paquetes: Friend (hasta 25 personas) $2,500 de lunes a viernes; Básico (hasta 40 personas) $3,000 de lunes a viernes y $4,000 sábado y domingo.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 60 personas"
+   ],
+   [
+    "chispa",
+    "Alberca climatizada con chapoteadero"
+   ],
+   [
+    "todos",
+    "Asador, refrigerador y bocina"
+   ],
+   [
+    "ruta",
+    "Estacionamiento"
+   ],
+   [
+    "calendario",
+    "8 horas de uso"
+   ]
+  ],
+  "fotos": [
+   "/img/jardin-palmeras/f1.webp",
+   "/img/jardin-palmeras/f2.webp",
+   "/img/jardin-palmeras/f3.webp",
+   "/img/jardin-palmeras/f4.webp",
+   "/img/jardin-palmeras/f5.webp"
+  ],
+  "logo": "/img/jardin-palmeras/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "los-rios-salon",
   "nombre": "Los Ríos Salón de Eventos",
   "tipo": "Salón de eventos",
