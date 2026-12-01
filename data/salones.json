@@ -1,5 +1,52 @@
 [
  {
+  "slug": "quinta-chelita",
+  "nombre": "Quinta Chelita",
+  "tipo": "Quinta con capilla y salón",
+  "zona": "Santa Cruz Xoxocotlán",
+  "direccion": "Privada Josefa Ortiz 8, Segunda Ampliación, Santa Cruz Xoxocotlán, Oax. C.P. 71230",
+  "mapa_q": "Privada Josefa Ortiz 8, Santa Cruz Xoxocotlán, Oaxaca 71230",
+  "tel": "+52 951 198 7417",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61560024583217",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Celebra de una manera espectacular",
+  "descripcion": "¿Tienes un evento en puerta? En Quinta Chelita celebras de una manera espectacular. Contamos con diferentes ambientes: capilla para tu ceremonia, salón techado con mobiliario, bar, cocina, mesa de snacks y estacionamiento, rodeados de jardín. ¡Reserva ya!",
+  "datos": [
+   [
+    "bautizos",
+    "Capilla para tu ceremonia"
+   ],
+   [
+    "todos",
+    "Salón techado con mobiliario"
+   ],
+   [
+    "cumpleanos",
+    "Bar, cocina y mesa de snacks"
+   ],
+   [
+    "pin",
+    "Estacionamiento · Xoxocotlán"
+   ]
+  ],
+  "fotos": [
+   "/img/quinta-chelita/f1.webp",
+   "/img/quinta-chelita/f2.webp",
+   "/img/quinta-chelita/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "nogales-eventos",
   "nombre": "Jardín de Eventos Nogales",
   "tipo": "Salón jardín arbolado",
