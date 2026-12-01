@@ -56,21 +56,21 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=7"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=8"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=7"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=8"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
 def home():
     zonas = len({s["zona"] for s in SALONES})
     activos = [s for s in SALONES if s.get("activo") and s.get("fotos")]
-    chips = "".join(f'<button class="chip{" on" if n=="Todos" else ""}" data-ev="{n}">{ic(i)}{n}</button>' for n, i in EVENTOS)
+    chips = "".join(f'<button class="chip{" on" if v=="0" else ""}" data-cap="{v}">{ic(i)}{n}</button>' for v, n, i in [("0","Todos","todos"),("50","Menos de 50","usuarios"),("100","Hasta 100","usuarios"),("150","Hasta 150","usuarios"),("999","Más de 150","usuarios")])
     datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde")} | {"foto": (s.get("fotos") or [None])[0]} for s in SALONES], ensure_ascii=False)
     orden = ["salon-ensamble", "salon-los-magueyes", "jardin-de-ale", "salon-alberca-emilio", "salon-jardin-tlalixtac", "el-recreo-jardin"]
     hero = sorted(activos, key=lambda s: orden.index(s["slug"]) if s["slug"] in orden else 99)[:6]
@@ -80,7 +80,7 @@ def home():
     cuerpo = f"""<body data-pagina="home">{SPRITE}{NAV}
 <section class="hero2"><div class="slides">{slides}</div><div class="velo2"></div>
 <div class="wrap hero2-in">
-<a class="temporada-tag" href="#salones" data-filtro="Posadas">{ic("posadas")} Temporada de posadas · aparta tu fecha</a>
+<a class="temporada-tag" href="#salones">{ic("posadas")} Temporada de posadas · aparta tu fecha</a>
 <h1>Encuentra el lugar<br>para tu <em class="gira"><span>posada</span></em></h1>
 <p class="lead">Salones, jardines y quintas de Oaxaca con fotos reales, capacidad y precios. Elige tu fecha y pregunta directo por WhatsApp.</p>
 <form class="buscador" onsubmit="return false">{ic("buscar")}<input id="q" placeholder="Busca salón o zona: Xoxo, Centro…" autocomplete="off"><button id="buscar">Buscar</button></form>
@@ -91,9 +91,8 @@ def home():
 </section>
 
 <section class="directorio" id="salones"><div class="wrap">
-<div class="dir-top"><div><span class="kicker">Directorio</span><h2 class="titulo">¿Qué vas a celebrar?</h2><p class="sub">Filtra por evento, capacidad y zona. Guarda tus favoritos con {ic("corazon","ic mini")}.</p></div>
-<div class="selects"><label class="sel">{ic("usuarios")}<select id="cap" aria-label="Capacidad">{caps}</select></label>
-<label class="sel">{ic("pin")}<select id="zona" aria-label="Zona"><option value="Todas">Todas las zonas</option></select></label></div></div>
+<div class="dir-top"><div><span class="kicker">Directorio</span><h2 class="titulo">¿Cuántos invitados tendrás?</h2><p class="sub">Filtra por capacidad y zona. Guarda tus favoritos con {ic("corazon","ic mini")}.</p></div>
+<div class="selects"><label class="sel">{ic("pin")}<select id="zona" aria-label="Zona"><option value="Todas">Todas las zonas</option></select></label></div></div>
 <div class="filtros">{chips}</div>
 <p class="conteo" id="conteo"></p>
 <div class="grid" id="grid"></div>
@@ -210,7 +209,7 @@ def perfil(s, todos):
 </div></aside></div>
 
 <section class="parecidos"><div class="wrap"><h2 class="titulo" style="font-size:2rem;margin-bottom:22px">También te pueden gustar</h2><div class="grid">{tarjetas}</div></div></section>
-<script>window.SALON={json.dumps({"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "ocupadas": s.get("ocupadas", [])}, ensure_ascii=False)};</script>
+<script>window.SALON={json.dumps({"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "cap": s.get("cap"), "ocupadas": s.get("ocupadas", [])}, ensure_ascii=False)};</script>
 {ld_tag}
 {FOOT}"""
     titulo = f'{s["nombre"]} · {s["tipo"]} en {s["zona"]}, Oaxaca | EnQentra'

@@ -73,16 +73,16 @@ function pintaLista(){const el=document.querySelector('.milista'); if(!el) retur
 function iniciaHome(){
   const datos = (window.SALONES||[]);
   const grid=document.getElementById('grid'), lista=document.getElementById('lista'), mas=document.getElementById('mas'), conteo=document.getElementById('conteo');
-  const q=document.getElementById('q'), zonaSel=document.getElementById('zona'), capSel=document.getElementById('cap');
-  let evento='Todos', soloFav=false;
+  const q=document.getElementById('q'), zonaSel=document.getElementById('zona');
+  let capV='0', soloFav=false;
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
-  const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===200?c>100&&c<=200:c>200;};
+  const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===150?c>100&&c<=150:c>150;};
   const money=n=>'$'+n.toLocaleString('es-MX');
   function render(){
-    const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capSel.value, f=favs();
-    const ok=datos.filter(s=>(evento==='Todos'||s.eventos.includes(evento))&&(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
+    const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capV, f=favs();
+    const ok=datos.filter(s=>(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
     const top=ok.filter(s=>s.activo&&s.foto), base=ok.filter(s=>!(s.activo&&s.foto));
-    conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}${evento!=='Todos'?' para '+evento.toLowerCase().replace('xv años','XV años'):''}`;
+    conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}`;
     grid.innerHTML = top.length ? top.map((s,i)=>`
       <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*50}ms">
         <div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
@@ -93,10 +93,8 @@ function iniciaHome(){
     mas.style.display = base.length ? '' : 'none';
     lista.innerHTML = base.map(s=>`<a class="fila" href="/${s.slug}/"><div><b>${s.nombre}</b><span>${s.tipo} · ${s.zona}</span></div><span class="ver">Ver ${icon('flecha','ic mini')}</span></a>`).join('');
   }
-  function filtra(ev){document.querySelectorAll('.chip[data-ev]').forEach(c=>c.classList.toggle('on',c.dataset.ev===ev)); evento=ev; render();}
-  document.querySelectorAll('.chip[data-ev]').forEach(ch=>ch.addEventListener('click',()=>filtra(ch.dataset.ev)));
-  document.querySelectorAll('[data-filtro]').forEach(a=>a.addEventListener('click',()=>filtra(a.dataset.filtro)));
-  [q,zonaSel,capSel].forEach(el=>el.addEventListener(el===q?'input':'change',render));
+  document.querySelectorAll('.chip[data-cap]').forEach(ch=>ch.addEventListener('click',()=>{document.querySelectorAll('.chip[data-cap]').forEach(c=>c.classList.toggle('on',c===ch)); capV=ch.dataset.cap; render(); ch.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}));
+  [q,zonaSel].forEach(el=>el.addEventListener(el===q?'input':'change',render));
   document.getElementById('buscar').addEventListener('click',e=>{e.preventDefault();document.getElementById('salones').scrollIntoView();render()});
   grid.addEventListener('click',e=>{
     const b=e.target.closest('.fav'); if(!b) return; e.preventDefault();
@@ -153,11 +151,13 @@ function iniciaPerfil(){
   function actualiza(){
     const fecha = sel ? `el ${dias[sel.getDay()]} ${sel.getDate()} de ${meses[sel.getMonth()]} de ${sel.getFullYear()}` : 'una fecha que estoy planeando';
     const msg = `Hola, encontré ${s.nombre} en EnQentra (enqentramx.com). ¿Tienen disponible ${fecha} para ${tipo.value.toLowerCase().replace('xv años','XV años')}${inv.value?` de aproximadamente ${inv.value} invitados`:''}? Me gustaría saber precios y paquetes. Gracias.`;
-    btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`; const fl=document.querySelector('.wa-flot'); if(fl) fl.href=btn.href;
+    btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`; document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
     btn.querySelector('span').textContent = sel ? `Preguntar por el ${sel.getDate()} de ${meses[sel.getMonth()]}` : 'Preguntar disponibilidad';
   }
   document.querySelector('.p-hero').insertAdjacentHTML('beforeend','<span class="bajar" aria-hidden="true"></span>');
   document.body.insertAdjacentHTML('beforeend',`<a class="wa-flot" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp">${icon('whatsapp')}</a>`);
+  document.body.insertAdjacentHTML('beforeend',`<div class="barra-wa"><div><b>${s.cap?'Hasta '+s.cap+' personas':'Pregunta capacidad'}</b><span>Respuesta directa del salón</span></div><a target="_blank" rel="noopener">${icon('whatsapp')}Cotizar</a></div>`);
+  document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
   const fl=document.querySelector('.wa-flot'), ped=document.getElementById('pedir');
   const chk=()=>{const r=ped.getBoundingClientRect(); fl.classList.toggle('ver', window.scrollY>300 && (r.bottom<0||r.top>innerHeight));};
   addEventListener('scroll',chk,{passive:true}); chk();
