@@ -46,7 +46,7 @@ def ic(n, cls="ic"): return f'<svg class="{cls}" aria-hidden="true"><use href="#
 
 EVENTOS = [("Todos", "todos"), ("Posadas", "posadas"), ("Bodas", "bodas"), ("XV años", "xv"), ("Infantiles", "infantiles"),
            ("Bautizos", "bautizos"), ("Cumpleaños", "cumpleanos"), ("Graduaciones", "graduaciones"), ("Empresariales", "empresariales")]
-EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos", "Aniversarios": "corazon"})
+EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos", "Aniversarios": "corazon", "Primera Comunión": "bautizos"})
 
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}

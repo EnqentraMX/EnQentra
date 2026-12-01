@@ -6,7 +6,7 @@ const PALETAS = [
   ['#120B24','#FF2E7E','#FFB21A'], ['#14C4A2','#FFB21A','#120B24']
 ];
 const icon = (n, c='ic') => `<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
-const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales','Aniversarios':'corazon'};
+const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales','Aniversarios':'corazon','Primera Comunión':'bautizos'};
 
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rnd(seed){let t=seed;return()=>{t+=0x6D2B79F5;let r=Math.imul(t^t>>>15,1|t);r^=r+Math.imul(r^r>>>7,61|r);return((r^r>>>14)>>>0)/4294967296}}

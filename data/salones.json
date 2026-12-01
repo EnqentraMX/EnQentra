@@ -1,5 +1,50 @@
 [
  {
+  "slug": "el-recreo-jardin",
+  "nombre": "El Recreo Jardín de Eventos",
+  "tipo": "Jardín de eventos",
+  "zona": "San Andrés Huayapam",
+  "direccion": "2da Cerrada de la Herradura No. 18, Col. Las Salinas, San Andrés Huayapam, Oax. C.P. 68287",
+  "tel": "+52 951 203 0818",
+  "lat": 17.09727,
+  "lng": -96.68482,
+  "eventos": [
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Primera Comunión"
+  ],
+  "facebook": "https://www.facebook.com/elrecreogarden/",
+  "descripcion": "¿Buscas el lugar perfecto para tu evento? Jardín con hermosas áreas verdes, alberca para un toque especial, privacidad y seguridad total. Mobiliario y mantelería incluidos, estacionamiento interno y baños siempre limpios y sanitizados. Agenda tu fecha antes de que se llene y cotiza sin compromiso.",
+  "datos": [
+   [
+    "ruta",
+    "Estacionamiento interno"
+   ],
+   [
+    "chispa",
+    "Alberca y áreas verdes"
+   ],
+   [
+    "todos",
+    "Mobiliario y mantelería incluidos"
+   ],
+   [
+    "verificado",
+    "Privacidad y seguridad"
+   ]
+  ],
+  "fotos": [
+   "/img/el-recreo-jardin/f1.webp",
+   "/img/el-recreo-jardin/f2.webp",
+   "/img/el-recreo-jardin/f3.webp",
+   "/img/el-recreo-jardin/f4.webp",
+   "/img/el-recreo-jardin/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-ensamble",
   "nombre": "Salón Ensamble",
   "tipo": "Salón rústico",
