@@ -1,5 +1,53 @@
 [
  {
+  "slug": "salon-jardin-tlalixtac",
+  "nombre": "Salón Jardín",
+  "tipo": "Salón con jardín",
+  "zona": "Rumbo a Tlalixtac",
+  "direccion": "Rumbo a Tlalixtac de Cabrera, Oaxaca (pide la ubicación exacta por WhatsApp)",
+  "mapa_q": "Tlalixtac de Cabrera, Oaxaca",
+  "tel": "+52 951 509 7544",
+  "lat": null,
+  "lng": null,
+  "facebook": "",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Posadas"
+  ],
+  "lema": "Salón con jardín para tus eventos",
+  "descripcion": "Si buscas un salón con jardín para celebrar tus eventos, te tenemos la mejor opción. La renta del salón es de $8,500 e incluye: 12 mesas redondas, 120 sillas tipo Tiffany blancas, 3 tablones y 30 sillas para niños, 3 tablones extras, 1 tablón media luna para pastel, baños acondicionados para damas y caballeros, cocina con estufa para calentar alimentos y hielera grande. Si deseas más información o visitar el salón, mándanos mensaje.",
+  "datos": [
+   [
+    "usuarios",
+    "120 sillas Tiffany + 30 para niños"
+   ],
+   [
+    "chispa",
+    "Jardín y área techada iluminada"
+   ],
+   [
+    "cumpleanos",
+    "Cocina con estufa"
+   ],
+   [
+    "calendario",
+    "Renta $8,500"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-jardin-tlalixtac/f1.webp",
+   "/img/salon-jardin-tlalixtac/f2.webp",
+   "/img/salon-jardin-tlalixtac/f3.webp",
+   "/img/salon-jardin-tlalixtac/f4.webp",
+   "/img/salon-jardin-tlalixtac/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "el-saloncito",
   "nombre": "El Saloncito",
   "tipo": "Salón con área techada",
