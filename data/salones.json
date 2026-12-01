@@ -1,5 +1,54 @@
 [
  {
+  "slug": "finca-serante",
+  "nombre": "Finca Serante",
+  "tipo": "Finca con jardín y carpa",
+  "zona": "San Raymundo Jalpan",
+  "direccion": "Carretera a San Raymundo Jalpan S/N (cerca de la Anáhuac y la Cámara de Diputados), San Raymundo Jalpan, Oax. C.P. 71280",
+  "mapa_q": "Finca Serante, Carretera a San Raymundo Jalpan, Oaxaca 71280",
+  "tel": "+52 951 171 1573",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61590441481621",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Infantiles",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Eventos con encanto natural",
+  "descripcion": "Finca Serante es un lugar creado para que tus eventos tengan el encanto de la naturaleza sin alejarse de la ciudad. Cuenta con 15,000 m² distribuidos en un amplio estacionamiento, área de árboles frutales y de sombra, carpa para tus invitados, juegos y mucho más. Estamos cerca de la Anáhuac y de la Cámara de Diputados.",
+  "datos": [
+   [
+    "chispa",
+    "15,000 m² de jardín con árboles"
+   ],
+   [
+    "todos",
+    "Carpa amplia para tus invitados"
+   ],
+   [
+    "infantiles",
+    "Área de juegos"
+   ],
+   [
+    "pin",
+    "Amplio estacionamiento · San Raymundo Jalpan"
+   ]
+  ],
+  "fotos": [
+   "/img/finca-serante/f1.webp",
+   "/img/finca-serante/f2.webp",
+   "/img/finca-serante/f3.webp"
+  ],
+  "logo": "/img/finca-serante/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "la-escondida-jardin",
   "nombre": "La Escondida Jardín",
   "tipo": "Jardín con alberca",
@@ -98,8 +147,7 @@
    "/img/quinta-placida/f4.webp"
   ],
   "pid": "",
-  "activo": true,
-  "pagado": "2026-12-01"
+  "activo": true
  },
  {
   "slug": "biaani-beu",
@@ -404,8 +452,7 @@
    "/img/salon-alberca-emilio/f4.webp"
   ],
   "pid": "",
-  "activo": true,
-  "pagado": "2026-12-01"
+  "activo": true
  },
  {
   "slug": "salon-terracota",
