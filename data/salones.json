@@ -1,5 +1,53 @@
 [
  {
+  "slug": "casa-cielo-cuilapam",
+  "nombre": "Casa Cielo Cuilápam",
+  "tipo": "Casa de eventos con alberca",
+  "zona": "Cuilápam de Guerrero",
+  "direccion": "A una cuadra del Exconvento, Cuilápam de Guerrero, Oaxaca",
+  "mapa_q": "Casa Cielo, Cuilápam de Guerrero, Oaxaca",
+  "tel": "+52 951 300 8100",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61586212473667",
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Espacio exclusivo y moderno, solo para ti",
+  "descripcion": "Espacio exclusivo y moderno para eventos sociales, convivios familiares o con amigos, ubicado en Cuilápam de Guerrero, a una cuadra del Exconvento. Al rentar Casa Cielo tienes acceso privado y exclusivo a alberca climatizada, pool bar y área de asador, zona de piñatas, área techada con mesas y sillas, y estacionamiento privado para hasta 30 vehículos. Todo listo para que tú y tus invitados disfruten al máximo.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca climatizada y pool bar"
+   ],
+   [
+    "cumpleanos",
+    "Asador y zona de piñatas"
+   ],
+   [
+    "todos",
+    "Área techada con mesas y sillas"
+   ],
+   [
+    "pin",
+    "Estacionamiento para 30 autos · Cuilápam"
+   ]
+  ],
+  "fotos": [
+   "/img/casa-cielo-cuilapam/f1.webp",
+   "/img/casa-cielo-cuilapam/f2.webp",
+   "/img/casa-cielo-cuilapam/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "finca-serante",
   "nombre": "Finca Serante",
   "tipo": "Finca con jardín y carpa",
