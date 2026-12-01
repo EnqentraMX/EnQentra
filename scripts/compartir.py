@@ -27,8 +27,8 @@ body{{width:1200px;height:630px;overflow:hidden;font-family:D;color:#FFF6EA;
 .wm b{{background:linear-gradient(135deg,#FF2E7E,#B04BFF);-webkit-background-clip:text;background-clip:text;color:transparent}}
 .tag{{background:#FFB21A;color:#120B24;font-weight:700;font-size:20px;letter-spacing:1.5px;padding:10px 16px;border-radius:99px}}
 h1{{font-family:B;font-weight:800;font-size:{{fs}}px;line-height:.95;letter-spacing:-2.5px;margin-top:30px;color:#fff}}
-.sub{{font-size:32px;margin-top:14px;opacity:.85;font-weight:500}}
-.chips{{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}}
+.sub{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:29px;margin-top:14px;opacity:.85;font-weight:500}}
+.chips{{display:flex;flex-wrap:wrap;gap:10px;max-height:58px;overflow:hidden;flex:none;margin-top:24px}}
 .chips span{{border:1.5px solid rgba(255,255,255,.3);padding:10px 20px;border-radius:99px;font-size:25px;font-weight:700}}
 .cta{{margin-top:auto;display:inline-flex;align-self:flex-start;background:#25D366;color:#fff;font-weight:700;font-size:30px;padding:18px 30px;border-radius:99px}}
 .pie{{display:flex;gap:22px;white-space:nowrap;margin-top:18px;font-size:28px;font-weight:700;opacity:.95;align-items:center}}
@@ -43,6 +43,7 @@ PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="#FF2E7E" stroke-width="2"><p
 
 def tel_bonito(t):
     d = "".join(c for c in t if c.isdigit())[-10:]
+    if d[:2] in ("55","56","33","81"): return f"{d[:2]} {d[2:6]} {d[6:]}"
     return f"{d[:3]} {d[3:6]} {d[6:]}"
 
 def pagina_salon(s):
