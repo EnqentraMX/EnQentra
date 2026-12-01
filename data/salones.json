@@ -1,5 +1,51 @@
 [
  {
+  "slug": "jardin-de-ale",
+  "nombre": "Jardín de Ale",
+  "tipo": "Jardín y salón",
+  "zona": "Santa Lucía del Camino",
+  "direccion": "Av. Juárez 503, Santa Lucía del Camino, Oax. C.P. 71240",
+  "tel": "+52 951 177 0438",
+  "lat": 17.06028218796,
+  "lng": -96.694697141647,
+  "facebook": "https://www.facebook.com/jardindealeoaxaca/",
+  "eventos": [
+   "XV años",
+   "Infantiles",
+   "Baby shower",
+   "Cumpleaños",
+   "Posadas"
+  ],
+  "lema": "¡Ven a celebrar con nosotros!",
+  "descripcion": "Esta temporada, crea momentos inolvidables y celebra junto a quienes más quieres. En Jardín de Ale tenemos el espacio, mobiliario, iluminación y sonido para hacer de tu celebración una ocasión especial: área techada con pista, jardín con juegos infantiles y barra. Promoción especial de temporada: $6,500.",
+  "datos": [
+   [
+    "chispa",
+    "Iluminación y sonido"
+   ],
+   [
+    "todos",
+    "Mobiliario incluido"
+   ],
+   [
+    "infantiles",
+    "Jardín con juegos infantiles"
+   ],
+   [
+    "calendario",
+    "Promoción de temporada $6,500"
+   ]
+  ],
+  "fotos": [
+   "/img/jardin-de-ale/f1.webp",
+   "/img/jardin-de-ale/f2.webp",
+   "/img/jardin-de-ale/f3.webp",
+   "/img/jardin-de-ale/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-jardin-tlalixtac",
   "nombre": "Salón Jardín",
   "tipo": "Salón con jardín",
