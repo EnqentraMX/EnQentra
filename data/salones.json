@@ -1,5 +1,53 @@
 [
  {
+  "slug": "la-magueyera",
+  "nombre": "La Magueyera",
+  "tipo": "Jardín con palapa y alberca",
+  "zona": "Trinidad de Viguera",
+  "direccion": "C. Camino al Seminario 33, La Magueyera, Oaxaca de Juárez, Oax. C.P. 68276",
+  "mapa_q": "Camino al Seminario 33, La Magueyera, Oaxaca de Juárez, Oaxaca 68276",
+  "tel": "+52 951 901 6819",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/ResidenciaLaMagueyera",
+  "eventos": [
+   "Bodas",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Un lugar para celebrar, compartir y sentirte en casa",
+  "descripcion": "Jardín con palapa y alberca para todo tipo de eventos sociales. Cada celebración es única, y el lugar donde sucede también debería serlo. En La Magueyera creemos que los mejores momentos se viven cuando te sientes como en casa, rodeado de las personas que más quieres. Agenda tu fecha por WhatsApp y cotiza sin compromiso.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca y camastros"
+   ],
+   [
+    "todos",
+    "Palapa y terraza techada"
+   ],
+   [
+    "cumpleanos",
+    "Barra y cocina exterior"
+   ],
+   [
+    "pin",
+    "Trinidad de Viguera"
+   ]
+  ],
+  "fotos": [
+   "/img/la-magueyera/f1.webp",
+   "/img/la-magueyera/f2.webp",
+   "/img/la-magueyera/f3.webp",
+   "/img/la-magueyera/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-alberca-emilio",
   "nombre": "Salón & Alberca Emilio",
   "tipo": "Salón con alberca",
