@@ -145,8 +145,19 @@ function iniciaPerfil(){
   function actualiza(){
     const fecha = sel ? `el ${dias[sel.getDay()]} ${sel.getDate()} de ${meses[sel.getMonth()]} de ${sel.getFullYear()}` : 'una fecha que estoy planeando';
     const msg = `Hola, encontré ${s.nombre} en EnQentra (enqentramx.com). ¿Tienen disponible ${fecha} para ${tipo.value.toLowerCase().replace('xv años','XV años')}${inv.value?` de aproximadamente ${inv.value} invitados`:''}? Me gustaría saber precios y paquetes. Gracias.`;
-    btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`;
+    btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`; const fl=document.querySelector('.wa-flot'); if(fl) fl.href=btn.href;
     btn.querySelector('span').textContent = sel ? `Preguntar por el ${sel.getDate()} de ${meses[sel.getMonth()]}` : 'Preguntar disponibilidad';
+  }
+  document.querySelector('.p-hero').insertAdjacentHTML('beforeend','<span class="bajar" aria-hidden="true"></span>');
+  document.body.insertAdjacentHTML('beforeend',`<a class="wa-flot" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp">${icon('whatsapp')}</a>`);
+  const fl=document.querySelector('.wa-flot'), ped=document.getElementById('pedir');
+  const chk=()=>{const r=ped.getBoundingClientRect(); fl.classList.toggle('ver', window.scrollY>300 && (r.bottom<0||r.top>innerHeight));};
+  addEventListener('scroll',chk,{passive:true}); chk();
+  if('IntersectionObserver' in window){
+    const els=document.querySelectorAll('.p-cuerpo .bloque, .dueno-banner, .galeria.foto a, .evento, .parecidos .card');
+    els.forEach(el=>el.classList.add('rv'));
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const d=[...en.target.parentNode.children].indexOf(en.target);en.target.style.transitionDelay=Math.min(d,5)*70+'ms';en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.12});
+    els.forEach(el=>io.observe(el));
   }
   pinta();
 

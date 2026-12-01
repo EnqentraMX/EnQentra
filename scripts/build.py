@@ -54,14 +54,14 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23FF2E7E'/><text x='50' y='70' text-anchor='middle' font-size='62' font-weight='800' fill='white' font-family='sans-serif'>Q</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=4"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=5"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra<small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>"""
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra</a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=4"></script></body></html>""" % WA_VENTAS
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=5"></script></body></html>""" % WA_VENTAS
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
