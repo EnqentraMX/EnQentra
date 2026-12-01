@@ -1,5 +1,61 @@
 [
  {
+  "slug": "el-campamento",
+  "nombre": "Salón Jardín El Campamento",
+  "tipo": "Salón jardín con alberca",
+  "zona": "Nazareno, Etla",
+  "direccion": "Nazareno, Etla, Oaxaca",
+  "mapa_q": "Salón Jardín El Campamento, Nazareno, Etla, Oaxaca",
+  "tel": "+52 951 127 4655",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100082980176510",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Infantiles",
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Sal de la rutina, sal de la ciudad",
+  "descripcion": "El lugar perfecto para eventos familiares, fiestas infantiles, bodas, XV años, eventos ministeriales, campamentos y convivencias entre amigos. Amplio jardín con alberca en un espacio cómodo, seguro y lleno de encanto, con capacidad para 500 personas o más. Paquetes todo incluido y disponible para eventos nocturnos. También informes al 951 587 5238. Pide tu cotización y asegura tu fecha.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 500 personas"
+   ],
+   [
+    "chispa",
+    "2 albercas y chapoteadero"
+   ],
+   [
+    "todos",
+    "Mobiliario, cocina equipada y bocina"
+   ],
+   [
+    "infantiles",
+    "Cancha, hamacas y juegos"
+   ],
+   [
+    "pin",
+    "Nazareno, Etla · estacionamiento privado"
+   ]
+  ],
+  "cap": 500,
+  "fotos": [
+   "/img/el-campamento/f1.webp",
+   "/img/el-campamento/f2.webp",
+   "/img/el-campamento/f3.webp",
+   "/img/el-campamento/f4.webp"
+  ],
+  "logo": "/img/el-campamento/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "la-magueyera",
   "nombre": "La Magueyera",
   "tipo": "Jardín con palapa y alberca",
