@@ -1,5 +1,55 @@
 [
  {
+  "slug": "salon-ensamble",
+  "nombre": "Salón Ensamble",
+  "tipo": "Salón rústico",
+  "zona": "Xoxocotlán",
+  "direccion": "Prolongación de Aldama 104, Barrio El Rosario, Santa Cruz Xoxocotlán, Oax. C.P. 71230",
+  "mapa_q": "Prolongación de Aldama 104, Barrio El Rosario, Santa Cruz Xoxocotlán, Oaxaca 71230",
+  "tel": "+52 951 177 9315",
+  "lat": null,
+  "lng": null,
+  "pid": "",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Graduaciones",
+   "Aniversarios"
+  ],
+  "facebook": "https://www.facebook.com/profile.php?id=100064688981222",
+  "activo": true,
+  "logo": "/img/ensamble/logo.webp",
+  "lema": "Fusión de sabores",
+  "descripcion": "Un espacio con encanto, estilo rústico y un ambiente acogedor, ideal para compartir momentos inolvidables con tus seres queridos. Excelente ubicación, cerca del centro de Santa Cruz Xoxocotlán, con amplias y hermosas instalaciones. Consulta disponibilidad y agenda una visita para conocer el salón.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 150 invitados"
+   ],
+   [
+    "pin",
+    "Cerca del centro de Xoxocotlán"
+   ],
+   [
+    "chispa",
+    "Estilo rústico y acogedor"
+   ],
+   [
+    "calendario",
+    "Visitas con cita previa"
+   ]
+  ],
+  "fotos": [
+   "/img/ensamble/f1.webp",
+   "/img/ensamble/f2.webp",
+   "/img/ensamble/f3.webp",
+   "/img/ensamble/f4.webp",
+   "/img/ensamble/f5.webp"
+  ]
+ },
+ {
   "slug": "cardenal-oaxaca",
   "nombre": "Cardenal Oaxaca Social Venue",
   "tipo": "Venue boutique",

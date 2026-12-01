@@ -6,7 +6,7 @@ const PALETAS = [
   ['#120B24','#FF2E7E','#FFB21A'], ['#14C4A2','#FFB21A','#120B24']
 ];
 const icon = (n, c='ic') => `<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
-const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales'};
+const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales','Aniversarios':'corazon'};
 
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rnd(seed){let t=seed;return()=>{t+=0x6D2B79F5;let r=Math.imul(t^t>>>15,1|t);r^=r+Math.imul(r^r>>>7,61|r);return((r^r>>>14)>>>0)/4294967296}}
@@ -84,7 +84,7 @@ function iniciaHome(){
     conteo.textContent = `${lista.length} ${lista.length===1?'lugar':'lugares'}${evento!=='Todos'?' para '+evento.toLowerCase().replace('xv años','XV años'):''}`;
     grid.innerHTML = lista.length ? lista.map((s,i)=>`
       <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*40}ms">
-        <div class="portada">${portada(s.slug,s.nombre)}<span class="tipo">${s.tipo}</span>${s.activo?`<span class="verif-mini">${icon('verificado','ic mini')}Verificado</span>`:''}</div>
+        <div class="portada">${s.foto?`<img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">`:portada(s.slug,s.nombre)}<span class="tipo">${s.tipo}</span>${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
         <button class="fav ${f.includes(s.slug)?'on':''}" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
         <div class="info"><h3>${s.nombre}</h3><div class="zona">${icon('pin','ic mini')}${s.zona}</div>
         <div class="etiquetas">${s.eventos.filter(e=>e!=='Posadas').slice(0,3).map(e=>`<span>${icon(EV_ICON[e]||'todos','ic mini')}${e}</span>`).join('')}</div>
@@ -150,7 +150,7 @@ function iniciaPerfil(){
   }
   pinta();
 
-  document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink(s.slug==='demo'?'Hola, vi el perfil de ejemplo de EnQentra y quiero uno así para mi salón.':`Hola, soy de ${s.nombre} y quiero verificar nuestro perfil en EnQentra (enqentramx.com/${s.slug}/).`));
+  document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink(s.slug==='demo'?'Hola, vi el perfil de ejemplo de EnQentra y quiero uno así para mi salón.':`Hola, soy de ${s.nombre} y quiero activar nuestro perfil en EnQentra (enqentramx.com/${s.slug}/).`));
   const f=document.querySelector('.fav-perfil');
   if(f){const p2=()=>{const on=favs().includes(s.slug);f.classList.toggle('on',on);f.innerHTML=icon('corazon')+(on?'Guardado':'Guardar')};p2();
     f.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);p2()};}

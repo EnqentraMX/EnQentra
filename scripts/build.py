@@ -44,7 +44,7 @@ def ic(n, cls="ic"): return f'<svg class="{cls}" aria-hidden="true"><use href="#
 
 EVENTOS = [("Todos", "todos"), ("Posadas", "posadas"), ("Bodas", "bodas"), ("XV años", "xv"), ("Infantiles", "infantiles"),
            ("Bautizos", "bautizos"), ("Cumpleaños", "cumpleanos"), ("Graduaciones", "graduaciones"), ("Empresariales", "empresariales")]
-EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos"})
+EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos", "Aniversarios": "corazon"})
 
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}
@@ -66,7 +66,7 @@ ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-
 def home():
     zonas = len({s["zona"] for s in SALONES})
     chips = "".join(f'<button class="chip{" on" if n=="Todos" else ""}{" temporada" if n=="Posadas" else ""}" data-ev="{n}">{ic(i)}{n}</button>' for n, i in EVENTOS)
-    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo")} for s in SALONES], ensure_ascii=False)
+    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo")} | {"foto": (s.get("fotos") or [None])[0]} for s in SALONES], ensure_ascii=False)
     paso = lambda n, i, col, t, p: f'<div class="paso"><div class="n" style="--c:{col}">{ic(i)}<b>{n}</b></div><h4>{t}</h4><p>{p}</p></div>'
     cuerpo = f"""<body data-pagina="home">{SPRITE}{NAV}
 <section class="hero">{ADORNO}
@@ -96,9 +96,9 @@ def home():
 <ul><li>{ic("camara")}Tu página con galería de fotos, ubicación y reseñas de Google.</li>
 <li>{ic("calendario")}Calendario de fechas ocupadas: deja de contestar "¿tienen el 14?" mil veces.</li>
 <li>{ic("chispa")}Últimos eventos: presume cada boda, XV años y posada que hagas.</li>
-<li>{ic("verificado")}Sello de Verificado y prioridad en el directorio.</li>
+<li>{ic("verificado")}Aparece primero en el directorio con tu logo y tus fotos.</li>
 <li>{ic("whatsapp")}Los clientes te llegan directo a tu WhatsApp. Cero comisiones.</li></ul></div>
-<div class="precio"><span class="tag">{ic("verificado","ic mini")} PERFIL VERIFICADO</span>
+<div class="precio"><span class="tag">{ic("chispa","ic mini")} PERFIL COMPLETO</span>
 <div class="monto">Activa tu perfil</div><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p>
 <a class="btn blanco" data-ventas target="_blank" rel="noopener">{ic("whatsapp")}Quiero más información</a></div>
 </div></section>
@@ -116,11 +116,12 @@ def lista(evs):
 def perfil(s, todos):
     activo = s.get("activo")
     tel_wa = "".join(c for c in s["tel"] if c.isdigit())
-    mapa = f'https://maps.google.com/maps?q={s["lat"]},{s["lng"]}&z=15&output=embed'
+    lugar = s.get("mapa_q") or f'{s["lat"]},{s["lng"]}'
+    mapa = 'https://maps.google.com/maps?' + urllib.parse.urlencode({'q': lugar, 'z': 16, 'output': 'embed'})
     q = {"api": 1, "query": s["nombre"] + " " + s["zona"] + " Oaxaca"}
     if s.get("pid"): q["query_place_id"] = s["pid"]
     resenas = "https://www.google.com/maps/search/?" + urllib.parse.urlencode(q)
-    dq = {"api": 1, "destination": f'{s["lat"]},{s["lng"]}'}
+    dq = {"api": 1, "destination": lugar}
     if s.get("pid"): dq["destination_place_id"] = s["pid"]
     como_llegar = "https://www.google.com/maps/dir/?" + urllib.parse.urlencode(dq)
     tipos = "".join(f"<option>{t}</option>" for t in ["Posada", "Boda", "XV años", "Fiesta infantil", "Bautizo", "Cumpleaños", "Graduación", "Evento empresarial", "Otro evento"])
@@ -131,7 +132,7 @@ def perfil(s, todos):
 <div class="info"><h3>{e(o["nombre"])}</h3><div class="zona">{ic("pin","ic mini")}{e(o["zona"])}</div></div></a>''' for o in otros)
     evs = lista(s["eventos"])
     chips_ev = "".join(f"<span>{ic(EV_ICON.get(x,'todos'),'ic mini')}{e(x)}</span>" for x in s["eventos"])
-    sello = f'<span class="verif">{ic("verificado","ic mini")}Verificado</span>' if activo else '<span class="sinver">Perfil sin verificar</span>'
+    sello = ''
     fb = f'<a class="btn borde" href="{e(s["facebook"])}" target="_blank" rel="noopener">{ic("facebook")}Facebook</a>' if s.get("facebook") else ""
 
     if activo:
@@ -142,7 +143,7 @@ def perfil(s, todos):
         sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
         rec = "".join(f'''<article class="evento"><img src="{e(r["foto"])}" alt="{e(r["tipo"])} en {e(s["nombre"])}" loading="lazy">
 <div><span class="ev-tipo">{ic(EV_ICON.get(r["tipo"],"todos"),"ic mini")}{e(r["tipo"])}</span><b>{e(r["texto"])}</b><small>{e(r["fecha"])}</small></div></article>''' for r in s.get("recientes", []))
-        recientes = f'<div class="bloque"><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>'
+        recientes = f'<div class="bloque"><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>' if rec else ""
         resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2>
 <div class="estrellas">{ic("estrella")*5}</div><p>Opiniones reales de quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Leer reseñas {ic("flecha","ic mini")}</a></div>'''
@@ -150,24 +151,24 @@ def perfil(s, todos):
     else:
         galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("candado","ic mini")}Bloqueada</span></div>
 <div class="galeria bloqueada"><div></div><div></div><div></div><div></div><div></div>
-<div class="candado">{ic("candado")}<b>Fotos próximamente</b><span>Se publican cuando el salón verifica su perfil</span></div></div></div>'''
+<div class="candado">{ic("candado")}<b>Fotos próximamente</b><span>Se publican cuando el salón activa su perfil</span></div></div></div>'''
         sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["nombre"])} es un {e(s["tipo"].lower())} en {e(s["zona"])}, Oaxaca, para {e(evs)}. Elige tu fecha en el calendario y pregunta directo al lugar por WhatsApp por precios, paquetes y capacidad.</p></div>'
         recientes = ""
         resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2><p>Lee lo que dicen quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Ver reseñas {ic("flecha","ic mini")}</a></div>'''
-        dueno = f'''<div class="dueno-banner"><div class="db-ic">{ic("verificado")}</div><div><h3>¿Este es tu salón?</h3><p>Verifícalo: sube fotos, últimos eventos, Facebook y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p></div>
-<a class="btn rosa" data-ventas target="_blank" rel="noopener">Verificar mi salón {ic("flecha","ic mini")}</a></div>'''
+        dueno = f'''<div class="dueno-banner"><div class="db-ic">{ic("verificado")}</div><div><h3>¿Este es tu salón?</h3><p>Actívalo: sube fotos, últimos eventos, Facebook y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p></div>
+<a class="btn rosa" data-ventas target="_blank" rel="noopener">Activar mi salón {ic("flecha","ic mini")}</a></div>'''
 
-    demo_banner = f'<div class="demo-banner">{ic("chispa","ic mini")} Así se ve un perfil verificado en EnQentra · <a data-ventas target="_blank" rel="noopener">Quiero el mío</a></div>' if s.get("demo") else ""
+    demo_banner = f'<div class="demo-banner">{ic("chispa","ic mini")} Así se ve un perfil completo en EnQentra · <a data-ventas target="_blank" rel="noopener">Quiero el mío</a></div>' if s.get("demo") else ""
     hero_bg = f'<img src="{e(s["fotos"][0])}" alt="" class="hero-img">' if activo else ""
     ld = {"@context": "https://schema.org", "@type": "EventVenue", "name": s["nombre"], "telephone": s["tel"],
           "address": {"@type": "PostalAddress", "streetAddress": s["direccion"], "addressRegion": "Oaxaca", "addressCountry": "MX"},
-          "geo": {"@type": "GeoCoordinates", "latitude": s["lat"], "longitude": s["lng"]}, "url": f'{DOMINIO}/{s["slug"]}/'}
+          "url": f'{DOMINIO}/{s["slug"]}/'}
     ld_tag = "" if s.get("demo") else f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     cuerpo = f"""<body data-pagina="perfil">{SPRITE}{demo_banner}{NAV}
 <section class="p-hero{' activo' if activo else ''}"><div class="fondo">{hero_bg}</div><div class="wrap">
 <div class="migas"><a href="/">Inicio</a> / <a href="/#salones">Salones en Oaxaca</a> / {e(s["zona"])}</div>
-<h1>{e(s["nombre"])}</h1>
+<div class="p-titulo">{f'<img class="p-logo" src="{e(s["logo"])}" alt="Logo de {e(s["nombre"])}">' if s.get("logo") else ""}<div><h1>{e(s["nombre"])}</h1>{f'<p class="lema">{e(s["lema"])}</p>' if s.get("lema") else ""}</div></div>
 <div class="p-meta">{sello}<span>{e(s["tipo"])}</span><span>{ic("pin","ic mini")}{e(s["zona"])}</span></div>
 <div class="p-evs">{chips_ev}</div>
 </div></section>
@@ -204,7 +205,7 @@ def perfil(s, todos):
 def main():
     # Posadas: los lugares para adultos también reciben posadas
     for s in SALONES:
-        if s["tipo"] != "Salón infantil" and "Posadas" not in s["eventos"]:
+        if not s.get("activo") and s["tipo"] != "Salón infantil" and "Posadas" not in s["eventos"]:
             s["eventos"] = s["eventos"] + ["Posadas"]
     (PUB / "index.html").write_text(home(), encoding="utf-8")
     for s in SALONES + [DEMO]:
