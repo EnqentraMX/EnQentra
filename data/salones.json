@@ -1,5 +1,59 @@
 [
  {
+  "slug": "nogales-eventos",
+  "nombre": "Jardín de Eventos Nogales",
+  "tipo": "Salón jardín arbolado",
+  "zona": "Santa María Atzompa",
+  "direccion": "Camino Nacional 102, Santa María Atzompa, Oax. C.P. 71220",
+  "mapa_q": "Camino Nacional 102, Santa María Atzompa, Oaxaca 71220",
+  "tel": "+52 951 312 3378",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100076651801529",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Graduaciones",
+   "Bautizos",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Los grandes momentos se celebran en el lugar indicado",
+  "descripcion": "Salón jardín arbolado con decoración nocturna, ideal para tus eventos y reuniones. No solo rentas un salón: creas recuerdos que durarán toda la vida. Paquetes que incluyen mobiliario acojinado, y servicios para que no te preocupes por nada: DJ animador, inflables, decoración personalizada, mantelería, loza y cristalería, y meseros profesionales. Bodas, XV años, cumpleaños, graduaciones, bautizos, talleres, cursos y conferencias. Aparta tu fecha con $1,500 y agenda una visita por WhatsApp.",
+  "datos": [
+   [
+    "todos",
+    "Mobiliario acojinado incluido"
+   ],
+   [
+    "chispa",
+    "DJ, inflables y decoración"
+   ],
+   [
+    "cumpleanos",
+    "Mantelería, loza y meseros"
+   ],
+   [
+    "calendario",
+    "Aparta tu fecha con $1,500"
+   ],
+   [
+    "pin",
+    "Camino Nacional 102, Atzompa"
+   ]
+  ],
+  "desde": 4500,
+  "fotos": [
+   "/img/nogales-eventos/f1.webp",
+   "/img/nogales-eventos/f2.webp",
+   "/img/nogales-eventos/f3.webp",
+   "/img/nogales-eventos/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "casa-ocre",
   "nombre": "Casa Ocre Jardín Boutique",
   "tipo": "Jardín boutique con alberca",
