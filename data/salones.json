@@ -1,5 +1,53 @@
 [
  {
+  "slug": "jardines-de-brenamiel",
+  "nombre": "Jardines de Brenamiel",
+  "tipo": "Jardín con alberca",
+  "zona": "Brenamiel, Oaxaca",
+  "direccion": "Av. Ferrocarril 218, Oaxaca de Juárez, Oax. C.P. 68025",
+  "tel": "+52 951 346 0667",
+  "lat": 17.0538,
+  "lng": -96.71533,
+  "facebook": "https://www.facebook.com/profile.php?id=100089901683257",
+  "eventos": [
+   "Cumpleaños",
+   "XV años",
+   "Bautizos",
+   "Infantiles",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Un espacio increíble para festejar tus eventos",
+  "descripcion": "Jardines de Brenamiel es un espacio increíble para festejar tus eventos. Alberca rodeada de terraza techada, pista amplia y área de jardín, lista para fiestas de día o de noche. Agenda tu fecha por WhatsApp y cotiza sin compromiso.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca con iluminación"
+   ],
+   [
+    "todos",
+    "Terraza techada y pista amplia"
+   ],
+   [
+    "calendario",
+    "Eventos de día y de noche"
+   ],
+   [
+    "pin",
+    "Av. Ferrocarril 218, Oaxaca"
+   ]
+  ],
+  "fotos": [
+   "/img/jardines-de-brenamiel/f1.webp",
+   "/img/jardines-de-brenamiel/f2.webp",
+   "/img/jardines-de-brenamiel/f3.webp",
+   "/img/jardines-de-brenamiel/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "raices-party-room",
   "nombre": "Raíces Party Room",
   "tipo": "Salón con alberca y cancha",
