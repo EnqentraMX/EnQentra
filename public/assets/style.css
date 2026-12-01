@@ -361,3 +361,7 @@ section[id]{scroll-margin-top:72px}
 .logo .wm b{background:linear-gradient(135deg,#FF2E7E,#B04BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
 .logo small{font-size:.62rem;font-weight:700;letter-spacing:.18em;opacity:.6;margin-left:2px;align-self:flex-end;padding-bottom:4px}
 footer .logo svg{width:30px;height:30px}footer .logo .wm{font-size:1.3rem;color:#fff}
+.galeria.foto:has(>a:nth-child(3):last-child){grid-template-columns:2fr 1fr}
+.galeria.foto:has(>a:nth-child(4):last-child)>a:last-child{grid-column:span 2}
+.galeria.foto:has(>a:nth-child(2):last-child){grid-template-columns:1fr 1fr;grid-template-rows:260px}
+.galeria.foto:has(>a:nth-child(2):last-child)>a:first-child{grid-row:auto}
