@@ -1,5 +1,59 @@
 [
  {
+  "slug": "jardin-de-la-luna",
+  "nombre": "El Jardín de la Luna",
+  "tipo": "Salón jardín con área techada",
+  "zona": "San Miguel Etla",
+  "direccion": "Emiliano Zapata esq. 10 de Abril, San Miguel Etla, San Juan Bautista Guelache, Oax. C.P. 68234",
+  "tel": "+52 951 228 5963",
+  "lat": 17.21078,
+  "lng": -96.787314,
+  "facebook": "https://www.facebook.com/Darieluco/",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Graduaciones",
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "Posadas"
+  ],
+  "lema": "La vida se mide en momentos felices",
+  "descripcion": "La vida no se mide en minutos, sino en momentos felices. Te presentamos un excelente espacio para llevar a cabo tu evento: área techada, amplio jardín y espacio para carpa y pista. Paquetes con mobiliario y espacio para 50 personas ($4,300) o 100 personas ($5,000), que incluyen mesas redondas, sillas plegables, mantelería blanca, hieleras, cocina con parrilla y gas, y sanitarios con insumos. También cotizaciones al 951 223 6360.",
+  "datos": [
+   [
+    "usuarios",
+    "Paquetes para 50 y 100 personas"
+   ],
+   [
+    "todos",
+    "Mesas, sillas y mantelería incluidas"
+   ],
+   [
+    "cumpleanos",
+    "Cocina con parrilla y gas"
+   ],
+   [
+    "chispa",
+    "Área techada y amplio jardín"
+   ],
+   [
+    "pin",
+    "San Miguel Etla"
+   ]
+  ],
+  "cap": 100,
+  "desde": 4300,
+  "fotos": [
+   "/img/jardin-de-la-luna/f1.webp",
+   "/img/jardin-de-la-luna/f2.webp",
+   "/img/jardin-de-la-luna/f3.webp",
+   "/img/jardin-de-la-luna/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "quinta-chelita",
   "nombre": "Quinta Chelita",
   "tipo": "Quinta con capilla y salón",
