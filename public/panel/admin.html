@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Seguimiento · EnQentra</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#1E1512;--barro:#B5532C;--cempa:#E8A23B;--jade:#3F5B4A;--papel:#FBF8F2;--linea:#E8DFD1;--gris:#7A6E66}
+*{box-sizing:border-box;margin:0}body{font-family:Manrope,system-ui,sans-serif;background:var(--papel);color:var(--noche)}
+header{background:var(--noche);color:#fff;padding:18px}header b{color:var(--cempa)}h1{font-size:1.3rem;margin-top:6px}
+main{max-width:720px;margin:0 auto;padding:14px}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.res div{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:12px;text-align:center}.res b{display:block;font-size:1.5rem}.res span{font-size:.75rem;color:var(--gris)}
+.filtro{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}.filtro button{border:1px solid var(--linea);background:#fff;border-radius:99px;padding:8px 14px;font:inherit;font-weight:700;font-size:.85rem;white-space:nowrap}.filtro .on{background:var(--noche);color:#fff}
+.s{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.s .n{display:flex;justify-content:space-between;gap:8px;align-items:center}.s .n b{font-size:1rem}
+.tag{font-size:.72rem;font-weight:800;padding:4px 8px;border-radius:8px;white-space:nowrap}.si{background:#e2efe6;color:var(--jade)}.no{background:#f6e3da;color:var(--barro)}.pag{background:var(--cempa);color:var(--noche)}
+.s .d{display:flex;gap:14px;margin-top:8px;font-size:.85rem;color:var(--gris);flex-wrap:wrap}.s .d strong{color:var(--noche)}
+.s a{color:var(--barro);font-weight:700;font-size:.85rem;text-decoration:none}
+.err{padding:40px;text-align:center}
+</style></head><body>
+<header><div>en<b>q</b>entra · seguimiento</div><h1>¿Quién abrió su perfil?</h1></header>
+<main id="m"><p>Cargando…</p></main>
+<script>
+(async()=>{
+const m=document.getElementById('m'), tok=new URLSearchParams(location.hash.slice(1)).get('t')||'';
+const r=await fetch('/api/stats',{headers:{authorization:'Bearer '+tok},cache:'no-store'});
+if(!r.ok){m.innerHTML='<p class="err">Enlace no válido.</p>';return;}
+const st=await r.json(), lista=await fetch('/d/_lista.json',{cache:'no-store'}).then(r=>r.json());
+const mes=new Date().toISOString().slice(0,7);
+const f=x=>{if(!x)return'';const d=new Date(x);return d.toLocaleDateString('es-MX',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'});};
+const filas=lista.map(s=>({...s,...(st[s.slug]||{v:0,wa:0,d:0})}));
+let filtro='todos';
+function pinta(){
+  const tot=filas.reduce((a,s)=>({v:a.v+(s.m?.[mes]?.v||0),wa:a.wa+(s.m?.[mes]?.wa||0),ab:a.ab+(s.d?1:0)}),{v:0,wa:0,ab:0});
+  const vis=filas.filter(s=>filtro==='todos'||(filtro==='no'?!s.d&&!s.pagado:filtro==='si'?s.d&&!s.pagado:s.pagado)).sort((a,b)=>(b.dl||'').localeCompare(a.dl||'')||b.v-a.v);
+  m.innerHTML=`<div class="res"><div><b>${tot.ab}/${filas.length}</b><span>abrieron su perfil</span></div><div><b>${tot.v}</b><span>visitas este mes</span></div><div><b>${tot.wa}</b><span>clics a WhatsApp este mes</span></div></div>
+  <div class="filtro">${[['todos','Todos'],['no','No lo han abierto'],['si','Lo abrieron'],['pag','Pagados']].map(([k,t])=>`<button data-f="${k}" class="${filtro===k?'on':''}">${t}</button>`).join('')}</div>`+
+  vis.map(s=>`<div class="s"><div class="n"><b>${s.nombre}</b>${s.pagado?'<span class="tag pag">PAGADO</span>':s.d?`<span class="tag si">✓ Abrió · ${s.d}×</span>`:'<span class="tag no">✗ No lo ha abierto</span>'}</div>
+  <div class="d">${s.d?`<span>Última vez: <strong>${f(s.dl)}</strong></span>`:''}<span>Visitas: <strong>${s.v||0}</strong></span><span>Clics WhatsApp: <strong>${s.wa||0}</strong></span></div>
+  <div class="d"><a href="/${s.slug}/" target="_blank">Ver perfil</a><a href="https://wa.me/${s.tel.replace(/\D/g,'')}" target="_blank">WhatsApp ${s.tel.replace('+52 ','')}</a></div></div>`).join('');
+  m.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;pinta();});
+}
+pinta();
+})();
+</script></body></html>

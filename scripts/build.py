@@ -63,7 +63,7 @@ NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-lab
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=9"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=10"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -230,6 +230,7 @@ def main():
     for s in SALONES:
         if s.get("activo"):
             (PUB / "d" / f'{s["slug"]}.json').write_text(json.dumps({k: s.get(k) for k in ("slug", "nombre", "tel", "fotos", "recientes", "ocupadas", "descripcion", "cap", "desde", "facebook", "instagram")}, ensure_ascii=False), encoding="utf-8")
+    (PUB / "d" / "_lista.json").write_text(json.dumps([{"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "pagado": s.get("pagado")} for s in SALONES if s.get("activo")], ensure_ascii=False), encoding="utf-8")
     urls = [DOMINIO + "/"] + [f'{DOMINIO}/{s["slug"]}/' for s in SALONES]
     (PUB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
     (PUB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /demo/\nDisallow: /panel/\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")

@@ -217,7 +217,19 @@ async function aplicaResumen(){
   const r=await conTiempo(fetch('/api/resumen').then(x=>x.ok?x.json():null).catch(()=>null),1500); if(!r||!window.SALONES) return;
   window.SALONES.forEach(s=>{const o=r[s.slug]; if(!o) return; if(o.foto) s.foto=o.foto; if(o.cap) s.cap=o.cap; if(o.desde) s.desde=o.desde;});
 }
+function cuenta(slug,t){try{fetch('/api/ev',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug,t}),keepalive:true});}catch(e){}}
+function rastrea(){
+  const s=window.SALON; if(!s||s.slug==='demo') return;
+  const u=new URL(location.href);
+  if(u.searchParams.has('d')){u.searchParams.delete('d');history.replaceState(null,'',u.pathname+(u.search||'')+u.hash);
+    try{localStorage.setItem('enq-dueno-'+s.slug,'1');}catch(e){} cuenta(s.slug,'d'); return;}
+  let dueno=false; try{dueno=localStorage.getItem('enq-dueno-'+s.slug)==='1';}catch(e){}
+  if(dueno) return;
+  try{if(!sessionStorage.getItem('enq-v-'+s.slug)){sessionStorage.setItem('enq-v-'+s.slug,'1');cuenta(s.slug,'v');}}catch(e){cuenta(s.slug,'v');}
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]'); if(a) cuenta(s.slug,'wa');},true);
+}
 document.addEventListener('DOMContentLoaded',async()=>{
+  if(document.body.dataset.pagina==='perfil') rastrea();
   if(document.body.dataset.pagina==='perfil') await aplicaPanel();
   if(document.body.dataset.pagina==='home') await aplicaResumen();
   visor();

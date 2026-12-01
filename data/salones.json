@@ -1,5 +1,58 @@
 [
  {
+  "slug": "la-escondida-jardin",
+  "nombre": "La Escondida Jardín",
+  "tipo": "Jardín con alberca",
+  "zona": "Aguayo, Xoxocotlán",
+  "direccion": "Aguayo, Santa Cruz Xoxocotlán, Oax. C.P. 71232",
+  "tel": "+52 951 321 1487",
+  "lat": 17.011595,
+  "lng": -96.751758,
+  "facebook": "https://www.facebook.com/ELSITIOBOTANERO",
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Un hermoso espacio alejado del ruido",
+  "descripcion": "Un hermoso y agradable espacio alejado del ruido, listo para disfrutar y celebrar. Ideal para eventos pequeños: contamos con alberca, área de juegos, área verde, regaderas y cocina, con capacidad para 120 personas. Contáctanos por WhatsApp para apartar tu fecha.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 120 personas"
+   ],
+   [
+    "chispa",
+    "Alberca y regaderas"
+   ],
+   [
+    "infantiles",
+    "Área de juegos y área verde"
+   ],
+   [
+    "cumpleanos",
+    "Cocina y área techada"
+   ],
+   [
+    "pin",
+    "Aguayo, Xoxocotlán"
+   ]
+  ],
+  "cap": 120,
+  "fotos": [
+   "/img/la-escondida-jardin/f1.webp",
+   "/img/la-escondida-jardin/f2.webp",
+   "/img/la-escondida-jardin/f3.webp",
+   "/img/la-escondida-jardin/f4.webp",
+   "/img/la-escondida-jardin/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "quinta-placida",
   "nombre": "Quinta Plácida",
   "tipo": "Quinta con jardín y área techada",
@@ -45,7 +98,8 @@
    "/img/quinta-placida/f4.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "pagado": "2026-12-01"
  },
  {
   "slug": "biaani-beu",
@@ -350,7 +404,8 @@
    "/img/salon-alberca-emilio/f4.webp"
   ],
   "pid": "",
-  "activo": true
+  "activo": true,
+  "pagado": "2026-12-01"
  },
  {
   "slug": "salon-terracota",

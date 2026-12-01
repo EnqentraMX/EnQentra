@@ -25,7 +25,7 @@ export default {
     const u = new URL(req.url), p = u.pathname.split("/").filter(Boolean); // api, ...
     if (p[0] !== "api") return env.ASSETS.fetch(req);
     try {
-      if (p[1] === "auth" && req.method === "POST") { const s = await quien(req); return s ? J({ slug: s }) : J({ error: "Enlace no válido" }, 401); }
+      if (p[1] === "auth" && req.method === "POST") { const s = await quien(req); return s && s !== "__admin__" ? J({ slug: s }) : J({ error: "Enlace no válido" }, 401); }
 
       if (p[1] === "s" && p[2]) {
         const slug = p[2];
@@ -43,6 +43,23 @@ export default {
           await env.PANEL.put("resumen", JSON.stringify(res));
           return J({ ok: true });
         }
+      }
+
+      if (p[1] === "ev" && req.method === "POST") {
+        const { slug, t } = await req.json().catch(() => ({}));
+        if (!/^[a-z0-9-]{2,60}$/.test(slug || "") || !["v", "wa", "d"].includes(t)) return J({ ok: false }, 400);
+        const st = (await env.PANEL.get("stats", "json")) || {};
+        const x = st[slug] || (st[slug] = { v: 0, wa: 0, d: 0 });
+        const ahora = new Date().toISOString(), mes = ahora.slice(0, 7);
+        x[t] = (x[t] || 0) + 1;
+        if (t === "d") { x.d1 = x.d1 || ahora; x.dl = ahora; }
+        else { x.m = x.m || {}; x.m[mes] = x.m[mes] || { v: 0, wa: 0 }; x.m[mes][t]++; }
+        await env.PANEL.put("stats", JSON.stringify(st));
+        return J({ ok: true });
+      }
+      if (p[1] === "stats") {
+        if (await quien(req) !== "__admin__") return J({ error: "Sin permiso" }, 401);
+        return J((await env.PANEL.get("stats", "json")) || {});
       }
 
       if (p[1] === "resumen") return J((await env.PANEL.get("resumen", "json")) || {}, 200, { "cache-control": "public, max-age=30" });
