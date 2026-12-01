@@ -1,5 +1,58 @@
 [
  {
+  "slug": "neapolis-jardin",
+  "nombre": "Neápolis Jardín de Eventos",
+  "tipo": "Jardín de eventos con área techada",
+  "zona": "Santa Cruz Xoxocotlán",
+  "direccion": "C. Benito Juárez 124, Col. Jerusalén, Santa Cruz Xoxocotlán, Oax. C.P. 71235 (a 5 min de Walmart Símbolos Patrios)",
+  "tel": "+52 951 321 8058",
+  "lat": 17.0275463,
+  "lng": -96.7153453,
+  "pid": "ChIJjYDh2zwjx4URAOEBNVfnSAI",
+  "facebook": "https://www.facebook.com/neapoliscj",
+  "eventos": [
+   "Posadas",
+   "Cumpleaños",
+   "Bautizos",
+   "Infantiles",
+   "XV años",
+   "Empresariales",
+   "Reuniones familiares"
+  ],
+  "lema": "El lugar para reunir a los tuyos",
+  "descripcion": "Un espacio con todo incluido y excelente ubicación, a solo 20 metros de la nueva carretera al aeropuerto, a 5 minutos de Walmart Símbolos Patrios y a 15 minutos del centro de Oaxaca. Área techada, mesas, sillas, bocina, hielera, cocineta equipada, sanitarios separados, juegos infantiles e iluminación vintage y de fiesta. Renta desde 10 horas. Servicios adicionales: meseros, bebidas, inflable, toro mecánico, loza, decoración, mobiliario y mantelería. Escríbenos con tu fecha y número de invitados y agenda tu visita.",
+  "datos": [
+   [
+    "calendario",
+    "Paquetes de 10 horas"
+   ],
+   [
+    "todos",
+    "Mobiliario, bocina y cocineta equipada"
+   ],
+   [
+    "infantiles",
+    "Juegos infantiles e iluminación de fiesta"
+   ],
+   [
+    "chispa",
+    "Extras: meseros, inflable y toro mecánico"
+   ],
+   [
+    "pin",
+    "A 5 min de Walmart Símbolos Patrios"
+   ]
+  ],
+  "desde": 4500,
+  "fotos": [
+   "/img/neapolis-jardin/f1.webp",
+   "/img/neapolis-jardin/f2.webp",
+   "/img/neapolis-jardin/f3.webp",
+   "/img/neapolis-jardin/f4.webp"
+  ],
+  "activo": true
+ },
+ {
   "slug": "le-bambu",
   "nombre": "Le Bambú",
   "tipo": "Salón techado para eventos y reuniones",
@@ -1304,24 +1357,6 @@
   "pid": "ChIJT92IdwAfx4URHTCKNXJv2zE",
   "eventos": [
    "Infantiles",
-   "Cumpleaños"
-  ],
-  "facebook": "",
-  "activo": false
- },
- {
-  "slug": "neapolis-jardin",
-  "nombre": "Neápolis Jardín de Eventos",
-  "tipo": "Jardín",
-  "zona": "Xoxocotlán",
-  "direccion": "C. Benito Juárez 124, Col. Jerusalén, Santa Cruz Xoxocotlán",
-  "tel": "+52 951 321 8058",
-  "lat": 17.0275463,
-  "lng": -96.7153453,
-  "pid": "ChIJjYDh2zwjx4URAOEBNVfnSAI",
-  "eventos": [
-   "Bodas",
-   "Bautizos",
    "Cumpleaños"
   ],
   "facebook": "",
