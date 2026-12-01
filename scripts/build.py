@@ -1,147 +1,219 @@
-"""Genera el sitio estático de EnQentra a partir de data/salones.json.
+"""Genera el sitio estático de EnQentra a partir de data/salones.json (+ data/demo.json).
 Uso: python3 scripts/build.py   (escribe en public/)"""
 import json, html, pathlib, urllib.parse
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PUB = RAIZ / "public"
 SALONES = json.loads((RAIZ / "data" / "salones.json").read_text(encoding="utf-8"))
+DEMO = json.loads((RAIZ / "data" / "demo.json").read_text(encoding="utf-8"))
 DOMINIO = "https://enqentramx.com"
-CIUDAD = "Oaxaca"
+WA_VENTAS = "529511836468"  # mismo WhatsApp que LicLink
 e = html.escape
 
+# ---------- íconos (línea 24px) ----------
+ICONOS = {
+ "todos": '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
+ "bodas": '<circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M7.5 6.5h3L9 9zM7.5 6.5l1.5-2 1.5 2"/>',
+ "xv": '<path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/><circle cx="12" cy="14.5" r="1.3"/>',
+ "infantiles": '<ellipse cx="12" cy="9" rx="5.5" ry="6.5"/><path d="M12 15.5l-1.2 1.7h2.4zM12 17.2c0 2-2.5 1.8-2.5 4"/><path d="M9.5 6.5a3 3 0 0 1 2-1.8"/>',
+ "bautizos": '<path d="M3.5 13.5c3.2 0 5.5-2.4 6.5-5.5 1 3 3.3 4.2 6 4.2l4.5-3.2-1.3 5c-1.2 3.6-4.6 6-8.7 6H6.3L3.5 21z"/><circle cx="17.5" cy="9.8" r=".6"/>',
+ "cumpleanos": '<path d="M4 20.5h16v-7.5H4z"/><path d="M4 16c2.2 1.6 4.2 1.6 6 0s3.8-1.6 6 0 3.6 1.6 4 0"/><path d="M12 13V9.5"/><path d="M12 7.5c-1.3-.9-.6-2.8 0-4 .6 1.2 1.3 3.1 0 4z"/>',
+ "graduaciones": '<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5V16c3.5 2.4 8.5 2.4 12 0v-4.5"/><path d="M22 9.5v5"/>',
+ "empresariales": '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V7M3 13h18M11 13v2h2v-2"/>',
+ "posadas": '<path d="M12 2.5l1.6 4.3 4.6-1.1-2.3 4.1 4.1 2.4-4.6 1 .6 4.7L12 14.8l-4 3.1.6-4.7-4.6-1 4.1-2.4-2.3-4.1 4.6 1.1z"/><path d="M9 18.5l-1 3M12 17.5v4M15 18.5l1 3"/>',
+ "pin": '<path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/>',
+ "corazon": '<path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 6.6a4.5 4.5 0 0 1 8 2.9C20 15.2 12 20 12 20z"/>',
+ "calendario": '<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="8" cy="14.5" r=".9"/><circle cx="12" cy="14.5" r=".9"/><circle cx="16" cy="14.5" r=".9"/>',
+ "whatsapp": '<path d="M4 20.5l1.4-4.2A8.3 8.3 0 1 1 8.4 19z"/><path d="M9 8.6c-.3 2.9 3 6.2 6.3 6.3l1.2-1.4-1.9-1-1 .9c-1.1-.4-2.4-1.7-2.8-2.8l.9-1-1-1.9z"/>',
+ "facebook": '<path d="M14.5 21v-7.5h2.8l.5-3.4h-3.3V8.2c0-1 .4-1.7 1.8-1.7h1.6v-3a20 20 0 0 0-2.4-.1c-2.6 0-4.3 1.5-4.3 4.4v2.3H8.3v3.4h2.9V21"/>',
+ "google": '<path d="M20.5 12.2c0-.6-.1-1.2-.2-1.8H12v3.4h4.8a4.2 4.2 0 0 1-1.8 2.7 6 6 0 1 1 .4-9l2.4-2.4A9.4 9.4 0 1 0 21.4 12z"/>',
+ "estrella": '<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/>',
+ "tel": '<path d="M5.5 3.5h3.3l1.8 4.6-2.3 1.4a11 11 0 0 0 6.2 6.2l1.4-2.3 4.6 1.8v3.3a2 2 0 0 1-2.1 2A16.6 16.6 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z"/>',
+ "ruta": '<path d="M3.5 11l17-7.5-7.5 17-1.9-7.6z"/>',
+ "verificado": '<path d="M12 2.5l2.3 1.7 2.9-.1.9 2.7 2.4 1.7-.9 2.7.9 2.7-2.4 1.7-.9 2.7-2.9-.1L12 21.5l-2.3-1.7-2.9.1-.9-2.7-2.4-1.7.9-2.7-.9-2.7 2.4-1.7.9-2.7 2.9.1z"/><path d="M8.7 12.2l2.3 2.3 4.4-4.6"/>',
+ "camara": '<path d="M3.5 8h3.4l1.8-2.8h6.6L17.1 8h3.4v12h-17z"/><circle cx="12" cy="13.8" r="3.6"/>',
+ "usuarios": '<circle cx="9" cy="8" r="3.4"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><path d="M15.5 4.8a3.4 3.4 0 0 1 0 6.4M18 14.2A6.2 6.2 0 0 1 21.2 20"/>',
+ "buscar": '<circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/>',
+ "flecha": '<path d="M5 12h14M13.5 6l6 6-6 6"/>',
+ "candado": '<rect x="5" y="10.5" width="14" height="10.5" rx="2.5"/><path d="M8.3 10.5V7.4a3.7 3.7 0 0 1 7.4 0v3.1"/><circle cx="12" cy="15.6" r="1.2"/>',
+ "chispa": '<path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M6.3 17.7l2.4-2.4M15.3 8.7l2.4-2.4"/>',
+}
+SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + "".join(
+    f'<symbol id="i-{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>' for k, v in ICONOS.items()) + "</svg>"
+def ic(n, cls="ic"): return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{n}"/></svg>'
+
+EVENTOS = [("Todos", "todos"), ("Posadas", "posadas"), ("Bodas", "bodas"), ("XV años", "xv"), ("Infantiles", "infantiles"),
+           ("Bautizos", "bautizos"), ("Cumpleaños", "cumpleanos"), ("Graduaciones", "graduaciones"), ("Empresariales", "empresariales")]
+EV_ICON = dict(EVENTOS); EV_ICON.update({"Empresarial": "empresariales", "Boda": "bodas", "Bautizo": "bautizos"})
+
 HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
+<title>{titulo}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{extra}
 <meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta name="theme-color" content="#120B24">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23FF2E7E'/><text x='50' y='70' text-anchor='middle' font-size='62' font-weight='800' fill='white' font-family='sans-serif'>Q</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=3"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra<small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>"""
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">en<span class="q">Q</span>entra</a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script src="/assets/app.js"></script></body></html>"""
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=3"></script></body></html>""" % WA_VENTAS
 
-EVENTOS = [("Todos", "✨"), ("Bodas", "💍"), ("XV años", "👑"), ("Infantiles", "🎈"), ("Bautizos", "🕊️"),
-           ("Cumpleaños", "🎂"), ("Graduaciones", "🎓"), ("Empresariales", "💼")]
+ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
 def home():
     zonas = len({s["zona"] for s in SALONES})
-    chips = "".join(f'<button class="chip{" on" if n=="Todos" else ""}" data-ev="{n}"><i>{ic}</i>{n}</button>' for n, ic in EVENTOS)
-    datos = json.dumps([{k: s[k] for k in ("slug", "nombre", "tipo", "zona", "eventos")} for s in SALONES], ensure_ascii=False)
-    cuerpo = f"""<body data-pagina="home">{NAV}
-<section class="hero"><div class="picado"></div>
-<span class="burbuja" style="width:180px;height:180px;right:8%;top:30%;background:radial-gradient(circle at 30% 30%,#FFB21A,#FF2E7E)"></span>
-<span class="burbuja" style="width:90px;height:90px;right:24%;bottom:14%;background:radial-gradient(circle at 30% 30%,#14C4A2,#2F6BFF);animation-delay:-3s"></span>
-<div class="wrap" style="position:relative;z-index:2">
-<h1>El lugar para tu <span class="gira"><span>boda</span></span> en Oaxaca.</h1>
-<p class="lead">Salones, jardines y quintas en un solo lugar. Elige la fecha, compara y pregunta directo al salón por WhatsApp. Sin intermediarios.</p>
-<form class="buscador" onsubmit="return false"><input id="q" placeholder="Busca salón o zona: Xoxo, Centro…" autocomplete="off"><button id="buscar">Buscar</button></form>
+    chips = "".join(f'<button class="chip{" on" if n=="Todos" else ""}{" temporada" if n=="Posadas" else ""}" data-ev="{n}">{ic(i)}{n}</button>' for n, i in EVENTOS)
+    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo")} for s in SALONES], ensure_ascii=False)
+    paso = lambda n, i, col, t, p: f'<div class="paso"><div class="n" style="--c:{col}">{ic(i)}<b>{n}</b></div><h4>{t}</h4><p>{p}</p></div>'
+    cuerpo = f"""<body data-pagina="home">{SPRITE}{NAV}
+<section class="hero">{ADORNO}
+<div class="wrap" style="position:relative;z-index:3">
+<a class="temporada-tag" href="#salones" data-filtro="Posadas">{ic("posadas")} Temporada de posadas · aparta tu fecha</a>
+<h1>El lugar para tu <span class="gira"><span>posada</span></span> en Oaxaca.</h1>
+<p class="lead">Salones, jardines y quintas en un solo lugar. Elige la fecha, compara y pregunta directo al salón por WhatsApp.</p>
+<form class="buscador" onsubmit="return false">{ic("buscar")}<input id="q" placeholder="Busca salón o zona: Xoxo, Centro…" autocomplete="off"><button id="buscar">Buscar</button></form>
 <div class="stats"><div><b>{len(SALONES)}</b><span>lugares para eventos</span></div><div><b>{zonas}</b><span>zonas de Oaxaca</span></div><div><b>0%</b><span>comisión por reservar</span></div></div>
 </div></section>
 
 <section class="directorio" id="salones"><div class="wrap">
-<h2 class="titulo">¿Qué vas a celebrar?</h2><p class="sub">Filtra por tipo de evento y zona. Guarda tus favoritos con ♥ para comparar.</p>
+<div class="dir-top"><div><span class="kicker">Directorio</span><h2 class="titulo">¿Qué vas a celebrar?</h2><p class="sub">Filtra por tipo de evento y zona. Guarda tus favoritos con {ic("corazon","ic mini")} para comparar.</p></div>
+<label class="sel">{ic("pin")}<select id="zona" aria-label="Zona"><option value="Todas">Todas las zonas</option></select></label></div>
 <div class="filtros">{chips}</div>
-<div class="barra"><span class="conteo" id="conteo"></span><select id="zona" aria-label="Zona"><option>Todas</option></select></div>
+<p class="conteo" id="conteo"></p>
 <div class="grid" id="grid"></div></div></section>
 
 <section class="como" id="como"><div class="wrap">
-<h2 class="titulo">Tu evento, en 3 pasos.</h2>
-<div class="pasos">
-<div class="paso"><div class="n" style="background:var(--rosa)">1</div><h4>Explora</h4><p>Filtra por tipo de evento y zona. Guarda en tu lista los que te gusten.</p></div>
-<div class="paso"><div class="n" style="background:var(--morado)">2</div><h4>Elige tu fecha</h4><p>En cada salón marca el día en el calendario, tu tipo de evento y cuántos invitados esperas.</p></div>
-<div class="paso"><div class="n" style="background:var(--jade)">3</div><h4>Pregunta directo</h4><p>Te abrimos WhatsApp con el mensaje listo para el salón. Ellos te responden con precios y paquetes.</p></div>
-</div></div></section>
+<span class="kicker">Cómo funciona</span><h2 class="titulo">Tu evento, en 3 pasos.</h2>
+<div class="pasos">{paso(1,"buscar","var(--rosa)","Explora","Filtra por tipo de evento y zona. Guarda en tu lista los que te gusten.")}
+{paso(2,"calendario","var(--morado)","Elige tu fecha","Marca el día en el calendario del salón, tu tipo de evento y cuántos invitados esperas.")}
+{paso(3,"whatsapp","var(--jade)","Pregunta directo","Te abrimos WhatsApp con el mensaje listo. El salón te responde con precios y paquetes.")}</div></div></section>
 
-<section class="duenos" id="duenos"><div class="wrap grid2">
-<div><h2 class="titulo">¿Tienes un salón?<br>Que te <span style="color:var(--cempa)">enQentren</span>.</h2>
-<ul><li>Tu propia página con fotos, ubicación en mapa y reseñas de Google.</li>
-<li>Calendario de fechas ocupadas: deja de contestar "¿tienen el 14?" mil veces.</li>
-<li>Panel para actualizar fotos, paquetes y fechas tú mismo.</li>
-<li>Los clientes te llegan directo a tu WhatsApp. Cero comisiones.</li></ul></div>
-<div class="precio"><span class="tag">PARA SALONES</span>
-<div class="monto" style="font-size:clamp(2.4rem,4.5vw,3.4rem)">Activa tu perfil</div><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p>
-<a class="btn blanco" data-ventas target="_blank" rel="noopener">Quiero más información →</a></div>
+<section class="duenos" id="duenos">{ADORNO}<div class="wrap grid2" style="position:relative;z-index:3">
+<div><span class="kicker claro">Para salones</span><h2 class="titulo">¿Tienes un salón?<br>Que te <span style="color:var(--cempa)">enQentren</span>.</h2>
+<ul><li>{ic("camara")}Tu página con galería de fotos, ubicación y reseñas de Google.</li>
+<li>{ic("calendario")}Calendario de fechas ocupadas: deja de contestar "¿tienen el 14?" mil veces.</li>
+<li>{ic("chispa")}Últimos eventos: presume cada boda, XV años y posada que hagas.</li>
+<li>{ic("verificado")}Sello de Verificado y prioridad en el directorio.</li>
+<li>{ic("whatsapp")}Los clientes te llegan directo a tu WhatsApp. Cero comisiones.</li></ul></div>
+<div class="precio"><span class="tag">{ic("verificado","ic mini")} PERFIL VERIFICADO</span>
+<div class="monto">Activa tu perfil</div><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p>
+<a class="btn blanco" data-ventas target="_blank" rel="noopener">{ic("whatsapp")}Quiero más información</a></div>
 </div></section>
-<button class="milista" aria-label="Mi lista"><span>Mi lista</span><b>0</b></button>
+<button class="milista" aria-label="Mi lista">{ic("corazon")}<span>Mi lista</span><b>0</b></button>
 <script>window.SALONES={datos};</script>
 {FOOT}"""
-    titulo = "EnQentra · Salones de eventos en Oaxaca: bodas, XV años, infantiles"
-    desc = "Encuentra salones, jardines y quintas para tu evento en Oaxaca. Elige fecha y pregunta directo por WhatsApp."
-    return HEAD.format(titulo=e(titulo), desc=e(desc), url=DOMINIO + "/") + cuerpo
+    titulo = "EnQentra · Salones de eventos en Oaxaca: posadas, bodas, XV años, infantiles"
+    desc = "Encuentra salones, jardines y quintas para tu posada o evento en Oaxaca. Elige fecha y pregunta directo por WhatsApp."
+    return HEAD.format(titulo=e(titulo), desc=e(desc), url=DOMINIO + "/", extra="") + cuerpo
 
-def perfil(s):
+def lista(evs):
+    evs = [x.lower().replace("xv años", "XV años") for x in evs]
+    return ", ".join(evs[:-1]) + " y " + evs[-1] if len(evs) > 1 else evs[0]
+
+def perfil(s, todos):
+    activo = s.get("activo")
     tel_wa = "".join(c for c in s["tel"] if c.isdigit())
-    mapa = f'https://maps.google.com/maps?q={s["lat"]},{s["lng"]}&z=16&output=embed'
-    resenas = "https://www.google.com/maps/search/?" + urllib.parse.urlencode({"api": 1, "query": s["nombre"], "query_place_id": s["pid"]})
-    como_llegar = "https://www.google.com/maps/dir/?" + urllib.parse.urlencode({"api": 1, "destination": f'{s["lat"]},{s["lng"]}', "destination_place_id": s["pid"]})
-    evs = ", ".join(s["eventos"][:-1]) + " y " + s["eventos"][-1] if len(s["eventos"]) > 1 else s["eventos"][0]
-    tipos = "".join(f"<option>{t}</option>" for t in ["Boda", "XV años", "Fiesta infantil", "Bautizo", "Cumpleaños", "Graduación", "Evento empresarial", "Otro evento"])
-    otros = [o for o in SALONES if o["slug"] != s["slug"] and (o["zona"] == s["zona"] or o["tipo"] == s["tipo"])][:3]
+    mapa = f'https://maps.google.com/maps?q={s["lat"]},{s["lng"]}&z=15&output=embed'
+    q = {"api": 1, "query": s["nombre"] + " " + s["zona"] + " Oaxaca"}
+    if s.get("pid"): q["query_place_id"] = s["pid"]
+    resenas = "https://www.google.com/maps/search/?" + urllib.parse.urlencode(q)
+    dq = {"api": 1, "destination": f'{s["lat"]},{s["lng"]}'}
+    if s.get("pid"): dq["destination_place_id"] = s["pid"]
+    como_llegar = "https://www.google.com/maps/dir/?" + urllib.parse.urlencode(dq)
+    tipos = "".join(f"<option>{t}</option>" for t in ["Posada", "Boda", "XV años", "Fiesta infantil", "Bautizo", "Cumpleaños", "Graduación", "Evento empresarial", "Otro evento"])
+    otros = [o for o in todos if o["slug"] != s["slug"] and (o["zona"] == s["zona"] or o["tipo"] == s["tipo"])][:3]
     if len(otros) < 3:
-        otros += [o for o in SALONES if o["slug"] != s["slug"] and o not in otros][: 3 - len(otros)]
-    tarjetas = "".join(f'''<a class="card" href="/{o["slug"]}/"><div class="portada portada-mini" data-seed="{o["slug"]}" data-nombre="{e(o["nombre"])}"></div>
-<div class="info"><h3>{e(o["nombre"])}</h3><div class="zona">📍 {e(o["zona"])}</div></div></a>''' for o in otros)
+        otros += [o for o in todos if o["slug"] != s["slug"] and o not in otros][: 3 - len(otros)]
+    tarjetas = "".join(f'''<a class="card" href="/{o["slug"]}/"><div class="portada portada-mini" data-seed="{o["slug"]}" data-nombre="{e(o["nombre"])}"><span class="tipo">{e(o["tipo"])}</span></div>
+<div class="info"><h3>{e(o["nombre"])}</h3><div class="zona">{ic("pin","ic mini")}{e(o["zona"])}</div></div></a>''' for o in otros)
+    evs = lista(s["eventos"])
+    chips_ev = "".join(f"<span>{ic(EV_ICON.get(x,'todos'),'ic mini')}{e(x)}</span>" for x in s["eventos"])
+    sello = f'<span class="verif">{ic("verificado","ic mini")}Verificado</span>' if activo else '<span class="sinver">Perfil sin verificar</span>'
+    fb = f'<a class="btn borde" href="{e(s["facebook"])}" target="_blank" rel="noopener">{ic("facebook")}Facebook</a>' if s.get("facebook") else ""
+
+    if activo:
+        f = s["fotos"]
+        galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("camara","ic mini")}{len(f)} fotos</span></div>
+<div class="galeria foto">{"".join(f'<a href="{e(u)}" target="_blank" rel="noopener"><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}" loading="lazy"></a>' for i,u in enumerate(f[:5]))}</div></div>'''
+        datos = "".join(f'<div>{ic(i)}<span>{e(t)}</span></div>' for i, t in s.get("datos", []))
+        sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
+        rec = "".join(f'''<article class="evento"><img src="{e(r["foto"])}" alt="{e(r["tipo"])} en {e(s["nombre"])}" loading="lazy">
+<div><span class="ev-tipo">{ic(EV_ICON.get(r["tipo"],"todos"),"ic mini")}{e(r["tipo"])}</span><b>{e(r["texto"])}</b><small>{e(r["fecha"])}</small></div></article>''' for r in s.get("recientes", []))
+        recientes = f'<div class="bloque"><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>'
+        resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2>
+<div class="estrellas">{ic("estrella")*5}</div><p>Opiniones reales de quienes ya celebraron aquí.</p></div></div>
+<a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Leer reseñas {ic("flecha","ic mini")}</a></div>'''
+        dueno = ""
+    else:
+        galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("candado","ic mini")}Bloqueada</span></div>
+<div class="galeria bloqueada"><div></div><div></div><div></div><div></div><div></div>
+<div class="candado">{ic("candado")}<b>Fotos próximamente</b><span>Se publican cuando el salón verifica su perfil</span></div></div></div>'''
+        sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["nombre"])} es un {e(s["tipo"].lower())} en {e(s["zona"])}, Oaxaca, para {e(evs)}. Elige tu fecha en el calendario y pregunta directo al lugar por WhatsApp por precios, paquetes y capacidad.</p></div>'
+        recientes = ""
+        resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2><p>Lee lo que dicen quienes ya celebraron aquí.</p></div></div>
+<a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Ver reseñas {ic("flecha","ic mini")}</a></div>'''
+        dueno = f'''<div class="dueno-banner"><div class="db-ic">{ic("verificado")}</div><div><h3>¿Este es tu salón?</h3><p>Verifícalo: sube fotos, últimos eventos, Facebook y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p></div>
+<a class="btn rosa" data-ventas target="_blank" rel="noopener">Verificar mi salón {ic("flecha","ic mini")}</a></div>'''
+
+    demo_banner = f'<div class="demo-banner">{ic("chispa","ic mini")} Así se ve un perfil verificado en EnQentra · <a data-ventas target="_blank" rel="noopener">Quiero el mío</a></div>' if s.get("demo") else ""
+    hero_bg = f'<img src="{e(s["fotos"][0])}" alt="" class="hero-img">' if activo else ""
     ld = {"@context": "https://schema.org", "@type": "EventVenue", "name": s["nombre"], "telephone": s["tel"],
           "address": {"@type": "PostalAddress", "streetAddress": s["direccion"], "addressRegion": "Oaxaca", "addressCountry": "MX"},
           "geo": {"@type": "GeoCoordinates", "latitude": s["lat"], "longitude": s["lng"]}, "url": f'{DOMINIO}/{s["slug"]}/'}
-    cuerpo = f"""<body data-pagina="perfil">{NAV}
-<section class="p-hero"><div class="fondo"></div><div class="wrap">
+    ld_tag = "" if s.get("demo") else f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    cuerpo = f"""<body data-pagina="perfil">{SPRITE}{demo_banner}{NAV}
+<section class="p-hero{' activo' if activo else ''}"><div class="fondo">{hero_bg}</div><div class="wrap">
 <div class="migas"><a href="/">Inicio</a> / <a href="/#salones">Salones en Oaxaca</a> / {e(s["zona"])}</div>
 <h1>{e(s["nombre"])}</h1>
-<div class="p-meta"><span>{e(s["tipo"])}</span><span>📍 {e(s["zona"])}</span>{"".join(f"<span>{e(x)}</span>" for x in s["eventos"])}<span class="sinver">Perfil sin verificar</span></div>
+<div class="p-meta">{sello}<span>{e(s["tipo"])}</span><span>{ic("pin","ic mini")}{e(s["zona"])}</span></div>
+<div class="p-evs">{chips_ev}</div>
 </div></section>
 
 <div class="wrap p-cuerpo"><div>
-<div class="bloque"><h2>Sobre el lugar</h2>
-<p>{e(s["nombre"])} es un {e(s["tipo"].lower())} en {e(s["zona"])}, Oaxaca, para {e(evs.lower().replace("xv años","XV años"))}. Elige tu fecha en el calendario y pregunta directo al lugar por WhatsApp por precios, paquetes y capacidad.</p></div>
-
-<div class="bloque"><h2>Fotos</h2>
-<div class="galeria"><div><span>Las fotos de este lugar<br>llegan cuando el salón active su perfil</span></div><div></div><div></div><div></div><div></div></div></div>
-
+{sobre}{galeria}{recientes}
 <div class="bloque"><h2>Ubicación</h2>
 <div class="mapa"><iframe src="{e(mapa)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de {e(s["nombre"])}"></iframe></div>
-<div class="dir"><span>{e(s["direccion"])}</span><a class="btn borde" href="{e(como_llegar)}" target="_blank" rel="noopener">Cómo llegar →</a></div></div>
-
-<div class="bloque resenas"><div class="g"><div class="logoG">G</div><div><h2 style="margin:0">Reseñas</h2><p>Lee lo que dicen quienes ya celebraron aquí.</p></div></div>
-<a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Ver reseñas en Google →</a></div>
-
-<div class="dueno-banner"><div><h3>¿Este es tu salón?</h3><p>Sube tus fotos, paquetes y fechas ocupadas, y recibe clientes directo en tu WhatsApp.</p></div>
-<a class="btn rosa" data-ventas target="_blank" rel="noopener">Activar perfil →</a></div>
+<div class="dir"><span>{ic("pin","ic mini")}{e(s["direccion"])}</span><a class="btn borde" href="{e(como_llegar)}" target="_blank" rel="noopener">{ic("ruta")}Cómo llegar</a></div></div>
+{resen}{dueno}
 </div>
 
-<aside class="reserva"><div class="top"><h3>¿Está libre tu fecha?</h3><p>Elige el día y pregunta directo al salón.</p></div>
+<aside class="reserva"><div class="top"><span class="top-ic">{ic("calendario")}</span><div><h3>¿Está libre tu fecha?</h3><p>{"Fechas ocupadas actualizadas por el salón." if activo else "Elige el día y pregunta directo al salón."}</p></div></div>
 <div class="cuerpo">
 <div class="cal-head"><button id="prev" type="button" aria-label="Mes anterior">‹</button><b id="mes"></b><button id="next" type="button" aria-label="Mes siguiente">›</button></div>
 <div class="cal" id="cal"></div>
+{'<div class="leyenda"><span><i class="lib"></i>Disponible</span><span><i class="ocu"></i>Ocupado</span></div>' if activo else ''}
 <div class="campo"><label for="tipo">Tipo de evento</label><select id="tipo">{tipos}</select></div>
 <div class="campo"><label for="inv">Invitados (aprox.)</label><input id="inv" type="number" min="10" step="10" placeholder="Ej. 150"></div>
-<a class="btn verde" id="pedir" target="_blank" rel="noopener"><span>Preguntar disponibilidad</span></a>
-<a class="tel" href="tel:+{tel_wa}">o llama al {e(s["tel"])}</a>
-<button class="btn borde fav-perfil" type="button" style="width:100%;margin-top:12px"></button>
+<a class="btn verde" id="pedir" target="_blank" rel="noopener">{ic("whatsapp")}<span>Preguntar disponibilidad</span></a>
+<div class="acciones"><a class="btn borde" href="tel:+{tel_wa}">{ic("tel")}Llamar</a>{fb}<button class="btn borde fav-perfil" type="button"></button></div>
 <p class="nota">EnQentra no cobra comisión. Tu mensaje llega directo al salón.</p>
 </div></aside></div>
 
 <section class="parecidos"><div class="wrap"><h2 class="titulo" style="font-size:2rem;margin-bottom:22px">También te pueden gustar</h2><div class="grid">{tarjetas}</div></div></section>
-<script>window.SALON={json.dumps({k: s[k] for k in ("slug", "nombre", "tel")}, ensure_ascii=False)};</script>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script>window.SALON={json.dumps({"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "ocupadas": s.get("ocupadas", [])}, ensure_ascii=False)};</script>
+{ld_tag}
 {FOOT}"""
     titulo = f'{s["nombre"]} · {s["tipo"]} en {s["zona"]}, Oaxaca | EnQentra'
-    desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs.lower().replace("xv años","XV años")}. Revisa ubicación y pregunta por tu fecha.'
-    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/') + cuerpo
+    desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs}. Revisa ubicación y pregunta por tu fecha.'
+    extra = '<meta name="robots" content="noindex,nofollow">' if s.get("demo") else ""
+    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/', extra=extra) + cuerpo
 
 def main():
-    (PUB / "index.html").write_text(home(), encoding="utf-8")
+    # Posadas: los lugares para adultos también reciben posadas
     for s in SALONES:
+        if s["tipo"] != "Salón infantil" and "Posadas" not in s["eventos"]:
+            s["eventos"] = s["eventos"] + ["Posadas"]
+    (PUB / "index.html").write_text(home(), encoding="utf-8")
+    for s in SALONES + [DEMO]:
         d = PUB / s["slug"]; d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(perfil(s), encoding="utf-8")
+        (d / "index.html").write_text(perfil(s, SALONES), encoding="utf-8")
     urls = [DOMINIO + "/"] + [f'{DOMINIO}/{s["slug"]}/' for s in SALONES]
     (PUB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
-    (PUB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
-    print(f"OK: {len(SALONES)} perfiles + home")
+    (PUB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /demo/\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
+    print(f"OK: {len(SALONES)} perfiles + demo + home")
 
 if __name__ == "__main__":
     main()

@@ -28,14 +28,6 @@ img{max-width:100%;display:block}
 .nav .cta{background:var(--cempa);color:var(--noche);opacity:1;font-weight:700}
 .nav .cta:hover{background:#ffc54d}
 
-/* ---------- papel picado ---------- */
-.picado{position:absolute;left:0;right:0;top:0;height:120px;display:flex;justify-content:center;gap:0;pointer-events:none;z-index:1}
-.picado .cuerda{position:absolute;top:10px;left:-5%;right:-5%;height:2px;background:rgba(255,255,255,.25);border-radius:2px}
-.picado svg{width:clamp(48px,7vw,86px);height:auto;margin-top:10px;transform-origin:top center;animation:mecer 4s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25))}
-.picado svg:nth-child(odd){animation-delay:-1.3s}
-.picado svg:nth-child(3n){animation-delay:-2.4s}
-@keyframes mecer{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
-
 /* ---------- hero ---------- */
 .hero{position:relative;background:radial-gradient(1200px 600px at 80% 110%,rgba(123,59,245,.45),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(255,46,126,.35),transparent 60%),var(--noche);color:var(--crema);padding:150px 0 90px;overflow:hidden}
 .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,7.2vw,6.2rem);line-height:.92;letter-spacing:-.045em;max-width:14ch}
@@ -185,10 +177,125 @@ footer .logo{color:#fff;font-size:1.3rem}
   .nav nav a:not(.cta){display:none}
   .galeria{grid-template-rows:110px 110px}
 }
-@media (max-width:700px){.hero .burbuja{display:none}}
 @media (max-width:520px){
   .hero{padding:130px 0 70px}
   .buscador button{padding:14px 18px}
   .hero .stats{gap:22px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* =================== v3: íconos, navidad, perfil activo =================== */
+.ic{width:20px;height:20px;flex:none;display:inline-block;vertical-align:middle}
+.ic.mini{width:15px;height:15px}
+.kicker{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa);margin-bottom:10px}
+.kicker.claro{color:var(--cempa)}
+
+/* navidad */
+.navidad{position:absolute;inset:0 0 auto 0;height:260px;pointer-events:none;z-index:1}
+.colgante{position:absolute;top:0;transform-origin:top center;animation:mecer 5s ease-in-out infinite;display:flex;flex-direction:column;align-items:center;margin-left:calc(var(--t)/-2)}
+.colgante i{display:block;width:1.5px;height:var(--l);background:linear-gradient(#FFD36B,rgba(255,211,107,.4))}
+.colgante svg{width:var(--t);height:auto;margin-top:-6px;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+@keyframes mecer{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.flor{position:absolute;width:150px;opacity:.95;filter:drop-shadow(0 20px 30px rgba(0,0,0,.4))}
+.flor.f1{right:-30px;top:250px;transform:rotate(-12deg)}
+.flor.f2{right:120px;top:380px;width:90px;transform:rotate(25deg);opacity:.8}
+.luces{position:absolute;left:0;right:0;top:0;height:24px;z-index:2;pointer-events:none}
+.luces span{position:absolute;width:7px;height:7px;border-radius:50%;box-shadow:0 0 10px 2px currentColor;color:inherit;animation:brilla 1.6s ease-in-out infinite alternate}
+@keyframes brilla{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.15)}}
+.hero{padding:200px 0 90px}
+.temporada-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:9px 16px;border-radius:99px;font-weight:600;font-size:.9rem;margin-bottom:22px;backdrop-filter:blur(6px);transition:background .2s}
+.temporada-tag:hover{background:rgba(255,255,255,.18)}
+.temporada-tag .ic{color:var(--cempa)}
+.buscador{align-items:center;padding-left:20px}
+.buscador>.ic{color:var(--gris)}
+.buscador input{padding:0 10px}
+.duenos .navidad{opacity:.5}
+.duenos{padding:150px 0 100px}
+
+/* directorio */
+.dir-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.sel{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--linea);border-radius:16px;padding:0 6px 0 14px}
+.sel select{border:0;outline:0;font:inherit;font-weight:600;padding:12px 8px;background:transparent}
+.sel .ic{color:var(--rosa)}
+.chip .ic{width:18px;height:18px}
+.chip.temporada{border-color:#FFD36B;background:linear-gradient(135deg,#FFF3D6,#FFE1EC)}
+.chip.temporada.on{background:linear-gradient(135deg,#E3123B,#FF2E7E);color:#fff;border-color:transparent}
+.conteo{margin:0 0 22px;font-weight:600}
+.card{animation:sube .5s both}
+@keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fav{color:var(--tinta)}.fav .ic{width:19px;height:19px}
+.fav.on{color:#fff}.fav.on .ic{fill:#fff}
+.card .zona .ic{color:var(--rosa)}
+.etiquetas span{display:inline-flex;align-items:center;gap:5px}
+.card .ver{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.88rem;color:var(--rosa);margin-top:10px;opacity:0;transform:translateX(-6px);transition:all .25s}
+.card:hover .ver{opacity:1;transform:none}
+.verif-mini{position:absolute;left:14px;bottom:14px;display:inline-flex;gap:5px;align-items:center;background:var(--jade);color:#fff;font-weight:700;font-size:.75rem;padding:6px 10px;border-radius:99px}
+.vacio .ic{width:40px;height:40px;margin-bottom:10px}
+.milista .ic{width:18px;height:18px;fill:var(--rosa);color:var(--rosa)}
+
+/* pasos */
+.paso .n{position:relative;width:60px;height:60px;background:var(--c)}
+.paso .n .ic{width:28px;height:28px}
+.paso .n b{position:absolute;right:-8px;top:-8px;width:26px;height:26px;border-radius:50%;background:var(--noche);color:#fff;font-size:.8rem;display:grid;place-items:center;border:2px solid var(--crema)}
+.duenos li{align-items:center}
+.duenos li::before{content:none}
+.duenos li .ic{width:38px;height:38px;padding:8px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--cempa)}
+.precio .tag{display:inline-flex;align-items:center;gap:6px}
+.precio .monto{font-size:clamp(2.4rem,4.5vw,3.4rem)}
+.btn .ic{width:19px;height:19px}
+
+/* perfil */
+.demo-banner{background:linear-gradient(90deg,var(--cempa),#FF7A2E);color:var(--noche);text-align:center;font-weight:700;font-size:.9rem;padding:10px 16px;display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+.demo-banner a{text-decoration:underline;cursor:pointer}
+.p-hero .fondo .hero-img{width:100%;height:100%;object-fit:cover}
+.p-hero.activo{min-height:520px}
+.p-meta span{display:inline-flex;align-items:center;gap:6px}
+.p-meta .verif{background:var(--jade);color:#fff}
+.p-evs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.p-evs span{display:inline-flex;gap:6px;align-items:center;font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.3)}
+.b-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.b-head h2{margin:0}
+.cuenta{display:inline-flex;gap:6px;align-items:center;color:var(--gris);font-weight:600;font-size:.88rem}
+.galeria>div,.galeria>a{border-radius:16px;overflow:hidden;position:relative}
+.galeria>div:first-child,.galeria>a:first-child{grid-row:span 2}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria a:hover img{transform:scale(1.05)}
+.galeria.bloqueada{position:relative}
+.galeria.bloqueada>div:not(.candado){filter:blur(6px) saturate(.8);transform:scale(1.02)}
+.galeria .candado{position:absolute;inset:0;grid-row:auto;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;background:rgba(18,11,36,.35);color:#fff;text-align:center;border-radius:16px;padding:20px}
+.galeria .candado .ic{width:44px;height:44px;padding:10px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.galeria .candado b{font-family:var(--display);font-size:1.3rem}
+.galeria .candado span{opacity:.85;font-size:.9rem}
+.datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:18px}
+.datos div{display:flex;gap:10px;align-items:center;background:var(--crema);border-radius:14px;padding:12px 14px;font-weight:600;font-size:.92rem}
+.datos .ic{color:var(--rosa)}
+.eventos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.evento{border:1px solid var(--linea);border-radius:18px;overflow:hidden;background:#fff}
+.evento img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.evento div{padding:14px;display:flex;flex-direction:column;gap:6px}
+.ev-tipo{display:inline-flex;align-self:flex-start;gap:5px;align-items:center;font-size:.75rem;font-weight:700;color:var(--rosa);background:#FFE8F1;padding:5px 10px;border-radius:99px}
+.evento b{font-weight:600;line-height:1.35}
+.evento small{color:var(--gris)}
+.dir span{display:inline-flex;gap:6px;align-items:center}
+.resenas .g .logoG .ic{width:26px;height:26px;color:#4285F4}
+.estrellas{display:flex;gap:2px;margin:4px 0}
+.estrellas .ic{width:18px;height:18px;color:#FBBC04;fill:#FBBC04}
+.dueno-banner{align-items:center}
+.db-ic .ic{width:54px;height:54px;padding:12px;border-radius:18px;background:rgba(255,255,255,.4)}
+.reserva .top{display:flex;gap:14px;align-items:center}
+.top-ic .ic{width:44px;height:44px;padding:10px;border-radius:14px;background:rgba(255,255,255,.12);color:var(--cempa)}
+.cal button.ocu{text-decoration:line-through;background:#FFE3E3;color:#C21F3A;opacity:.85}
+.leyenda{display:flex;gap:16px;justify-content:center;margin-top:10px;font-size:.8rem;color:var(--gris)}
+.leyenda span{display:inline-flex;gap:6px;align-items:center}
+.leyenda i{width:12px;height:12px;border-radius:4px;display:inline-block}
+.leyenda .lib{background:var(--crema);border:1px solid var(--linea)}.leyenda .ocu{background:#FFE3E3}
+.acciones{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-top:10px}
+.acciones .btn{padding:12px 10px;font-size:.9rem;margin:0;width:auto}
+.fav-perfil.on{background:var(--rosa);color:#fff;border-color:var(--rosa)}
+.fav-perfil.on .ic{fill:#fff}
+.portada-mini{aspect-ratio:4/3}
+.portada-mini svg{width:100%;height:100%;display:block}
+@media (max-width:900px){.flor{display:none}.eventos{grid-template-columns:1fr}.hero{padding:170px 0 70px}}
+.galeria.bloqueada{overflow:hidden;border-radius:16px}
+.galeria .candado .ic{position:static;inset:auto}
+section[id]{scroll-margin-top:72px}

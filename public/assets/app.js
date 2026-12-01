@@ -1,19 +1,17 @@
 /* EnQentra — lógica del sitio */
-const ENQ = {
-  // WhatsApp del equipo de ventas (formato 52 + 10 dígitos). Vacío = el usuario elige contacto.
-  waVentas: ''
-};
-
+const WA_VENTAS = window.ENQ_WA || '529511836468';
 const PALETAS = [
   ['#FF2E7E','#7B3BF5','#FFB21A'], ['#14C4A2','#2F6BFF','#FFF6EA'], ['#FFB21A','#FF2E7E','#120B24'],
   ['#7B3BF5','#120B24','#14C4A2'], ['#2F6BFF','#14C4A2','#FFB21A'], ['#FF7A2E','#FF2E7E','#FFF6EA'],
   ['#120B24','#FF2E7E','#FFB21A'], ['#14C4A2','#FFB21A','#120B24']
 ];
+const icon = (n, c='ic') => `<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const EV_ICON = {'Todos':'todos','Posadas':'posadas','Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales'};
 
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rnd(seed){let t=seed;return()=>{t+=0x6D2B79F5;let r=Math.imul(t^t>>>15,1|t);r^=r+Math.imul(r^r>>>7,61|r);return((r^r>>>14)>>>0)/4294967296}}
 
-/* Portada generativa: patrón tipo papel picado + arco, única por salón */
+/* Portada generativa única por salón */
 function portada(seed, texto, variante=0){
   const r = rnd(hash(seed)+variante*97);
   const [a,b,c] = PALETAS[(hash(seed)+variante)%PALETAS.length];
@@ -40,56 +38,62 @@ function portada(seed, texto, variante=0){
   </svg>`;
 }
 
-/* Papel picado colgante */
-function picado(cont, cuantos){
-  const col=['#FF2E7E','#FFB21A','#14C4A2','#7B3BF5','#2F6BFF','#FF7A2E'];
-  let h='<div class="cuerda"></div>';
-  for(let i=0;i<cuantos;i++){
-    const c=col[i%col.length];
-    h+=`<svg viewBox="0 0 80 100"><path d="M0 0H80V82L72 90L64 82L56 90L48 82L40 90L32 82L24 90L16 82L8 90L0 82Z" fill="${c}"/>
-      <circle cx="40" cy="34" r="12" fill="#120B24" opacity=".9"/><path d="M40 52l6 10h-12z" fill="#120B24"/>
-      <rect x="14" y="14" width="8" height="8" transform="rotate(45 18 18)" fill="#120B24"/><rect x="58" y="14" width="8" height="8" transform="rotate(45 62 18)" fill="#120B24"/>
-      <circle cx="18" cy="60" r="4" fill="#120B24"/><circle cx="62" cy="60" r="4" fill="#120B24"/></svg>`;
+/* Navidad: esferas, estrellas de piñata y nochebuenas colgando */
+function esfera(c1,c2,id){return `<svg viewBox="0 0 60 80"><defs><radialGradient id="${id}" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".25" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></radialGradient></defs>
+  <rect x="24" y="8" width="12" height="10" rx="2" fill="#FFD36B"/><circle cx="30" cy="8" r="4" fill="none" stroke="#FFD36B" stroke-width="2"/>
+  <circle cx="30" cy="46" r="27" fill="url(#${id})"/><path d="M5 42c16 7 34 7 50 0" stroke="#fff" stroke-opacity=".55" stroke-width="3" fill="none"/><path d="M8 54c14 6 30 6 44 0" stroke="#FFD36B" stroke-opacity=".8" stroke-width="2" fill="none" stroke-dasharray="2 5"/></svg>`}
+function estrellaPinata(c1,c2){let p='';const R=34,r=14,cx=40,cy=38,n=7;for(let i=0;i<n*2;i++){const a=-Math.PI/2+i*Math.PI/n,d=i%2?r:R;p+=(i?'L':'M')+(cx+d*Math.cos(a)).toFixed(1)+' '+(cy+d*Math.sin(a)).toFixed(1)}
+  const tir=[...Array(7)].map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/7,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);return y>30?`<path d="M${x} ${y} q3 9 -1 16" stroke="${i%2?c2:'#FFD36B'}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`:''}).join('');
+  return `<svg viewBox="0 0 80 100">${tir}<path d="${p}Z" fill="${c1}" stroke="#FFD36B" stroke-width="2"/><circle cx="40" cy="38" r="11" fill="${c2}"/><circle cx="40" cy="38" r="5" fill="#FFD36B"/></svg>`}
+function nochebuena(){let h='';for(let i=0;i<6;i++)h+=`<path d="M50 50 C40 30 46 12 50 4 C54 12 60 30 50 50Z" fill="#E3123B" transform="rotate(${i*60} 50 50)"/>`;
+  for(let i=0;i<6;i++)h+=`<path d="M50 50 C44 38 47 28 50 22 C53 28 56 38 50 50Z" fill="#FF3B5C" transform="rotate(${i*60+30} 50 50)"/>`;
+  return `<svg viewBox="0 0 100 100"><g transform="rotate(15 50 50)">${[0,1,2,3].map(i=>`<path d="M50 50 C30 44 18 52 8 60 C22 64 36 60 50 50Z" fill="#1F7A4D" transform="rotate(${i*90+45} 50 50)"/>`).join('')}${h}</g>${[0,1,2,3,4].map(i=>`<circle cx="${46+Math.cos(i*1.25)*4}" cy="${50+Math.sin(i*1.25)*4}" r="2.2" fill="#FFD36B"/>`).join('')}</svg>`}
+function navidad(cont){
+  const cols=[['#FF2E7E','#9B0F48'],['#FFB21A','#C46A00'],['#14C4A2','#0A6E5B'],['#7B3BF5','#3B138F'],['#2F6BFF','#14328F'],['#E3123B','#7A0A20']];
+  const n = window.innerWidth<600?5:9; let h='';
+  for(let i=0;i<n;i++){
+    const largo=30+((i*53)%90), x=(i+.5)/n*100, [c1,c2]=cols[i%cols.length], tam=i%3===1?86:62;
+    const pieza = i%3===1 ? estrellaPinata(c1,c2) : esfera(c1,c2,'es'+i+Math.floor(Math.random()*1e4));
+    h+=`<div class="colgante" style="left:${x}%;--l:${largo}px;--t:${tam}px;animation-delay:${-(i*0.7)}s"><i></i>${pieza}</div>`;
   }
+  h+=`<div class="flor f1">${nochebuena()}</div><div class="flor f2">${nochebuena()}</div>`;
   cont.innerHTML=h;
 }
+function luces(cont){let h='';const cols=['#FFB21A','#FF2E7E','#14C4A2','#fff','#7B3BF5'];for(let i=0;i<40;i++)h+=`<span style="left:${(i+.5)*2.5}%;top:${6+Math.sin(i*.55)*6}px;background:${cols[i%5]};animation-delay:${(i%7)*.3}s"></span>`;cont.innerHTML=h}
 
 const waNum = t => t.replace(/\D/g,'');
-const ventasLink = msg => ENQ.waVentas ? `https://wa.me/${ENQ.waVentas}?text=${encodeURIComponent(msg)}` : `https://wa.me/?text=${encodeURIComponent(msg)}`;
+const ventasLink = msg => `https://wa.me/${WA_VENTAS}?text=${encodeURIComponent(msg)}`;
 
-/* ---------- favoritos ---------- */
+/* favoritos */
 const FAV_KEY='enq_lista';
 function favs(){try{return JSON.parse(localStorage.getItem(FAV_KEY))||[]}catch(e){return []}}
 function setFavs(v){try{localStorage.setItem(FAV_KEY,JSON.stringify(v))}catch(e){}}
-function pintaLista(){
-  const el=document.querySelector('.milista'); if(!el) return;
-  const n=favs().length; el.querySelector('b').textContent=n; el.classList.toggle('ver',n>0);
-}
+function pintaLista(){const el=document.querySelector('.milista'); if(!el) return; const n=favs().length; el.querySelector('b').textContent=n; el.classList.toggle('ver',n>0);}
 
 /* ---------- HOME ---------- */
 function iniciaHome(){
-  const datos = window.SALONES||[];
+  const datos = (window.SALONES||[]).slice().sort((a,b)=>(b.activo?1:0)-(a.activo?1:0));
   const grid = document.getElementById('grid'), conteo=document.getElementById('conteo');
   const q = document.getElementById('q'), zonaSel=document.getElementById('zona');
   let evento='Todos', soloFav=false;
-
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
 
   function render(){
     const txt=q.value.trim().toLowerCase(), z=zonaSel.value, f=favs();
     const lista=datos.filter(s=>(evento==='Todos'||s.eventos.includes(evento))&&(z==='Todas'||s.zona===z)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
-    conteo.textContent = `${lista.length} ${lista.length===1?'lugar':'lugares'}`;
-    grid.innerHTML = lista.length ? lista.map(s=>`
-      <a class="card" href="/${s.slug}/">
-        <div class="portada">${portada(s.slug,s.nombre)}<span class="tipo">${s.tipo}</span></div>
-        <button class="fav ${f.includes(s.slug)?'on':''}" data-slug="${s.slug}" aria-label="Guardar en mi lista">♥</button>
-        <div class="info"><h3>${s.nombre}</h3><div class="zona">📍 ${s.zona}</div>
-        <div class="etiquetas">${s.eventos.map(e=>`<span>${e}</span>`).join('')}</div></div>
-      </a>`).join('') : `<div class="vacio">No encontramos lugares con esos filtros. Prueba con otra zona o tipo de evento.</div>`;
+    conteo.textContent = `${lista.length} ${lista.length===1?'lugar':'lugares'}${evento!=='Todos'?' para '+evento.toLowerCase().replace('xv años','XV años'):''}`;
+    grid.innerHTML = lista.length ? lista.map((s,i)=>`
+      <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*40}ms">
+        <div class="portada">${portada(s.slug,s.nombre)}<span class="tipo">${s.tipo}</span>${s.activo?`<span class="verif-mini">${icon('verificado','ic mini')}Verificado</span>`:''}</div>
+        <button class="fav ${f.includes(s.slug)?'on':''}" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
+        <div class="info"><h3>${s.nombre}</h3><div class="zona">${icon('pin','ic mini')}${s.zona}</div>
+        <div class="etiquetas">${s.eventos.filter(e=>e!=='Posadas').slice(0,3).map(e=>`<span>${icon(EV_ICON[e]||'todos','ic mini')}${e}</span>`).join('')}</div>
+        <span class="ver">Ver lugar ${icon('flecha','ic mini')}</span></div>
+      </a>`).join('') : `<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o tipo de evento.</p></div>`;
   }
-  document.querySelectorAll('.chip[data-ev]').forEach(ch=>ch.addEventListener('click',()=>{
-    document.querySelectorAll('.chip[data-ev]').forEach(c=>c.classList.remove('on')); ch.classList.add('on'); evento=ch.dataset.ev; render();
-  }));
+  function filtra(ev){document.querySelectorAll('.chip[data-ev]').forEach(c=>c.classList.toggle('on',c.dataset.ev===ev)); evento=ev; render();}
+  document.querySelectorAll('.chip[data-ev]').forEach(ch=>ch.addEventListener('click',()=>filtra(ch.dataset.ev)));
+  document.querySelectorAll('[data-filtro]').forEach(a=>a.addEventListener('click',()=>filtra(a.dataset.filtro)));
   q.addEventListener('input',render); zonaSel.addEventListener('change',render);
   document.getElementById('buscar').addEventListener('click',e=>{e.preventDefault();document.getElementById('salones').scrollIntoView();render()});
   grid.addEventListener('click',e=>{
@@ -99,25 +103,26 @@ function iniciaHome(){
   document.querySelector('.milista').addEventListener('click',()=>{soloFav=!soloFav;document.querySelector('.milista span').textContent=soloFav?'Ver todos':'Mi lista';document.getElementById('salones').scrollIntoView();render()});
   render(); pintaLista();
 
-  // palabra que gira
-  const palabras=['boda','XV años','fiesta infantil','bautizo','graduación','posada'];
+  const palabras=['posada','boda','XV años','fiesta infantil','bautizo','graduación'];
   const g=document.querySelector('.gira'); let i=0;
-  setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2200);
-
+  setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2300);
   document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink('Hola, tengo un salón de eventos y quiero activar mi perfil en EnQentra.'));
 }
 
 /* ---------- PERFIL ---------- */
 function iniciaPerfil(){
   const s = window.SALON;
-  document.querySelector('.p-hero .fondo').innerHTML = portada(s.slug, s.nombre);
-  document.querySelectorAll('.galeria div').forEach((d,i)=>d.insertAdjacentHTML('afterbegin',portada(s.slug,s.nombre,i+1)));
-  document.querySelectorAll('.portada-mini').forEach(el=>el.innerHTML=portada(el.dataset.seed,el.dataset.nombre));
+  const fondo=document.querySelector('.p-hero .fondo'); if(!fondo.querySelector('img')) fondo.innerHTML = portada(s.slug, s.nombre);
+  document.querySelectorAll('.galeria.bloqueada > div:not(.candado)').forEach((d,i)=>d.innerHTML=portada(s.slug,s.nombre,i+1));
+  document.querySelectorAll('.portada-mini').forEach(el=>el.insertAdjacentHTML('afterbegin',portada(el.dataset.seed,el.dataset.nombre)));
 
   const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
   const dias=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  const ocupadas=new Set(s.ocupadas||[]);
+  const iso=f=>`${f.getFullYear()}-${String(f.getMonth()+1).padStart(2,'0')}-${String(f.getDate()).padStart(2,'0')}`;
   const hoy=new Date(); hoy.setHours(0,0,0,0);
   let vista=new Date(hoy.getFullYear(),hoy.getMonth(),1), sel=null;
+  if(new Date(hoy.getFullYear(),hoy.getMonth()+1,0).getDate()-hoy.getDate()<5) vista.setMonth(vista.getMonth()+1);
   const cal=document.getElementById('cal'), titulo=document.getElementById('mes'), prev=document.getElementById('prev'), next=document.getElementById('next');
   const tipo=document.getElementById('tipo'), inv=document.getElementById('inv'), btn=document.getElementById('pedir');
 
@@ -128,32 +133,32 @@ function iniciaPerfil(){
     const ini=vista.getDay(), tot=new Date(vista.getFullYear(),vista.getMonth()+1,0).getDate();
     for(let i=0;i<ini;i++) h+='<div></div>';
     for(let d=1;d<=tot;d++){
-      const f=new Date(vista.getFullYear(),vista.getMonth(),d), dow=f.getDay();
-      const cls=[(dow===5||dow===6||dow===0)?'finde':'', sel&&+sel===+f?'sel':''].join(' ');
-      h+=`<button type="button" class="${cls}" data-t="${+f}" ${f<hoy?'disabled':''}>${d}</button>`;
+      const f=new Date(vista.getFullYear(),vista.getMonth(),d), dow=f.getDay(), ocu=ocupadas.has(iso(f));
+      const cls=[(dow===5||dow===6||dow===0)?'finde':'', sel&&+sel===+f?'sel':'', ocu?'ocu':''].join(' ');
+      h+=`<button type="button" class="${cls}" data-t="${+f}" ${f<hoy||ocu?'disabled':''} ${ocu?'title="Ocupado"':''}>${d}</button>`;
     }
     cal.innerHTML=h; actualiza();
   }
   cal.addEventListener('click',e=>{const b=e.target.closest('button[data-t]'); if(!b||b.disabled) return; sel=new Date(+b.dataset.t); pinta();});
   prev.onclick=()=>{vista.setMonth(vista.getMonth()-1);pinta()}; next.onclick=()=>{vista.setMonth(vista.getMonth()+1);pinta()};
   [tipo,inv].forEach(el=>el.addEventListener('input',actualiza));
-
   function actualiza(){
     const fecha = sel ? `el ${dias[sel.getDay()]} ${sel.getDate()} de ${meses[sel.getMonth()]} de ${sel.getFullYear()}` : 'una fecha que estoy planeando';
-    const msg = `Hola, encontré ${s.nombre} en EnQentra (enqentramx.com). ¿Tienen disponible ${fecha} para ${tipo.value.toLowerCase()}${inv.value?` de aproximadamente ${inv.value} invitados`:''}? Me gustaría saber precios y paquetes. Gracias.`;
+    const msg = `Hola, encontré ${s.nombre} en EnQentra (enqentramx.com). ¿Tienen disponible ${fecha} para ${tipo.value.toLowerCase().replace('xv años','XV años')}${inv.value?` de aproximadamente ${inv.value} invitados`:''}? Me gustaría saber precios y paquetes. Gracias.`;
     btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`;
     btn.querySelector('span').textContent = sel ? `Preguntar por el ${sel.getDate()} de ${meses[sel.getMonth()]}` : 'Preguntar disponibilidad';
   }
   pinta();
 
-  document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink(`Hola, soy de ${s.nombre} y quiero activar nuestro perfil en EnQentra (enqentramx.com/${s.slug}/).`));
+  document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink(s.slug==='demo'?'Hola, vi el perfil de ejemplo de EnQentra y quiero uno así para mi salón.':`Hola, soy de ${s.nombre} y quiero verificar nuestro perfil en EnQentra (enqentramx.com/${s.slug}/).`));
   const f=document.querySelector('.fav-perfil');
-  if(f){const pinta2=()=>{f.classList.toggle('on',favs().includes(s.slug));f.textContent=favs().includes(s.slug)?'♥ En mi lista':'♡ Guardar'};pinta2();
-    f.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);pinta2()};}
+  if(f){const p2=()=>{const on=favs().includes(s.slug);f.classList.toggle('on',on);f.innerHTML=icon('corazon')+(on?'Guardado':'Guardar')};p2();
+    f.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);p2()};}
 }
 
 document.addEventListener('DOMContentLoaded',()=>{
-  const p=document.querySelector('.picado'); if(p) picado(p, window.innerWidth<600?6:11);
+  document.querySelectorAll('.navidad').forEach(navidad);
+  document.querySelectorAll('.luces').forEach(luces);
   if(document.body.dataset.pagina==='home') iniciaHome();
   if(document.body.dataset.pagina==='perfil') iniciaPerfil();
 });

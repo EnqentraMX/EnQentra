@@ -1,0 +1,81 @@
+{
+ "slug": "demo",
+ "nombre": "Jardín Los Laureles",
+ "tipo": "Jardín para eventos",
+ "zona": "San Felipe del Agua",
+ "direccion": "San Felipe del Agua, Oaxaca de Juárez",
+ "tel": "+52 951 183 6468",
+ "lat": 17.0925,
+ "lng": -96.7155,
+ "pid": "",
+ "eventos": [
+  "Bodas",
+  "XV años",
+  "Posadas",
+  "Empresariales"
+ ],
+ "facebook": "https://www.facebook.com/",
+ "activo": true,
+ "demo": true,
+ "descripcion": "Jardín con terraza techada, pista de baile e iluminación cálida para noches inolvidables. Te acompañamos desde la primera visita hasta el último brindis, con paquetes que incluyen banquete, mobiliario y coordinación el día del evento.",
+ "datos": [
+  [
+   "usuarios",
+   "Hasta 250 invitados"
+  ],
+  [
+   "calendario",
+   "Eventos de día y noche"
+  ],
+  [
+   "ruta",
+   "Estacionamiento propio"
+  ],
+  [
+   "verificado",
+   "Coordinador el día del evento"
+  ]
+ ],
+ "fotos": [
+  "https://images.unsplash.com/photo-1762216444919-043cf813e4de?auto=format&fit=crop&w=1400&q=70",
+  "https://images.unsplash.com/photo-1764380752063-7051d1958c01?auto=format&fit=crop&w=1400&q=70",
+  "https://images.unsplash.com/photo-1758810744028-689670b0877c?auto=format&fit=crop&w=1400&q=70",
+  "https://images.unsplash.com/photo-1786965817684-6a56dd89ee82?auto=format&fit=crop&w=1400&q=70",
+  "https://images.unsplash.com/photo-1762216444265-a675abbb48dd?auto=format&fit=crop&w=1400&q=70",
+  "https://images.unsplash.com/photo-1524777313293-86d2ab467344?auto=format&fit=crop&w=1400&q=70"
+ ],
+ "recientes": [
+  {
+   "foto": "https://images.unsplash.com/photo-1782038522870-c936b879cbf8?auto=format&fit=crop&w=800&q=70",
+   "tipo": "Boda",
+   "fecha": "Noviembre 2026",
+   "texto": "Ceremonia y banquete en jardín para 180 invitados."
+  },
+  {
+   "foto": "https://images.unsplash.com/photo-1758810743028-6b8e150ec98f?auto=format&fit=crop&w=800&q=70",
+   "tipo": "XV años",
+   "fecha": "Octubre 2026",
+   "texto": "Montaje en rosa y blanco con pista iluminada."
+  },
+  {
+   "foto": "https://images.unsplash.com/photo-1758810742964-15b01b8a78bf?auto=format&fit=crop&w=800&q=70",
+   "tipo": "Empresarial",
+   "fecha": "Octubre 2026",
+   "texto": "Comida de fin de año para 90 colaboradores."
+  },
+  {
+   "foto": "https://images.unsplash.com/photo-1782038522886-049a3549cd4a?auto=format&fit=crop&w=800&q=70",
+   "tipo": "Bautizo",
+   "fecha": "Septiembre 2026",
+   "texto": "Comida familiar en terraza con mesa de postres."
+  }
+ ],
+ "ocupadas": [
+  "2026-12-05",
+  "2026-12-12",
+  "2026-12-19",
+  "2026-12-20",
+  "2027-01-09",
+  "2027-01-16"
+ ]
+}
