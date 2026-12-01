@@ -63,7 +63,7 @@ NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-lab
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=8"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=9"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -152,13 +152,13 @@ def perfil(s, todos):
 
     if activo:
         f = s["fotos"]
-        galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("camara","ic mini")}{len(f)} fotos</span></div>
+        galeria = f'''<div class="bloque" id="b-galeria"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("camara","ic mini")}<span id="n-fotos">{len(f)}</span> fotos</span></div>
 <div class="galeria foto">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}" loading="lazy"></a>' for i,u in enumerate(f[:5]))}</div></div>'''
         datos = "".join(f'<div>{ic(i)}<span>{e(t)}</span></div>' for i, t in s.get("datos", []))
-        sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p>{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
+        sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p id="sobre-txt">{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
         rec = "".join(f'''<article class="evento"><img src="{e(r["foto"])}" alt="{e(r["tipo"])} en {e(s["nombre"])}" loading="lazy">
 <div><span class="ev-tipo">{ic(EV_ICON.get(r["tipo"],"todos"),"ic mini")}{e(r["tipo"])}</span><b>{e(r["texto"])}</b><small>{e(r["fecha"])}</small></div></article>''' for r in s.get("recientes", []))
-        recientes = f'<div class="bloque"><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>' if rec else ""
+        recientes = f'<div class="bloque" id="b-recientes"{"" if rec else " hidden"}><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>'
         resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2>
 <div class="estrellas">{ic("estrella")*5}</div><p>Opiniones reales de quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Leer reseñas {ic("flecha","ic mini")}</a></div>'''
@@ -226,9 +226,13 @@ def main():
     for s in SALONES + [DEMO]:
         d = PUB / s["slug"]; d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(perfil(s, SALONES), encoding="utf-8")
+    (PUB / "d").mkdir(exist_ok=True)
+    for s in SALONES:
+        if s.get("activo"):
+            (PUB / "d" / f'{s["slug"]}.json').write_text(json.dumps({k: s.get(k) for k in ("slug", "nombre", "tel", "fotos", "recientes", "ocupadas", "descripcion", "cap", "desde", "facebook", "instagram")}, ensure_ascii=False), encoding="utf-8")
     urls = [DOMINIO + "/"] + [f'{DOMINIO}/{s["slug"]}/' for s in SALONES]
     (PUB / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
-    (PUB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /demo/\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
+    (PUB / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /demo/\nDisallow: /panel/\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
     print(f"OK: {len(SALONES)} perfiles + demo + home")
 
 if __name__ == "__main__":

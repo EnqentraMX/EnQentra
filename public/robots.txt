@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /demo/
+Disallow: /panel/
 Sitemap: https://enqentramx.com/sitemap.xml

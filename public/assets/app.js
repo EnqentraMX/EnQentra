@@ -199,7 +199,27 @@ function visor(){
   if(urls.length<2) el.classList.add('una');
 }
 
-document.addEventListener('DOMContentLoaded',()=>{
+const EVI={'Bodas':'bodas','XV años':'xv','Infantiles':'infantiles','Bautizos':'bautizos','Cumpleaños':'cumpleanos','Graduaciones':'graduaciones','Empresariales':'empresariales','Posadas':'posadas'};
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const conTiempo=(pr,ms)=>Promise.race([pr,new Promise(r=>setTimeout(()=>r(null),ms))]);
+async function aplicaPanel(){
+  const s=window.SALON; if(!s) return;
+  const d=await conTiempo(fetch('/api/s/'+s.slug).then(r=>r.ok?r.json():null).catch(()=>null),2500); if(!d) return;
+  s.ocupadas=d.ocupadas||s.ocupadas; if(d.cap) s.cap=d.cap;
+  const g=document.querySelector('.galeria.foto');
+  if(g&&d.fotos&&d.fotos.length){g.innerHTML=d.fotos.map((u,i)=>`<a href="${esc(u)}" data-lb${i>4?' hidden':''}><img src="${esc(u)}" alt="${esc(s.nombre)}, foto ${i+1}" loading="lazy"></a>`).join(''); const n=document.getElementById('n-fotos'); if(n) n.textContent=d.fotos.length;
+    const h=document.querySelector('.p-hero .hero-img'); if(h) h.src=d.fotos[0];}
+  const st=document.getElementById('sobre-txt'); if(st&&d.descripcion) st.textContent=d.descripcion;
+  const br=document.getElementById('b-recientes');
+  if(br&&d.recientes){br.hidden=!d.recientes.length; br.querySelector('.eventos').innerHTML=d.recientes.map(r=>`<article class="evento"><img src="${esc(r.foto)}" alt="${esc(r.tipo)}" loading="lazy"><div><span class="ev-tipo">${icon(EVI[r.tipo]||'todos','ic mini')}${esc(r.tipo)}</span><b>${esc(r.texto)}</b><small>${esc(r.fecha)}</small></div></article>`).join('');}
+}
+async function aplicaResumen(){
+  const r=await conTiempo(fetch('/api/resumen').then(x=>x.ok?x.json():null).catch(()=>null),1500); if(!r||!window.SALONES) return;
+  window.SALONES.forEach(s=>{const o=r[s.slug]; if(!o) return; if(o.foto) s.foto=o.foto; if(o.cap) s.cap=o.cap; if(o.desde) s.desde=o.desde;});
+}
+document.addEventListener('DOMContentLoaded',async()=>{
+  if(document.body.dataset.pagina==='perfil') await aplicaPanel();
+  if(document.body.dataset.pagina==='home') await aplicaResumen();
   visor();
   document.querySelectorAll('.navidad').forEach(navidad);
   document.querySelectorAll('.luces').forEach(luces);

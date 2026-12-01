@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Mi panel · EnQentra</title>
+<link rel="icon" href="/assets/marca.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#1E1512;--barro:#B5532C;--cempa:#E8A23B;--jade:#3F5B4A;--crema:#F3EBDF;--papel:#FBF8F2;--linea:#E8DFD1;--gris:#7A6E66;--wa:#1f9e55}
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--papel);color:var(--noche);padding-bottom:110px;-webkit-tap-highlight-color:transparent}
+button,input,select,textarea{font:inherit;color:inherit}
+header{background:var(--noche);color:#fff;padding:16px 18px 0;position:sticky;top:0;z-index:20}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.marca{font-weight:800;font-size:1.1rem;letter-spacing:-.02em}.marca b{color:var(--cempa)}
+.ver{font-size:.85rem;font-weight:700;color:var(--noche);background:var(--crema);padding:8px 12px;border-radius:10px;text-decoration:none}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:1.7rem;margin:12px 0 4px;line-height:1.05}
+.tabs{display:flex;gap:4px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1;min-width:78px;background:none;border:0;color:#cbbfb3;padding:10px 6px 12px;font-weight:700;font-size:.86rem;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button.on{color:#fff;border-color:var(--cempa)}
+main{max-width:640px;margin:0 auto;padding:18px}
+section{display:none}section.on{display:block}
+.ayuda{color:var(--gris);font-size:.92rem;margin:0 0 16px;line-height:1.45}
+.card{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:16px}
+/* Calendario */
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal-h b{font-size:1.05rem;text-transform:capitalize}
+.cal-h button{width:42px;height:42px;border-radius:12px;border:1px solid var(--linea);background:#fff;font-size:1.2rem}
+.dias,.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.dias span{font-size:.75rem;color:var(--gris);font-weight:700;padding:4px 0}
+.grid button{aspect-ratio:1;border-radius:12px;border:1px solid var(--linea);background:#fff;font-weight:700;font-size:.95rem}
+.grid button.ocu{background:var(--barro);border-color:var(--barro);color:#fff;text-decoration:line-through}
+.grid button:disabled{opacity:.3}
+.grid .hoy{box-shadow:inset 0 0 0 2px var(--cempa)}
+.ley{display:flex;gap:16px;font-size:.82rem;color:var(--gris);margin-top:12px}.ley i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;border:1px solid var(--linea)}
+.ley .o{background:var(--barro);border-color:var(--barro)}
+.cuenta{margin-top:10px;font-weight:700;font-size:.9rem}
+/* Fotos */
+.fotos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.foto{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--crema)}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto .port{position:absolute;left:8px;top:8px;background:var(--cempa);color:var(--noche);font-size:.72rem;font-weight:800;padding:4px 8px;border-radius:8px}
+.foto .acc{position:absolute;inset:auto 0 0 0;display:flex;gap:6px;padding:8px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.foto .acc button{flex:1;border:0;border-radius:9px;padding:8px 4px;font-size:.78rem;font-weight:800;background:rgba(255,255,255,.92)}
+.foto .acc .x{flex:none;width:36px;background:#fff;color:#b3261e}
+.agregar{border:2px dashed var(--linea);background:#fff;border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;color:var(--barro);font-weight:800;font-size:.9rem;padding:8px}
+.agregar span{display:block;font-size:1.8rem;line-height:1}
+/* Eventos */
+.ev{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--linea);border-radius:14px;background:#fff;margin-bottom:10px}
+.ev img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.ev div{flex:1;min-width:0}.ev b{display:block;font-size:.95rem}.ev small{color:var(--gris)}
+.ev .tipo{font-size:.75rem;font-weight:800;color:var(--barro);text-transform:uppercase;letter-spacing:.04em}
+.ev button{border:0;background:none;color:#b3261e;font-weight:800;padding:8px}
+/* Formularios */
+label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 6px}
+input,select,textarea{width:100%;border:1.5px solid var(--linea);border-radius:12px;padding:12px 14px;background:#fff;font-size:16px}
+textarea{min-height:150px;resize:vertical;line-height:1.45}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;font-weight:800;background:var(--noche);color:#fff;margin-top:14px;font-size:1rem}
+.btn.sec{background:var(--crema);color:var(--noche)}
+.nota{font-size:.8rem;color:var(--gris);margin-top:6px}
+/* Barra guardar */
+.barra{position:fixed;left:0;right:0;bottom:0;background:rgba(251,248,242,.97);backdrop-filter:blur(8px);border-top:1px solid var(--linea);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;z-index:30}
+.barra p{flex:1;font-size:.85rem;color:var(--gris);font-weight:600}
+.barra p.pend{color:var(--barro)}
+.barra button{border:0;border-radius:12px;padding:14px 22px;font-weight:800;background:var(--wa);color:#fff;font-size:1rem}
+.barra button:disabled{background:#cfc6bb}
+.error{padding:40px 20px;text-align:center}.error h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:2rem;margin-bottom:8px}
+.cargando{opacity:.6;pointer-events:none}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--jade);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;z-index:50;transition:transform .3s}
+.toast.ver{transform:translate(-50%,0)}
+</style></head>
+<body>
+<header><div class="top"><div class="marca">en<b>q</b>entra · panel</div><a class="ver" id="ver" target="_blank" rel="noopener">Ver mi página ↗</a></div>
+<h1 id="nombre">Cargando…</h1>
+<nav class="tabs"><button data-t="fechas" class="on">📅 Fechas</button><button data-t="fotos">📸 Fotos</button><button data-t="eventos">🎉 Eventos</button><button data-t="datos">✏️ Datos</button></nav></header>
+
+<main id="app">
+<section id="fechas" class="on"><p class="ayuda">Toca un día para marcarlo como <b>ocupado</b>. Tócalo otra vez para liberarlo. Tus clientes lo ven en tu calendario.</p>
+<div class="card"><div class="cal-h"><button id="ant" aria-label="Mes anterior">‹</button><b id="mes"></b><button id="sig" aria-label="Mes siguiente">›</button></div>
+<div class="dias"><span>D</span><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span></div><div class="grid" id="grid"></div>
+<div class="ley"><span><i></i>Libre</span><span><i class="o"></i>Ocupado</span></div><p class="cuenta" id="cuenta"></p></div></section>
+
+<section id="fotos"><p class="ayuda">Máximo <b>8 fotos</b>. La primera es la <b>portada</b>. Usa fotos horizontales y con buena luz.</p>
+<div class="fotos" id="lfotos"></div><input type="file" id="ffoto" accept="image/*" multiple hidden></section>
+
+<section id="eventos"><p class="ayuda">Presume tus últimos eventos: una foto y un título corto. Se muestran los 6 más recientes.</p>
+<div id="levs"></div>
+<div class="card"><b>Agregar evento</b>
+<label for="ev-foto">Foto</label><input type="file" id="ev-foto" accept="image/*">
+<div class="fila"><div><label for="ev-tipo">Tipo</label><select id="ev-tipo"><option>Bodas</option><option>XV años</option><option>Cumpleaños</option><option>Infantiles</option><option>Bautizos</option><option>Graduaciones</option><option>Empresariales</option><option>Posadas</option><option>Reuniones familiares</option></select></div>
+<div><label for="ev-fecha">Fecha</label><input id="ev-fecha" placeholder="Noviembre 2026"></div></div>
+<label for="ev-txt">Título</label><input id="ev-txt" maxlength="90" placeholder="XV años de Valeria">
+<button class="btn" id="ev-add">Agregar evento</button></div></section>
+
+<section id="datos"><div class="card">
+<label for="d-desc">Descripción</label><textarea id="d-desc" maxlength="1500"></textarea>
+<div class="fila"><div><label for="d-cap">Capacidad (personas)</label><input id="d-cap" type="number" inputmode="numeric" min="1"></div>
+<div><label for="d-desde">Precio desde ($)</label><input id="d-desde" type="number" inputmode="numeric" min="1" placeholder="Opcional"></div></div>
+<label for="d-fb">Facebook (enlace)</label><input id="d-fb" type="url" placeholder="https://facebook.com/…">
+<label for="d-ig">Instagram (enlace)</label><input id="d-ig" type="url" placeholder="https://instagram.com/…">
+<p class="nota">Para cambiar tu WhatsApp, logo o nombre, escríbenos por WhatsApp.</p></div></section>
+</main>
+
+<div class="barra"><p id="estado">Sin cambios</p><button id="guardar" disabled>Guardar</button></div>
+<div class="toast" id="toast">✓ Cambios publicados</div>
+
+<script>
+(async()=>{
+const $=s=>document.querySelector(s), app=$('#app');
+const tok=new URLSearchParams(location.hash.slice(1)).get('t')||'';
+const H={authorization:'Bearer '+tok};
+const falla=m=>{app.innerHTML=`<div class="error"><h2>No pudimos abrir tu panel</h2><p class="ayuda">${m}</p></div>`;$('.barra').remove();$('#nombre').textContent='EnQentra';};
+let slug;
+try{const r=await fetch('/api/auth',{method:'POST',headers:H}); if(!r.ok) return falla('Revisa que el enlace esté completo o pídenos uno nuevo por WhatsApp.'); slug=(await r.json()).slug;}catch(e){return falla('Revisa tu conexión a internet e intenta de nuevo.');}
+const base=await fetch('/d/'+slug+'.json').then(r=>r.json());
+const extra=await fetch('/api/s/'+slug,{cache:'no-store'}).then(r=>r.json()).catch(()=>null);
+const D=Object.assign({fotos:[],recientes:[],ocupadas:[],descripcion:'',cap:null,desde:null,facebook:'',instagram:''},base,extra||{});
+$('#nombre').textContent=D.nombre||base.nombre; $('#ver').href='/'+slug+'/'; document.title='Panel · '+base.nombre;
+
+let sucio=false; const est=$('#estado'), gu=$('#guardar');
+const cambio=()=>{sucio=true;est.textContent='Tienes cambios sin guardar';est.className='pend';gu.disabled=false;};
+addEventListener('beforeunload',e=>{if(sucio){e.preventDefault();e.returnValue='';}});
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,section').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on');scrollTo(0,0);});
+
+// Calendario
+const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const ocu=new Set(D.ocupadas), hoy=new Date(); hoy.setHours(0,0,0,0);
+let vista=new Date(hoy.getFullYear(),hoy.getMonth(),1);
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+function cal(){
+  $('#mes').textContent=meses[vista.getMonth()]+' '+vista.getFullYear();
+  const g=$('#grid'); g.innerHTML=''; for(let i=0;i<vista.getDay();i++) g.insertAdjacentHTML('beforeend','<span></span>');
+  const n=new Date(vista.getFullYear(),vista.getMonth()+1,0).getDate();
+  for(let d=1;d<=n;d++){const f=new Date(vista.getFullYear(),vista.getMonth(),d),k=iso(f),b=document.createElement('button');
+    b.textContent=d; if(ocu.has(k)) b.className='ocu'; if(+f===+hoy) b.classList.add('hoy'); b.disabled=f<hoy;
+    b.onclick=()=>{ocu.has(k)?ocu.delete(k):ocu.add(k);cambio();cal();}; g.appendChild(b);}
+  const fut=[...ocu].filter(k=>k>=iso(hoy)).length; $('#cuenta').textContent=fut?`${fut} ${fut===1?'fecha ocupada':'fechas ocupadas'} de hoy en adelante`:'Aún no marcas fechas ocupadas';
+  $('#ant').disabled=vista<=new Date(hoy.getFullYear(),hoy.getMonth(),1);
+}
+$('#ant').onclick=()=>{vista.setMonth(vista.getMonth()-1);cal();}; $('#sig').onclick=()=>{vista.setMonth(vista.getMonth()+1);cal();}; cal();
+
+// Reducir y subir fotos
+async function reduce(file,max=1600){
+  const img=await createImageBitmap(file).catch(()=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=URL.createObjectURL(file);}));
+  const k=Math.min(1,max/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  let b=await new Promise(r=>c.toBlob(r,'image/webp',.8)); if(!b||b.type!=='image/webp') b=await new Promise(r=>c.toBlob(r,'image/jpeg',.82)); return b;
+}
+async function sube(file){const b=await reduce(file); const r=await fetch('/api/img',{method:'POST',headers:{...H,'content-type':b.type},body:b}); if(!r.ok) throw new Error((await r.json()).error||'Error'); return (await r.json()).url;}
+
+function fotos(){
+  const l=$('#lfotos'); l.innerHTML=D.fotos.map((u,i)=>`<div class="foto"><img src="${u}" alt="">${i===0?'<span class="port">PORTADA</span>':''}<div class="acc">${i?`<button data-p="${i}">Hacer portada</button>`:''}<button class="x" data-x="${i}" aria-label="Borrar">✕</button></div></div>`).join('')
+    +(D.fotos.length<8?`<button class="agregar" id="add"><div><span>＋</span>Agregar fotos<br><small>${8-D.fotos.length} disponibles</small></div></button>`:'');
+  l.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const i=+b.dataset.p;D.fotos.unshift(...D.fotos.splice(i,1));cambio();fotos();});
+  l.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{if(D.fotos.length<=1) return alert('Deja al menos una foto.'); if(!confirm('¿Borrar esta foto?')) return; D.fotos.splice(+b.dataset.x,1);cambio();fotos();});
+  const a=$('#add'); if(a) a.onclick=()=>$('#ffoto').click();
+}
+$('#ffoto').onchange=async e=>{
+  const fs=[...e.target.files].slice(0,8-D.fotos.length); e.target.value=''; if(!fs.length) return;
+  const l=$('#lfotos'); l.classList.add('cargando'); est.textContent='Subiendo fotos…';
+  for(const f of fs){try{D.fotos.push(await sube(f));}catch(err){alert('No se pudo subir una foto: '+err.message);}}
+  l.classList.remove('cargando'); cambio(); fotos();
+};
+fotos();
+
+// Eventos
+function evs(){
+  $('#levs').innerHTML=D.recientes.map((r,i)=>`<div class="ev"><img src="${r.foto}" alt=""><div><span class="tipo">${r.tipo}</span><b>${r.texto.replace(/</g,'&lt;')}</b><small>${(r.fecha||'').replace(/</g,'&lt;')}</small></div><button data-x="${i}">Borrar</button></div>`).join('');
+  $('#levs').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{if(!confirm('¿Borrar este evento?'))return;D.recientes.splice(+b.dataset.x,1);cambio();evs();});
+}
+$('#ev-fecha').value=meses[hoy.getMonth()].replace(/^./,c=>c.toUpperCase())+' '+hoy.getFullYear();
+$('#ev-add').onclick=async()=>{
+  const f=$('#ev-foto').files[0], t=$('#ev-txt').value.trim(); if(!f) return alert('Elige una foto del evento.'); if(!t) return alert('Escribe un título corto.');
+  const b=$('#ev-add'); b.disabled=true; b.textContent='Subiendo…';
+  try{D.recientes.unshift({foto:await sube(f),tipo:$('#ev-tipo').value,texto:t,fecha:$('#ev-fecha').value.trim()}); D.recientes=D.recientes.slice(0,6); $('#ev-foto').value='';$('#ev-txt').value=''; cambio(); evs();}
+  catch(err){alert('No se pudo subir la foto: '+err.message);}
+  b.disabled=false; b.textContent='Agregar evento';
+};
+evs();
+
+// Datos
+const campos={desc:'descripcion',cap:'cap',desde:'desde',fb:'facebook',ig:'instagram'};
+for(const [id,k] of Object.entries(campos)){const el=$('#d-'+id); el.value=D[k]??''; el.oninput=cambio;}
+
+// Guardar
+gu.onclick=async()=>{
+  for(const [id,k] of Object.entries(campos)) D[k]=$('#d-'+id).value.trim();
+  D.ocupadas=[...ocu]; gu.disabled=true; est.textContent='Guardando…'; est.className='';
+  try{const r=await fetch('/api/s/'+slug,{method:'POST',headers:{...H,'content-type':'application/json'},body:JSON.stringify(D)}); if(!r.ok) throw 0;
+    sucio=false; est.textContent='Todo guardado ✓'; const t=$('#toast'); t.classList.add('ver'); setTimeout(()=>t.classList.remove('ver'),2500);}
+  catch(e){est.textContent='No se guardó. Revisa tu internet e intenta de nuevo.'; est.className='pend'; gu.disabled=false;}
+};
+})();
+</script></body></html>
