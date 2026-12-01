@@ -1,5 +1,52 @@
 [
  {
+  "slug": "salon-alberca-emilio",
+  "nombre": "Salón & Alberca Emilio",
+  "tipo": "Salón con alberca",
+  "zona": "Col. Reforma",
+  "direccion": "Emilio Carranza #111, Oaxaca de Juárez, Oax. C.P. 68050",
+  "mapa_q": "Emilio Carranza 111, Reforma, Oaxaca de Juárez, Oaxaca 68050",
+  "tel": "+52 951 177 9674",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/alberca.emilio/",
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party"
+  ],
+  "lema": "El mejor lugar para tus fiestas",
+  "descripcion": "¡Conoce el mejor lugar para tus fiestas o eventos! Ideal para fiestas infantiles o cualquier evento social. Cuenta con salón techado, jardín y alberca.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca"
+   ],
+   [
+    "todos",
+    "Salón techado"
+   ],
+   [
+    "infantiles",
+    "Jardín para fiestas infantiles"
+   ],
+   [
+    "pin",
+    "Céntrico, en la Col. Reforma"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-alberca-emilio/f1.webp",
+   "/img/salon-alberca-emilio/f2.webp",
+   "/img/salon-alberca-emilio/f3.webp",
+   "/img/salon-alberca-emilio/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-terracota",
   "nombre": "Salón Terracota",
   "tipo": "Espacio para eventos",
