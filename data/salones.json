@@ -1,5 +1,49 @@
 [
  {
+  "slug": "los-rios-salon",
+  "nombre": "Los Ríos Salón de Eventos",
+  "tipo": "Salón de eventos",
+  "zona": "Fracc. Los Ríos",
+  "direccion": "Río Atoyac 106, Fracc. Los Ríos (junto al INLUSA), Oaxaca de Juárez, Oax. C.P. 68028",
+  "tel": "+52 951 547 0937",
+  "lat": 17.08266,
+  "lng": -96.70468,
+  "facebook": "",
+  "eventos": [
+   "Cumpleaños",
+   "Bodas",
+   "Eventos sociales"
+  ],
+  "descripcion": "El lugar perfecto para celebrar tus momentos más especiales. Salón de eventos y fiestas con capacidad para 100 a 120 personas, excelente ubicación y precio, y amplio estacionamiento. ¡Haz de tus momentos algo especial!",
+  "datos": [
+   [
+    "usuarios",
+    "100 a 120 invitados"
+   ],
+   [
+    "ruta",
+    "Amplio estacionamiento"
+   ],
+   [
+    "pin",
+    "Junto al INLUSA"
+   ],
+   [
+    "chispa",
+    "Área techada y jardín"
+   ]
+  ],
+  "fotos": [
+   "/img/los-rios-salon/f1.webp",
+   "/img/los-rios-salon/f2.webp",
+   "/img/los-rios-salon/f3.webp",
+   "/img/los-rios-salon/f4.webp",
+   "/img/los-rios-salon/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "el-recreo-jardin",
   "nombre": "El Recreo Jardín de Eventos",
   "tipo": "Jardín de eventos",
