@@ -72,7 +72,7 @@ def home():
     activos = [s for s in SALONES if s.get("activo") and s.get("fotos")]
     chips = "".join(f'<button class="chip{" on" if v=="0" else ""}" data-cap="{v}">{ic(i)}{n}</button>' for v, n, i in [("0","Todos","todos"),("50","Menos de 50","usuarios"),("100","Hasta 100","usuarios"),("150","Hasta 150","usuarios"),("999","Más de 150","usuarios")])
     datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde")} | {"foto": (s.get("fotos") or [None])[0]} for s in SALONES], ensure_ascii=False)
-    orden = ["salon-ensamble", "salon-los-magueyes", "jardin-de-ale", "salon-alberca-emilio", "salon-jardin-tlalixtac", "el-recreo-jardin"]
+    orden = ["salon-ensamble", "salon-los-magueyes", "jardin-de-ale", "salon-alberca-emilio", "el-recreo-jardin"]
     hero = sorted(activos, key=lambda s: orden.index(s["slug"]) if s["slug"] in orden else 99)[:6]
     slides = "".join(f'<figure class="slide{" on" if i==0 else ""}" data-n="{e(s["nombre"])}" data-z="{e(s["zona"])}" data-u="/{s["slug"]}/"><img src="{e(s["fotos"][0])}" alt="{e(s["nombre"])}" {"" if i==0 else "loading=\"lazy\""}></figure>' for i, s in enumerate(hero))
     paso = lambda n, i, t, p: f'<div class="paso"><span class="pn">0{n}</span>{ic(i)}<h4>{t}</h4><p>{p}</p></div>'

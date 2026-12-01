@@ -1,5 +1,60 @@
 [
  {
+  "slug": "biaani-beu",
+  "nombre": "Biaani Beu' · Luz de Luna",
+  "tipo": "Jardín de eventos",
+  "zona": "Santa Cruz Xoxocotlán",
+  "direccion": "Calle Vicente Suárez 203, Santa Cruz Xoxocotlán, Oax.",
+  "mapa_q": "Calle Vicente Suárez 203, Santa Cruz Xoxocotlán, Oaxaca",
+  "tel": "+52 951 165 1118",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "instagram": "https://www.instagram.com/jardinbiaanibeu/",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Luz de luna · Jardín de eventos",
+  "descripcion": "Jardín de eventos en Santa Cruz Xoxocotlán con área techada, ventanales al jardín y decoración de luces vintage. Promo noviembre–diciembre para eventos de día en área techada: incluye renta del lugar, sillas Tiffany, mesas cuadradas con mantel y caminos de mesa, y decoración de luces vintage, hasta para 100 personas. Agenda tu cita para conocer las instalaciones.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 100 personas"
+   ],
+   [
+    "chispa",
+    "Luces vintage y sillas Tiffany"
+   ],
+   [
+    "todos",
+    "Área techada con vista al jardín"
+   ],
+   [
+    "calendario",
+    "Promo nov–dic en eventos de día"
+   ],
+   [
+    "pin",
+    "Calle Vicente Suárez 203, Xoxocotlán"
+   ]
+  ],
+  "cap": 100,
+  "fotos": [
+   "/img/biaani-beu/f1.webp",
+   "/img/biaani-beu/f2.webp",
+   "/img/biaani-beu/f3.webp"
+  ],
+  "logo": "/img/biaani-beu/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardines-de-brenamiel",
   "nombre": "Jardines de Brenamiel",
   "tipo": "Jardín con alberca",
@@ -150,7 +205,8 @@
   ],
   "logo": "/img/el-campamento/logo.webp",
   "pid": "",
-  "activo": true
+  "activo": true,
+  "pagado": "2026-12-01"
  },
  {
   "slug": "la-magueyera",
@@ -342,56 +398,6 @@
   "desde": 6500
  },
  {
-  "slug": "salon-jardin-tlalixtac",
-  "nombre": "Salón Jardín",
-  "tipo": "Salón con jardín",
-  "zona": "Rumbo a Tlalixtac",
-  "direccion": "Rumbo a Tlalixtac de Cabrera, Oaxaca (pide la ubicación exacta por WhatsApp)",
-  "mapa_q": "Tlalixtac de Cabrera, Oaxaca",
-  "tel": "+52 951 509 7544",
-  "lat": null,
-  "lng": null,
-  "facebook": "",
-  "eventos": [
-   "Bodas",
-   "XV años",
-   "Bautizos",
-   "Cumpleaños",
-   "Posadas"
-  ],
-  "lema": "Salón con jardín para tus eventos",
-  "descripcion": "Si buscas un salón con jardín para celebrar tus eventos, te tenemos la mejor opción. La renta del salón es de $8,500 e incluye: 12 mesas redondas, 120 sillas tipo Tiffany blancas, 3 tablones y 30 sillas para niños, 3 tablones extras, 1 tablón media luna para pastel, baños acondicionados para damas y caballeros, cocina con estufa para calentar alimentos y hielera grande. Si deseas más información o visitar el salón, mándanos mensaje.",
-  "datos": [
-   [
-    "usuarios",
-    "120 sillas Tiffany + 30 para niños"
-   ],
-   [
-    "chispa",
-    "Jardín y área techada iluminada"
-   ],
-   [
-    "cumpleanos",
-    "Cocina con estufa"
-   ],
-   [
-    "calendario",
-    "Renta $8,500"
-   ]
-  ],
-  "fotos": [
-   "/img/salon-jardin-tlalixtac/f1.webp",
-   "/img/salon-jardin-tlalixtac/f2.webp",
-   "/img/salon-jardin-tlalixtac/f3.webp",
-   "/img/salon-jardin-tlalixtac/f4.webp",
-   "/img/salon-jardin-tlalixtac/f5.webp"
-  ],
-  "pid": "",
-  "activo": true,
-  "cap": 150,
-  "desde": 8500
- },
- {
   "slug": "el-saloncito",
   "nombre": "El Saloncito",
   "tipo": "Salón con área techada",
@@ -437,59 +443,6 @@
   ],
   "pid": "",
   "activo": true
- },
- {
-  "slug": "salon-casari",
-  "nombre": "Salón Casari",
-  "tipo": "Salón de eventos",
-  "zona": "Col. Roma",
-  "direccion": "Calle Emiliano Zapata esq. Privada Emiliano Zapata, Col. Roma, Oaxaca de Juárez (rumbo al Rosario, antes de la URSE, a la altura de Laboratorios San Francisco)",
-  "mapa_q": "Emiliano Zapata, Colonia Roma, Oaxaca de Juárez, Oaxaca",
-  "tel": "+52 951 509 7544",
-  "lat": null,
-  "lng": null,
-  "facebook": "",
-  "eventos": [
-   "Infantiles",
-   "Baby shower",
-   "Cumpleaños",
-   "Empresariales",
-   "Posadas"
-  ],
-  "lema": "Festeja tus eventos con todo incluido",
-  "descripcion": "Salón para eventos infantiles, baby shower, pedida de mano, comida de cumpleaños y reuniones laborales. La renta es de $3,500 e incluye: pantalla, proyector (ideal para karaoke), bocina con 2 micrófonos, estufa para calentar alimentos, cafetera, vitrolero, hielera, microondas, mobiliario para hasta 100 personas (mesas y sillas), aro para decoración, bomba para inflar globos, espacio para piñata, luces disco, domo decorado con luces, futbolito, ventiladores, WiFi y baños para damas y caballeros. Si deseas visitar el salón, mándanos mensaje.",
-  "datos": [
-   [
-    "usuarios",
-    "Mobiliario para 100 personas"
-   ],
-   [
-    "chispa",
-    "Domo con luces y luces disco"
-   ],
-   [
-    "todos",
-    "Pantalla, proyector y karaoke"
-   ],
-   [
-    "cumpleanos",
-    "Cocina: estufa, cafetera y microondas"
-   ],
-   [
-    "calendario",
-    "Renta $3,500 todo incluido"
-   ]
-  ],
-  "fotos": [
-   "/img/salon-casari/f1.webp",
-   "/img/salon-casari/f2.webp",
-   "/img/salon-casari/f3.webp",
-   "/img/salon-casari/f4.webp"
-  ],
-  "pid": "",
-  "activo": true,
-  "cap": 100,
-  "desde": 3500
  },
  {
   "slug": "makami",
