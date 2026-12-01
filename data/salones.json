@@ -543,51 +543,6 @@
   "cap": 60
  },
  {
-  "slug": "quinta-las-gaviotas",
-  "nombre": "Quinta Las Gaviotas",
-  "tipo": "Jardín para eventos",
-  "zona": "San Jacinto Amilpas",
-  "direccion": "Calle México, Col. Jardines de la Primavera, San Jacinto Amilpas, Oax. (a 5 min de la gasolinera del Tec)",
-  "mapa_q": "Calle México, Jardines de la Primavera, San Jacinto Amilpas, Oaxaca",
-  "tel": "+52 951 224 2761",
-  "lat": null,
-  "lng": null,
-  "facebook": "",
-  "eventos": [
-   "Bodas",
-   "XV años",
-   "Cumpleaños",
-   "Reuniones familiares"
-  ],
-  "lema": "El lugar perfecto para tus momentos más especiales",
-  "descripcion": "¿Buscas un lugar bonito, amplio y tranquilo para celebrar un momento especial? Quinta Las Gaviotas tiene jardín cuidado y espacioso, área techada para tus invitados y un ambiente agradable y privado. Cuenta con alberca, que puedes incluir en tu evento con un costo adicional: pregunta por el paquete con alberca. Tenemos fechas disponibles; pregunta por disponibilidad y precios.",
-  "datos": [
-   [
-    "chispa",
-    "Jardín amplio y cuidado"
-   ],
-   [
-    "todos",
-    "Área techada para invitados"
-   ],
-   [
-    "verificado",
-    "Ambiente privado y seguro"
-   ],
-   [
-    "calendario",
-    "Alberca con costo adicional"
-   ]
-  ],
-  "fotos": [
-   "/img/quinta-las-gaviotas/f1.webp",
-   "/img/quinta-las-gaviotas/f2.webp",
-   "/img/quinta-las-gaviotas/f3.webp"
-  ],
-  "pid": "",
-  "activo": true
- },
- {
   "slug": "salon-los-magueyes",
   "nombre": "Salón Los Magueyes",
   "tipo": "Salón y jardín",
