@@ -1,5 +1,56 @@
 [
  {
+  "slug": "salon-casari",
+  "nombre": "Salón Casari",
+  "tipo": "Salón de eventos",
+  "zona": "Col. Roma",
+  "direccion": "Calle Emiliano Zapata esq. Privada Emiliano Zapata, Col. Roma, Oaxaca de Juárez (rumbo al Rosario, antes de la URSE, a la altura de Laboratorios San Francisco)",
+  "mapa_q": "Emiliano Zapata, Colonia Roma, Oaxaca de Juárez, Oaxaca",
+  "tel": "+52 951 509 7544",
+  "lat": null,
+  "lng": null,
+  "facebook": "",
+  "eventos": [
+   "Infantiles",
+   "Baby shower",
+   "Cumpleaños",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Festeja tus eventos con todo incluido",
+  "descripcion": "Salón para eventos infantiles, baby shower, pedida de mano, comida de cumpleaños y reuniones laborales. La renta es de $3,500 e incluye: pantalla, proyector (ideal para karaoke), bocina con 2 micrófonos, estufa para calentar alimentos, cafetera, vitrolero, hielera, microondas, mobiliario para hasta 100 personas (mesas y sillas), aro para decoración, bomba para inflar globos, espacio para piñata, luces disco, domo decorado con luces, futbolito, ventiladores, WiFi y baños para damas y caballeros. Si deseas visitar el salón, mándanos mensaje.",
+  "datos": [
+   [
+    "usuarios",
+    "Mobiliario para 100 personas"
+   ],
+   [
+    "chispa",
+    "Domo con luces y luces disco"
+   ],
+   [
+    "todos",
+    "Pantalla, proyector y karaoke"
+   ],
+   [
+    "cumpleanos",
+    "Cocina: estufa, cafetera y microondas"
+   ],
+   [
+    "calendario",
+    "Renta $3,500 todo incluido"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-casari/f1.webp",
+   "/img/salon-casari/f2.webp",
+   "/img/salon-casari/f3.webp",
+   "/img/salon-casari/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "makami",
   "nombre": "Makami",
   "tipo": "Jardín con alberca",
