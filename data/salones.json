@@ -1,5 +1,60 @@
 [
  {
+  "slug": "casa-ocre",
+  "nombre": "Casa Ocre Jardín Boutique",
+  "tipo": "Jardín boutique con alberca",
+  "zona": "Santa Cruz Xoxocotlán",
+  "direccion": "Camino a Los Mogotes 331, Barrio del Carmen, Santa Cruz Xoxocotlán, Oax. C.P. 71232",
+  "tel": "+52 951 210 3005",
+  "lat": 17.006281,
+  "lng": -96.730453,
+  "facebook": "https://www.facebook.com/CasaOcre/",
+  "eventos": [
+   "Cumpleaños",
+   "Bautizos",
+   "Infantiles",
+   "Graduaciones",
+   "Reuniones familiares",
+   "Pool party",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Ven con todo tu grupo a convivir",
+  "descripcion": "Jardín boutique en Santa Cruz Xoxocotlán con alberca, amplia área de jardín, palapas y fogatero, rodeado de árboles. La renta incluye uso de alberca, área de jardín, palapas, 10 mesas, 100 sillas y fogatero. Promoción de lunes a viernes por 8 horas: $6,000. También informes al 951 240 4852.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 100 personas"
+   ],
+   [
+    "chispa",
+    "Alberca y fogatero"
+   ],
+   [
+    "todos",
+    "Palapas, 10 mesas y 100 sillas"
+   ],
+   [
+    "calendario",
+    "Promo lunes a viernes: 8 horas"
+   ],
+   [
+    "pin",
+    "Camino a Los Mogotes 331, Xoxo"
+   ]
+  ],
+  "cap": 100,
+  "desde": 6000,
+  "fotos": [
+   "/img/casa-ocre/f1.webp",
+   "/img/casa-ocre/f2.webp",
+   "/img/casa-ocre/f3.webp",
+   "/img/casa-ocre/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "neapolis-jardin",
   "nombre": "Neápolis Jardín de Eventos",
   "tipo": "Jardín de eventos con área techada",
