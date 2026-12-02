@@ -1,5 +1,57 @@
 [
  {
+  "slug": "jardin-san-agustin",
+  "nombre": "Jardín San Agustín",
+  "tipo": "Salón jardín con mobiliario cross back",
+  "zona": "Ánimas Trujano",
+  "direccion": "Cerca de Ánimas Trujano, a 8 min del Aeropuerto de Oaxaca",
+  "mapa_q": "Jardín San Agustín salón de eventos, Ánimas Trujano, Oaxaca",
+  "tel": "+52 951 325 7931",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Baby shower",
+   "Graduaciones",
+   "Aniversarios",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Renta de jardín con mobiliario cross back",
+  "descripcion": "Salón para fiestas a 8 minutos del aeropuerto, a 5 minutos de Ánimas Trujano y a 10 minutos de San Bartolo Coyotepec y San Juan Bautista La Raya. Ideal para revelación de género, baby shower, cumpleaños, aniversarios, XV años, bodas, bautizos, confirmaciones, comuniones, graduaciones, comidas familiares y pedidas de mano. Renta de jardín con mobiliario cross back, bocina, hielera y mesa para regalos. Paquete 50 personas: $4,000. Paquete 100 personas: $5,500.",
+  "datos": [
+   [
+    "usuarios",
+    "Paquetes para 50 y 100 personas"
+   ],
+   [
+    "todos",
+    "Mobiliario cross back incluido"
+   ],
+   [
+    "cumpleanos",
+    "Bocina, hielera y mesa de regalos"
+   ],
+   [
+    "pin",
+    "A 8 min del Aeropuerto de Oaxaca"
+   ]
+  ],
+  "cap": 100,
+  "desde": 4000,
+  "fotos": [
+   "/img/jardin-san-agustin/f1.webp",
+   "/img/jardin-san-agustin/f2.webp",
+   "/img/jardin-san-agustin/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "woody-salon-de-fiestas",
   "nombre": "Woody Salón de Fiestas",
   "tipo": "Salón con alberca climatizada",
