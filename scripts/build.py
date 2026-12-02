@@ -57,14 +57,14 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=10"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=11"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=12"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=13"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -80,17 +80,14 @@ def home():
     paso = lambda n, i, t, p: f'<div class="paso"><span class="pn">0{n}</span>{ic(i)}<h4>{t}</h4><p>{p}</p></div>'
     caps = "".join(f'<option value="{v}">{t}</option>' for v, t in [("0", "Cualquier capacidad"), ("50", "Hasta 50 personas"), ("100", "50 a 100 personas"), ("200", "100 a 200 personas"), ("999", "Más de 200 personas")])
     cuerpo = f"""<body data-pagina="home">{SPRITE}{NAV}
-<section class="hero2"><div class="slides">{slides}</div><div class="velo2"></div>
-<div class="wrap hero2-in">
-<a class="temporada-tag" href="#salones">{ic("posadas")} Temporada de posadas · aparta tu fecha</a>
-<h1>Encuentra el lugar<br>para tu <em class="gira"><span>posada</span></em></h1>
-<p class="lead">Salones, jardines y quintas de Oaxaca con fotos reales, capacidad y precios. Elige tu fecha y pregunta directo por WhatsApp.</p>
-<form class="buscador" onsubmit="return false">{ic("buscar")}<input id="q" placeholder="Busca salón o zona: Xoxo, Centro…" autocomplete="off"><button id="buscar">Buscar</button></form>
-<div class="stats"><div><b>{len(SALONES)}</b><span>lugares</span></div><div><b>{zonas}</b><span>zonas</span></div><div><b>0%</b><span>comisión</span></div></div>
-</div>
-<a class="slide-cap" href="#"><span class="sc-n"></span><span class="sc-z"></span></a>
-<div class="dots">{"".join(f'<i class="{"on" if i==0 else ""}"></i>' for i in range(len(hero)))}</div>
-</section>
+<section class="hero3"><div class="arcos" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
+<span class="h3-tag">{ic("posadas","ic mini")} Temporada de posadas · aparta tu fecha</span>
+<h1>Encuentra el lugar para tu <em class="gira"><span>posada</span></em> en Oaxaca</h1>
+<form class="buscador b3" onsubmit="return false">{ic("buscar")}<input id="q" placeholder="Busca salón o zona: Xoxo, Etla…" autocomplete="off"><button id="buscar">Buscar</button></form>
+<div class="rapidos"><button type="button" class="rap" data-rap="alb">{ic("chispa")}<span>Con alberca</span></button><button type="button" class="rap" data-rap="jardin">{ic("todos")}<span>Jardines</span></button><button type="button" class="rap" data-rap="c100">{ic("usuarios")}<span>Menos de 100</span></button><button type="button" class="rap" data-rap="c150">{ic("usuarios")}<span>Más de 150</span></button><button type="button" class="rap" data-rap="precio">{ic("calendario")}<span>Con precio</span></button></div>
+<p class="h3-stats"><b>{len([x for x in SALONES if x.get("activo")])}</b> salones con fotos · <b>{zonas}</b> zonas · <b>0%</b> comisión</p>
+</div></section>
+<div class="busca-fija" hidden><button type="button">{ic("buscar","ic mini")}Busca salón o zona</button></div>
 
 <section class="directorio" id="salones"><div class="wrap">
 <div class="dir-top"><div><span class="kicker">Directorio</span><h2 class="titulo">¿Cuántos invitados tendrás?</h2><p class="sub">Filtra por capacidad y zona. Guarda tus favoritos con {ic("corazon","ic mini")}.</p></div>

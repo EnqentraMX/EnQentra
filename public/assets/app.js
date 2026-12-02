@@ -74,14 +74,18 @@ function iniciaHome(){
   const datos = (window.SALONES||[]);
   const grid=document.getElementById('grid'), lista=document.getElementById('lista'), mas=document.getElementById('mas'), conteo=document.getElementById('conteo');
   const q=document.getElementById('q'), zonaSel=document.getElementById('zona');
-  let capV='0', soloFav=false;
+  let capV='0', soloFav=false, rap='';
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
   const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===150?c>100&&c<=150:c>150;};
   const money=n=>'$'+n.toLocaleString('es-MX');
+  const rapOk=s=>!rap||(rap==='alb'?s.alb:rap==='jardin'?/jard|quinta|finca/i.test(s.tipo+' '+s.nombre):rap==='c100'?s.cap&&s.cap<=100:rap==='c150'?s.cap>150:rap==='precio'?!!s.desde:true);
+  document.querySelectorAll('.rap').forEach(b=>b.addEventListener('click',()=>{rap=rap===b.dataset.rap?'':b.dataset.rap; document.querySelectorAll('.rap').forEach(x=>x.classList.toggle('on',x.dataset.rap===rap)); render(); document.getElementById('salones').scrollIntoView({behavior:'smooth'});}));
+  const bf=document.querySelector('.busca-fija'), b3=document.querySelector('.b3');
+  if(bf&&b3&&'IntersectionObserver' in window){new IntersectionObserver(([en])=>{bf.hidden=en.isIntersecting}).observe(b3); bf.querySelector('button').onclick=()=>{scrollTo({top:0,behavior:'smooth'});setTimeout(()=>q.focus(),400)};}
   const filas=document.getElementById('filas');
-  const mini=s=>`<a class="card mini" href="/${s.slug}/"><div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
+  const mini=(s,i=0)=>`<a class="card mini" href="/${s.slug}/" style="animation-delay:${Math.min(i,8)*60}ms"><div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}${s.desde?`<span class="precio-b">Desde ${money(s.desde)}</span>`:''}</div>
       <button class="fav" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
-      <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div><div class="linea">${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</div>${s.desde?'<div class="linea"><b>Desde '+money(s.desde)+'</b></div>':''}</div></a>`;
+      <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div><div class="linea">${icon('usuarios','ic mini')}${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</div></div></a>`;
   function hazFilas(){
     const act=datos.filter(s=>s.activo&&s.foto), zn=(s,k)=>s.zona.toLowerCase().includes(k);
     const def=[['Recién agregados',act.slice(0,10)],['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
@@ -91,9 +95,9 @@ function iniciaHome(){
   }
   function render(){
     const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capV, f=favs();
-    const ok=datos.filter(s=>(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
+    const ok=datos.filter(s=>(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&rapOk(s)&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
     const top=ok.filter(s=>s.activo&&s.foto), base=ok.filter(s=>!(s.activo&&s.foto));
-    const libre=cv==='0'&&z==='Todas'&&!txt&&!soloFav;
+    const libre=cv==='0'&&z==='Todas'&&!txt&&!soloFav&&!rap;
     filas.hidden=!libre; grid.hidden=libre; conteo.hidden=libre;
     if(libre){filas.innerHTML=hazFilas(); filas.querySelectorAll('.fav').forEach(b=>b.classList.toggle('on',f.includes(b.dataset.slug)));}
     conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}`;
