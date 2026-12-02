@@ -1,5 +1,54 @@
 [
  {
+  "slug": "primaveras-jardin",
+  "nombre": "Primaveras Jardín",
+  "tipo": "Jardín de eventos con área techada",
+  "zona": "Oaxaca",
+  "direccion": "Oaxaca (pregunta la ubicación por WhatsApp)",
+  "mapa_q": "Primaveras Jardín de eventos, Oaxaca",
+  "tel": "+52 951 118 1850",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Graduaciones",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Haz que tu evento sea inolvidable",
+  "descripcion": "Jardín de eventos con área techada de madera, pista de baile, iluminación y mobiliario cross back con mesas de madera. Tenemos paquetes todo incluido para que solo llegues y disfrutes de tu evento. Contáctanos por WhatsApp y reserva tu fecha.",
+  "datos": [
+   [
+    "todos",
+    "Paquetes todo incluido"
+   ],
+   [
+    "chispa",
+    "Pista de baile e iluminación"
+   ],
+   [
+    "bodas",
+    "Mobiliario cross back y mesas de madera"
+   ],
+   [
+    "pin",
+    "Jardín con área techada"
+   ]
+  ],
+  "fotos": [
+   "/img/primaveras-jardin/f1.webp",
+   "/img/primaveras-jardin/f2.webp",
+   "/img/primaveras-jardin/f3.webp",
+   "/img/primaveras-jardin/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "nubes-salon",
   "nombre": "NUBES Salón de Eventos",
   "tipo": "Salón techado con área al aire libre",
