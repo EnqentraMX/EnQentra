@@ -78,28 +78,36 @@ function iniciaHome(){
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
   const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===150?c>100&&c<=150:c>150;};
   const money=n=>'$'+n.toLocaleString('es-MX');
+  const filas=document.getElementById('filas');
+  const mini=s=>`<a class="card mini" href="/${s.slug}/"><div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
+      <button class="fav" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
+      <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div><div class="linea">${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</div>${s.desde?'<div class="linea"><b>Desde '+money(s.desde)+'</b></div>':''}</div></a>`;
+  function hazFilas(){
+    const act=datos.filter(s=>s.activo&&s.foto), zn=(s,k)=>s.zona.toLowerCase().includes(k);
+    const def=[['Recién agregados',act.slice(0,10)],['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
+      ['Con precio publicado',act.filter(s=>s.desde).sort((a,b)=>a.desde-b.desde)],['En Xoxocotlán',act.filter(s=>zn(s,'xoxo'))],['En Etla',act.filter(s=>zn(s,'etla'))],
+      ['En Atzompa',act.filter(s=>zn(s,'atzompa')||zn(s,'azompa'))],['Para más de 150 personas',act.filter(s=>s.cap>150)],['Todos los salones',act]];
+    return def.filter(([,l])=>l.length>=3).map(([t,l])=>`<section class="fila-s"><h3>${t}<span>${l.length}</span></h3><div class="fs-track">${l.map(mini).join('')}</div></section>`).join('');
+  }
   function render(){
     const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capV, f=favs();
     const ok=datos.filter(s=>(z==='Todas'||s.zona===z)&&capOk(s.cap,cv)&&(!soloFav||f.includes(s.slug))&&(!txt||(s.nombre+' '+s.zona+' '+s.tipo).toLowerCase().includes(txt)));
     const top=ok.filter(s=>s.activo&&s.foto), base=ok.filter(s=>!(s.activo&&s.foto));
+    const libre=cv==='0'&&z==='Todas'&&!txt&&!soloFav;
+    filas.hidden=!libre; grid.hidden=libre; conteo.hidden=libre;
+    if(libre){filas.innerHTML=hazFilas(); filas.querySelectorAll('.fav').forEach(b=>b.classList.toggle('on',f.includes(b.dataset.slug)));}
     conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}`;
-    grid.innerHTML = top.length ? top.map((s,i)=>`
-      <a class="card" href="/${s.slug}/" style="animation-delay:${Math.min(i,12)*50}ms">
-        <div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}</div>
-        <button class="fav ${f.includes(s.slug)?'on':''}" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
-        <div class="info"><span class="tipo2">${s.tipo}</span><h3>${s.nombre}</h3><div class="zona">${icon('pin','ic mini')}${s.zona}</div>
-        <div class="cifras"><span class="cap">${icon('usuarios','ic mini')}${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</span>${s.desde?`<span class="desde">Desde <b>${money(s.desde)}</b></span>`:''}</div></div>
-      </a>`).join('') : (base.length?'':`<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o capacidad.</p></div>`);
+    grid.innerHTML = top.length ? top.map(mini).join('') : (base.length?'':`<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o capacidad.</p></div>`);
     mas.style.display = base.length ? '' : 'none';
     lista.innerHTML = base.map(s=>`<a class="fila" href="/${s.slug}/"><div><b>${s.nombre}</b><span>${s.tipo} · ${s.zona}</span></div><span class="ver">Ver ${icon('flecha','ic mini')}</span></a>`).join('');
   }
   document.querySelectorAll('.chip[data-cap]').forEach(ch=>ch.addEventListener('click',()=>{document.querySelectorAll('.chip[data-cap]').forEach(c=>c.classList.toggle('on',c===ch)); capV=ch.dataset.cap; render(); ch.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}));
   [q,zonaSel].forEach(el=>el.addEventListener(el===q?'input':'change',render));
   document.getElementById('buscar').addEventListener('click',e=>{e.preventDefault();document.getElementById('salones').scrollIntoView();render()});
-  grid.addEventListener('click',e=>{
+  [grid,filas].forEach(el=>el.addEventListener('click',e=>{
     const b=e.target.closest('.fav'); if(!b) return; e.preventDefault();
     let f=favs(); f=f.includes(b.dataset.slug)?f.filter(x=>x!==b.dataset.slug):[...f,b.dataset.slug]; setFavs(f); b.classList.toggle('on'); pintaLista(); if(soloFav) render();
-  });
+  }));
   document.querySelector('.milista').addEventListener('click',()=>{soloFav=!soloFav;document.querySelector('.milista span').textContent=soloFav?'Ver todos':'Mi lista';document.getElementById('salones').scrollIntoView();render()});
   render(); pintaLista();
 
@@ -118,7 +126,7 @@ function iniciaHome(){
 /* ---------- PERFIL ---------- */
 function iniciaPerfil(){
   const s = window.SALON;
-  const fondo=document.querySelector('.p-hero .fondo'); if(!fondo.querySelector('img')) fondo.innerHTML = portada(s.slug, s.nombre);
+  const fondo=document.querySelector('.p-hero .fondo'); if(fondo&&!fondo.querySelector('img')) fondo.innerHTML = portada(s.slug, s.nombre);
   document.querySelectorAll('.galeria.bloqueada > div:not(.candado)').forEach((d,i)=>d.innerHTML=portada(s.slug,s.nombre,i+1));
   document.querySelectorAll('.portada-mini').forEach(el=>el.insertAdjacentHTML('afterbegin',portada(el.dataset.seed,el.dataset.nombre)));
 
@@ -154,7 +162,7 @@ function iniciaPerfil(){
     btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`; document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
     btn.querySelector('span').textContent = sel ? `Preguntar por el ${sel.getDate()} de ${meses[sel.getMonth()]}` : 'Preguntar disponibilidad';
   }
-  document.querySelector('.p-hero').insertAdjacentHTML('beforeend','<span class="bajar" aria-hidden="true"></span>');
+  document.querySelector('.p-hero')?.insertAdjacentHTML('beforeend','<span class="bajar" aria-hidden="true"></span>');
   document.body.insertAdjacentHTML('beforeend',`<a class="wa-flot" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp">${icon('whatsapp')}</a>`);
   document.body.insertAdjacentHTML('beforeend',`<div class="barra-wa"><div><b>${s.cap?'Hasta '+s.cap+' personas':'Pregunta capacidad'}</b><span>Respuesta directa del salón</span></div><a target="_blank" rel="noopener">${icon('whatsapp')}Cotizar</a></div>`);
   document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
@@ -170,9 +178,20 @@ function iniciaPerfil(){
   pinta();
 
   document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink(s.slug==='demo'?'Hola, vi el perfil de ejemplo de EnQentra y quiero uno así para mi salón.':`Hola, soy de ${s.nombre} y quiero activar nuestro perfil en EnQentra (enqentramx.com/${s.slug}/).`));
-  const f=document.querySelector('.fav-perfil');
-  if(f){const p2=()=>{const on=favs().includes(s.slug);f.classList.toggle('on',on);f.innerHTML=icon('corazon')+(on?'Guardado':'Guardar')};p2();
-    f.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);p2()};}
+  const f=document.querySelector('.fav-perfil'), f2=document.querySelector('.fav-perfil2');
+  const p2=()=>{const on=favs().includes(s.slug); if(f){f.classList.toggle('on',on);f.innerHTML=icon('corazon')+(on?'Guardado':'Guardar')} if(f2) f2.classList.toggle('on',on);}; p2();
+  [f,f2].forEach(b=>b&&(b.onclick=()=>{let v=favs();v=v.includes(s.slug)?v.filter(x=>x!==s.slug):[...v,s.slug];setFavs(v);p2()}));
+  // galería deslizable
+  const pg=document.getElementById('pg');
+  if(pg){const n=document.getElementById('pg-n'); pg.addEventListener('scroll',()=>{n.textContent=Math.round(pg.scrollLeft/pg.clientWidth)+1},{passive:true});
+    document.querySelector('.pg-todas').onclick=()=>pg.querySelector('a').click();}
+  const sh=document.getElementById('compartir');
+  if(sh) sh.onclick=async()=>{const url=location.origin+location.pathname, t=`${s.nombre} en EnQentra`;
+    if(navigator.share){try{await navigator.share({title:t,text:t,url})}catch(e){}} else open('https://wa.me/?text='+encodeURIComponent(t+': '+url),'_blank');};
+  // leer más
+  const st=document.getElementById('sobre-txt'), lm=document.querySelector('.leer');
+  if(st&&lm){const chk=()=>{lm.hidden=st.scrollHeight<=st.clientHeight+4&&st.classList.contains('corto')}; chk();
+    lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Leer más':'Leer menos';}; window.__leerChk=chk;}
 }
 
 /* Visor de fotos flotante */
@@ -206,9 +225,9 @@ async function aplicaPanel(){
   const s=window.SALON; if(!s) return;
   const d=await conTiempo(fetch('/api/s/'+s.slug).then(r=>r.ok?r.json():null).catch(()=>null),2500); if(!d) return;
   s.ocupadas=d.ocupadas||s.ocupadas; if(d.cap) s.cap=d.cap;
-  const g=document.querySelector('.galeria.foto');
-  if(g&&d.fotos&&d.fotos.length){g.innerHTML=d.fotos.map((u,i)=>`<a href="${esc(u)}" data-lb${i>4?' hidden':''}><img src="${esc(u)}" alt="${esc(s.nombre)}, foto ${i+1}" loading="lazy"></a>`).join(''); const n=document.getElementById('n-fotos'); if(n) n.textContent=d.fotos.length;
-    const h=document.querySelector('.p-hero .hero-img'); if(h) h.src=d.fotos[0];}
+  const g=document.getElementById('pg');
+  if(g&&d.fotos&&d.fotos.length){g.className='pg-track n'+Math.min(d.fotos.length,5); g.innerHTML=d.fotos.map((u,i)=>`<a href="${esc(u)}" data-lb><img src="${esc(u)}" alt="${esc(s.nombre)}, foto ${i+1}"${i?' loading="lazy"':''}></a>`).join('');
+    ['pg-t','pg-t2'].forEach(id=>{const x=document.getElementById(id); if(x) x.textContent=d.fotos.length;});}
   const st=document.getElementById('sobre-txt'); if(st&&d.descripcion) st.textContent=d.descripcion;
   const br=document.getElementById('b-recientes');
   if(br&&d.recientes){br.hidden=!d.recientes.length; br.querySelector('.eventos').innerHTML=d.recientes.map(r=>`<article class="evento"><img src="${esc(r.foto)}" alt="${esc(r.tipo)}" loading="lazy"><div><span class="ev-tipo">${icon(EVI[r.tipo]||'todos','ic mini')}${esc(r.tipo)}</span><b>${esc(r.texto)}</b><small>${esc(r.fecha)}</small></div></article>`).join('');}
@@ -229,6 +248,7 @@ function rastrea(){
   document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]'); if(a) cuenta(s.slug,'wa');},true);
 }
 document.addEventListener('DOMContentLoaded',async()=>{
+  document.querySelectorAll('[data-ventas-s]').forEach(a=>a.href=ventasLink('Hola, doy servicios para eventos y quiero anunciarme en EnQentra.'));
   if(document.body.dataset.pagina==='perfil') rastrea();
   if(document.body.dataset.pagina==='perfil') await aplicaPanel();
   if(document.body.dataset.pagina==='home') await aplicaResumen();

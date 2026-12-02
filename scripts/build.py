@@ -40,6 +40,7 @@ ICONOS = {
  "flecha": '<path d="M5 12h14M13.5 6l6 6-6 6"/>',
  "candado": '<rect x="5" y="10.5" width="14" height="10.5" rx="2.5"/><path d="M8.3 10.5V7.4a3.7 3.7 0 0 1 7.4 0v3.1"/><circle cx="12" cy="15.6" r="1.2"/>',
  "instagram": '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9"/>',
+ "compartir": '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>',
  "chispa": '<path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M6.3 17.7l2.4-2.4M15.3 8.7l2.4-2.4"/>',
 }
 SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + "".join(
@@ -56,14 +57,14 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=8"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=10"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=10"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=12"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -71,7 +72,8 @@ def home():
     zonas = len({s["zona"] for s in SALONES})
     activos = [s for s in SALONES if s.get("activo") and s.get("fotos")]
     chips = "".join(f'<button class="chip{" on" if v=="0" else ""}" data-cap="{v}">{ic(i)}{n}</button>' for v, n, i in [("0","Todos","todos"),("50","Menos de 50","usuarios"),("100","Hasta 100","usuarios"),("150","Hasta 150","usuarios"),("999","Más de 150","usuarios")])
-    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde")} | {"foto": (s.get("fotos") or [None])[0]} for s in SALONES], ensure_ascii=False)
+    alb = lambda s: "alberca" in (s["tipo"] + " " + s.get("descripcion", "") + " " + " ".join(t for _, t in s.get("datos", []))).lower()
+    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde")} | {"foto": (s.get("fotos") or [None])[0], "alb": alb(s)} for s in SALONES], ensure_ascii=False)
     orden = ["salon-ensamble", "salon-los-magueyes", "jardin-de-ale", "salon-alberca-emilio", "el-recreo-jardin"]
     hero = sorted(activos, key=lambda s: orden.index(s["slug"]) if s["slug"] in orden else 99)[:6]
     slides = "".join(f'<figure class="slide{" on" if i==0 else ""}" data-n="{e(s["nombre"])}" data-z="{e(s["zona"])}" data-u="/{s["slug"]}/"><img src="{e(s["fotos"][0])}" alt="{e(s["nombre"])}" {"" if i==0 else "loading=\"lazy\""}></figure>' for i, s in enumerate(hero))
@@ -93,10 +95,18 @@ def home():
 <section class="directorio" id="salones"><div class="wrap">
 <div class="dir-top"><div><span class="kicker">Directorio</span><h2 class="titulo">¿Cuántos invitados tendrás?</h2><p class="sub">Filtra por capacidad y zona. Guarda tus favoritos con {ic("corazon","ic mini")}.</p></div>
 <div class="selects"><label class="sel">{ic("pin")}<select id="zona" aria-label="Zona"><option value="Todas">Todas las zonas</option></select></label></div></div>
+<div class="tabs-sec"><a class="on" href="#salones">{ic("todos","ic mini")}Salones</a><a href="#servicios">{ic("chispa","ic mini")}Servicios</a></div>
 <div class="filtros">{chips}</div>
+<div id="filas"></div>
 <p class="conteo" id="conteo"></p>
 <div class="grid" id="grid"></div>
 <div id="mas" class="mas"><h3 class="titulo-s">Más salones en Oaxaca</h3><p class="sub">Perfiles básicos. Pregunta disponibilidad directo al salón.</p><div class="lista" id="lista"></div></div>
+</div></section>
+
+<section class="servicios" id="servicios"><div class="wrap">
+<span class="kicker">Servicios</span><h2 class="titulo">Todo para tu evento</h2><p class="sub">DJs, decoración, mobiliario y más proveedores de Oaxaca, en un solo lugar.</p>
+<div class="cats"><div class="cat">{ic("chispa")}<b>DJ y audio</b><small>Próximamente</small></div><div class="cat">{ic("corazon")}<b>Decoración</b><small>Próximamente</small></div><div class="cat">{ic("todos")}<b>Mobiliario y carpas</b><small>Próximamente</small></div><div class="cat">{ic("cumpleanos")}<b>Banquetes y taquizas</b><small>Próximamente</small></div><div class="cat">{ic("camara")}<b>Foto y video</b><small>Próximamente</small></div><div class="cat">{ic("infantiles")}<b>Inflables y show</b><small>Próximamente</small></div><div class="cat">{ic("estrella")}<b>Pasteles y postres</b><small>Próximamente</small></div><div class="cat">{ic("bodas")}<b>Flores y arreglos</b><small>Próximamente</small></div></div>
+<div class="prov-cta"><div><b>¿Das servicios para eventos?</b><span>Aparece aquí y en los perfiles de los salones.</span></div><a class="btn rosa" data-ventas-s target="_blank" rel="noopener">{ic("whatsapp")}Anúnciate aquí</a></div>
 </div></section>
 
 <section class="como" id="como"><div class="wrap">
@@ -152,17 +162,17 @@ def perfil(s, todos):
 
     if activo:
         f = s["fotos"]
-        galeria = f'''<div class="bloque" id="b-galeria"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("camara","ic mini")}<span id="n-fotos">{len(f)}</span> fotos</span></div>
-<div class="galeria foto">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}" loading="lazy"></a>' for i,u in enumerate(f[:5]))}</div></div>'''
-        datos = "".join(f'<div>{ic(i)}<span>{e(t)}</span></div>' for i, t in s.get("datos", []))
-        sobre = f'<div class="bloque"><h2>Sobre el lugar</h2><p id="sobre-txt">{e(s["descripcion"])}</p><div class="datos">{datos}</div></div>'
+        galeria = ""
+        datos = "".join(f'<li>{ic(i)}<span>{e(t)}</span></li>' for i, t in s.get("datos", []))
+        sobre = f'<div class="bloque"><h2>Qué ofrece este lugar</h2><ul class="incluye">{datos}</ul></div><div class="bloque"><h2>Sobre el lugar</h2><p id="sobre-txt" class="corto">{e(s["descripcion"])}</p><button class="leer" type="button" hidden>Leer más</button></div>'
         rec = "".join(f'''<article class="evento"><img src="{e(r["foto"])}" alt="{e(r["tipo"])} en {e(s["nombre"])}" loading="lazy">
 <div><span class="ev-tipo">{ic(EV_ICON.get(r["tipo"],"todos"),"ic mini")}{e(r["tipo"])}</span><b>{e(r["texto"])}</b><small>{e(r["fecha"])}</small></div></article>''' for r in s.get("recientes", []))
         recientes = f'<div class="bloque" id="b-recientes"{"" if rec else " hidden"}><div class="b-head"><h2>Últimos eventos</h2><span class="cuenta">Actualizado por el salón</span></div><div class="eventos">{rec}</div></div>'
         resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2>
 <div class="estrellas">{ic("estrella")*5}</div><p>Opiniones reales de quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Leer reseñas {ic("flecha","ic mini")}</a></div>'''
-        dueno = ""
+        dueno = f'''<div class="bloque provs"><h2>Proveedores para tu evento</h2><p>DJ, decoración, mobiliario, banquetes y más, cerca de {e(s["zona"])}. Muy pronto aquí.</p>
+<a class="enlace" data-ventas-s target="_blank" rel="noopener">¿Das servicios para eventos? Anúnciate aquí {ic("flecha","ic mini")}</a></div>'''
     else:
         galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("candado","ic mini")}Bloqueada</span></div>
 <div class="galeria bloqueada"><div></div><div></div><div></div><div></div><div></div>
@@ -180,13 +190,23 @@ def perfil(s, todos):
           "address": {"@type": "PostalAddress", "streetAddress": s["direccion"], "addressRegion": "Oaxaca", "addressCountry": "MX"},
           "url": f'{DOMINIO}/{s["slug"]}/'}
     ld_tag = "" if s.get("demo") else f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
-    cuerpo = f"""<body data-pagina="perfil">{SPRITE}{demo_banner}{NAV}
-<section class="p-hero{' activo' if activo else ''}"><div class="fondo">{hero_bg}</div><div class="wrap">
-<div class="migas"><a href="/">Inicio</a> / <a href="/#salones">Salones en Oaxaca</a> / {e(s["zona"])}</div>
+    titulo_html = f'''<div class="migas"><a href="/">Inicio</a> / <a href="/#salones">Salones en Oaxaca</a> / {e(s["zona"])}</div>
 <div class="p-titulo">{f'<img class="p-logo" src="{e(s["logo"])}" alt="Logo de {e(s["nombre"])}">' if s.get("logo") else ""}<div><h1>{e(s["nombre"])}</h1>{f'<p class="lema">{e(s["lema"])}</p>' if s.get("lema") else ""}</div></div>
-<div class="p-meta">{sello}<span>{e(s["tipo"])}</span><span>{ic("pin","ic mini")}{e(s["zona"])}</span></div>
-<div class="p-evs">{chips_ev}</div>
-</div></section>
+<div class="p-meta">{sello}<span>{e(s["tipo"])}</span><span>{ic("pin","ic mini")}{e(s["zona"])}</span></div>'''
+    if activo:
+        fotos = s["fotos"]
+        clave = "".join(x for x in [f'<div>{ic("usuarios")}<b>{"Hasta " + str(s["cap"]) if s.get("cap") else "Pregunta"}</b><small>{"personas" if s.get("cap") else "capacidad"}</small></div>',
+            f'<div>{ic("calendario")}<b>{"Desde $" + format(s["desde"], ",") if s.get("desde") else "Cotiza"}</b><small>{"por evento" if s.get("desde") else "por WhatsApp"}</small></div>',
+            f'<div>{ic("pin")}<b>{e(s["zona"].split(",")[0])}</b><small>zona</small></div>'])
+        cabeza = f'''<section class="p-gal"><div class="pg-track n{min(len(fotos),5)}" id="pg">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(s["nombre"])}, foto {i+1}"{"" if i == 0 else ' loading="lazy"'}></a>' for i, u in enumerate(fotos))}</div>
+<span class="pg-cont"><b id="pg-n">1</b>/<span id="pg-t">{len(fotos)}</span></span>
+<div class="pg-acc"><button class="pg-btn" id="compartir" type="button" aria-label="Compartir">{ic("compartir")}</button><button class="pg-btn fav-perfil2" type="button" aria-label="Guardar">{ic("corazon")}</button></div>
+<button class="pg-todas" type="button">{ic("camara","ic mini")}Ver las <span id="pg-t2">{len(fotos)}</span> fotos</button></section>
+<section class="p-cab"><div class="wrap">{titulo_html}<div class="clave">{clave}</div><div class="p-evs">{chips_ev}</div></div></section>'''
+    else:
+        cabeza = f'''<section class="p-hero"><div class="fondo"></div><div class="wrap">{titulo_html}<div class="p-evs">{chips_ev}</div></div></section>'''
+    cuerpo = f"""<body data-pagina="perfil">{SPRITE}{demo_banner}{NAV}
+{cabeza}
 
 <div class="wrap p-cuerpo"><div>
 {sobre}{galeria}{recientes}
