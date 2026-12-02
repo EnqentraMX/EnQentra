@@ -1,5 +1,54 @@
 [
  {
+  "slug": "nubes-salon",
+  "nombre": "NUBES Salón de Eventos",
+  "tipo": "Salón techado con área al aire libre",
+  "zona": "Santa María Atzompa",
+  "direccion": "Santa María Atzompa, Oax. C.P. 71220",
+  "mapa_q": "Nubes salón de eventos, Santa María Atzompa, Oaxaca",
+  "tel": "+52 951 169 8553",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/nubes.salon/",
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "XV años",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Espacio techado y al aire libre para celebrar",
+  "descripcion": "Salón de eventos en Santa María Atzompa con espacio techado y espacio al aire libre, capacidad para 120 personas. Cuenta con cocineta con parrilla y refrigerador, bodega, tablones, y baños de hombres y mujeres con jabón y papel higiénico. Ideal para cumpleaños, fiestas infantiles, bautizos y reuniones familiares.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 120 personas"
+   ],
+   [
+    "todos",
+    "Espacio techado y al aire libre"
+   ],
+   [
+    "cumpleanos",
+    "Cocineta con parrilla y refrigerador"
+   ],
+   [
+    "pin",
+    "Santa María Atzompa"
+   ]
+  ],
+  "cap": 120,
+  "fotos": [
+   "/img/nubes-salon/f1.webp",
+   "/img/nubes-salon/f2.webp",
+   "/img/nubes-salon/f3.webp",
+   "/img/nubes-salon/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "los-cerritos-jardin",
   "nombre": "Los Cerritos Jardín de Eventos",
   "tipo": "Jardín con alberca climatizada",
