@@ -1,5 +1,57 @@
 [
  {
+  "slug": "woody-salon-de-fiestas",
+  "nombre": "Woody Salón de Fiestas",
+  "tipo": "Salón con alberca climatizada",
+  "zona": "Col. Reforma, Oaxaca",
+  "direccion": "Amapolas 1106, Col. Reforma, Oaxaca de Juárez, Oax. C.P. 68050",
+  "tel": "+52 951 408 1194",
+  "lat": 17.08228,
+  "lng": -96.71396,
+  "facebook": "https://www.facebook.com/woody.salondefiestas",
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Bautizos",
+   "Pool party",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Tu fiesta, aquí",
+  "descripcion": "Salón de fiestas en la Colonia Reforma, a unos minutos del centro, con alberca y chapoteadero climatizados, espacio techado, área para piñata y jardín. Tu evento incluye 8 horas, mesas redondas y rectangulares, sillas blancas, baños para damas y caballeros, regaderas, área de vestidores y WiFi. Paquete de lunes a viernes: 5 horas para 50 personas por $5,000.",
+  "datos": [
+   [
+    "chispa",
+    "Alberca y chapoteadero climatizados"
+   ],
+   [
+    "todos",
+    "Espacio techado con mesas y sillas"
+   ],
+   [
+    "infantiles",
+    "Área para piñata y vestidores"
+   ],
+   [
+    "calendario",
+    "Eventos de 8 horas · WiFi"
+   ],
+   [
+    "pin",
+    "Amapolas 1106, Col. Reforma"
+   ]
+  ],
+  "desde": 5000,
+  "fotos": [
+   "/img/woody-salon-de-fiestas/f1.webp",
+   "/img/woody-salon-de-fiestas/f2.webp",
+   "/img/woody-salon-de-fiestas/f3.webp",
+   "/img/woody-salon-de-fiestas/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-de-la-luna",
   "nombre": "El Jardín de la Luna",
   "tipo": "Salón jardín con área techada",
