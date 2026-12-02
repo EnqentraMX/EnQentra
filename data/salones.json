@@ -1,5 +1,60 @@
 [
  {
+  "slug": "los-cerritos-jardin",
+  "nombre": "Los Cerritos Jardín de Eventos",
+  "tipo": "Jardín con alberca climatizada",
+  "zona": "San Luis Beltrán",
+  "direccion": "Privada Los Cerritos s/n, Col. San Luis Beltrán, Oaxaca de Juárez, Oax.",
+  "mapa_q": "Jardín de eventos Los Cerritos, San Luis Beltrán, Oaxaca",
+  "tel": "+52 951 570 8245",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "XV años",
+   "Pool party",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Etiquétanos en tus momentos más especiales",
+  "descripcion": "Jardín de eventos en San Luis Beltrán con alberca climatizada y chapoteadero, salón techado, área de juegos infantiles y estacionamiento. La renta incluye mobiliario estilo Tiffany para 100 personas (no incluye mantelería), mesa para pastel y regalos, refrigerador, hielera, parrilla con gas, sanitarios con insumos, 8 horas de servicio y 2 horas para montar. Renta $6,000; oferta de lunes a viernes $4,500 con mobiliario incluido. Rentando en diciembre o enero te llevas de regalo la mantelería o el inflable. También informes al 951 478 8679.",
+  "datos": [
+   [
+    "usuarios",
+    "Mobiliario Tiffany para 100 personas"
+   ],
+   [
+    "chispa",
+    "Alberca climatizada y chapoteadero"
+   ],
+   [
+    "infantiles",
+    "Juegos infantiles e inflable"
+   ],
+   [
+    "calendario",
+    "8 horas de servicio + 2 de montaje"
+   ],
+   [
+    "pin",
+    "Estacionamiento · San Luis Beltrán"
+   ]
+  ],
+  "cap": 100,
+  "desde": 4500,
+  "fotos": [
+   "/img/los-cerritos-jardin/f1.webp",
+   "/img/los-cerritos-jardin/f2.webp",
+   "/img/los-cerritos-jardin/f3.webp",
+   "/img/los-cerritos-jardin/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-san-agustin",
   "nombre": "Jardín San Agustín",
   "tipo": "Salón jardín con mobiliario cross back",
