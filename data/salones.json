@@ -1,5 +1,59 @@
 [
  {
+  "slug": "chikifiestas-oaxaca",
+  "nombre": "Chikifiestas Oaxaca",
+  "tipo": "Salón jardín para fiestas infantiles",
+  "zona": "San Jacinto Amilpas",
+  "direccion": "A unos pasos de Riberas del Atoyac, cerca del puente de San Jacinto, San Jacinto Amilpas, Oax.",
+  "mapa_q": "Jardín Chiki Fiestas, San Jacinto Amilpas, Oaxaca",
+  "tel": "+52 951 134 7244",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/JardinChikiFiestasOax",
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Baby shower",
+   "Bautizos",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Tenemos todo para que tu fiesta sea perfecta",
+  "descripcion": "Salón ideal para fiestas familiares: infantiles, baby shower, comidas y más. Jardín con área techada, escenario e inflables. Paquete fiesta básico desde $3,000, y paquetes con show de payaso, show de mago o miniferia. Paquetes para 60 y 80 personas, con capacidad máxima de 100 personas entre adultos y niños. Precios especiales de lunes a viernes. Aceptamos pago con tarjeta y a meses. El salón se muestra con previa cita.",
+  "datos": [
+   [
+    "usuarios",
+    "Paquetes para 60, 80 y 100 personas"
+   ],
+   [
+    "infantiles",
+    "Show de payaso, mago o miniferia"
+   ],
+   [
+    "todos",
+    "Área techada, escenario y jardín"
+   ],
+   [
+    "calendario",
+    "Pago con tarjeta y a meses"
+   ],
+   [
+    "pin",
+    "Cerca del puente de San Jacinto"
+   ]
+  ],
+  "cap": 100,
+  "desde": 3000,
+  "fotos": [
+   "/img/chikifiestas-oaxaca/f1.webp",
+   "/img/chikifiestas-oaxaca/f2.webp",
+   "/img/chikifiestas-oaxaca/f3.webp",
+   "/img/chikifiestas-oaxaca/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "casa-macrina",
   "nombre": "Casa Macrina",
   "tipo": "Salón para fiestas con jardín",
