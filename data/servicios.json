@@ -1,5 +1,81 @@
 [
  {
+  "slug": "sweet-carolina",
+  "nombre": "Sweet Carolina Oaxaca",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Barras de snacks, cajas y charcutería",
+  "zona": "Oaxaca",
+  "tel": "+52 951 110 2688",
+  "facebook": "https://www.facebook.com/sweetcarolinaoficial",
+  "fotos": [
+   "/img/sweet-carolina/f1.webp",
+   "/img/sweet-carolina/f2.webp",
+   "/img/sweet-carolina/f3.webp",
+   "/img/sweet-carolina/f4.webp",
+   "/img/sweet-carolina/f5.webp"
+  ],
+  "eventos": [],
+  "lema": "Endulza tus eventos",
+  "descripcion": "Endulzamos tus momentos con barras para eventos, cajas de charcutería y postres hechos con amor, listos para compartir o regalar en Oaxaca. Arma tu paquete con 3 barras a elegir: esquites, maruchan, paletas locas, micheladas, snacks, dorilocos, mini hotcakes, crepas o frutas. También preparamos cajas, tablas y desayunos sorpresa.",
+  "items": [
+   "Paquete de 3 barras a elegir",
+   "Esquites, maruchan y dorilocos",
+   "Paletas locas y micheladas",
+   "Mini hotcakes y crepas",
+   "Barra de frutas y snacks",
+   "Cajas y tablas de charcutería",
+   "Desayunos sorpresa"
+  ],
+  "cotiza": {
+   "titulo": "Arma tus barras",
+   "inv": 90,
+   "base_t": "Elige tu paquete",
+   "base_uno": true,
+   "base": [
+    {
+     "n": "3 barras de 30 piezas (90 en total)",
+     "p": 4200,
+     "on": true,
+     "txt": "$4,200 el paquete"
+    },
+    {
+     "n": "3 barras de 50 piezas (150 en total)",
+     "p": 6500,
+     "txt": "$6,500 el paquete"
+    }
+   ],
+   "elige": {
+    "t": "Elige tus 3 barras",
+    "max": 3,
+    "opciones": [
+     "Esquites",
+     "Maruchan",
+     "Paletas locas",
+     "Micheladas",
+     "Snacks",
+     "Dorilocos",
+     "Mini hotcakes",
+     "Crepas",
+     "Barra de frutas"
+    ]
+   },
+   "extras": [
+    {
+     "n": "Caja de charcutería",
+     "txt": "Pregunta precio"
+    },
+    {
+     "n": "Tabla para compartir",
+     "txt": "Pregunta precio"
+    },
+    {
+     "n": "Desayuno sorpresa",
+     "txt": "Pregunta precio"
+    }
+   ]
+  }
+ },
+ {
   "slug": "decor-snacks-suss",
   "nombre": "Decor & Snacks By Suss",
   "categoria": "Banquetes y snacks",
