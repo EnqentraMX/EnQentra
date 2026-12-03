@@ -27,9 +27,9 @@ section{display:none}section.on{display:block}
 .cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
 .cal-h b{font-size:1.05rem;text-transform:capitalize}
 .cal-h button{width:42px;height:42px;border-radius:12px;border:1px solid var(--linea);background:#fff;font-size:1.2rem}
-.dias,.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.dias,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
 .dias span{font-size:.75rem;color:var(--gris);font-weight:700;padding:4px 0}
-.grid button{aspect-ratio:1;border-radius:12px;border:1px solid var(--linea);background:#fff;font-weight:700;font-size:.95rem}
+.grid button{aspect-ratio:1;min-width:0;padding:0;border-radius:10px;border:1px solid var(--linea);background:#fff;font-weight:700;font-size:.95rem}
 .grid button.ocu{background:var(--barro);border-color:var(--barro);color:#fff;text-decoration:line-through}
 .grid button:disabled{opacity:.3}
 .grid .hoy{box-shadow:inset 0 0 0 2px var(--cempa)}
