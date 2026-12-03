@@ -1,5 +1,53 @@
 [
  {
+  "slug": "quinta-las-palapas",
+  "nombre": "Quinta Las Palapas",
+  "tipo": "Quinta con jardín y palapas",
+  "zona": "Villa de Zaachila",
+  "direccion": "Prolongación de Zapoteca 2, Barrio de Lexio, Zaachila, Oax. C.P. 71313 (entre calle de las 3 Cruces y Av. Ferrocarril, a 200 m de la entrada principal)",
+  "mapa_q": "Quinta Las Palapas, Prolongación de Zapoteca 2, Zaachila, Oaxaca",
+  "tel": "+52 951 111 8587",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Tu mejor lugar de encuentro",
+  "descripcion": "El mejor lugar para disfrutar de ese día tan especial. Quinta con amplios jardines, palapa techada para ceremonias, espacio para carpa y estacionamiento privado. Sin horario de entrada y salida para tu fiesta. Puedes cotizar solo la renta del lugar o paquetes. Agenda abierta para 2027. Estamos en la Villa de Zaachila, a 200 metros de la entrada principal.",
+  "datos": [
+   [
+    "calendario",
+    "Sin horario de entrada y salida"
+   ],
+   [
+    "chispa",
+    "Amplios jardines y palapa"
+   ],
+   [
+    "todos",
+    "Renta del lugar o paquetes"
+   ],
+   [
+    "pin",
+    "Estacionamiento privado · Zaachila"
+   ]
+  ],
+  "fotos": [
+   "/img/quinta-las-palapas/f1.webp",
+   "/img/quinta-las-palapas/f2.webp",
+   "/img/quinta-las-palapas/f3.webp",
+   "/img/quinta-las-palapas/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-eventos-jardin",
   "nombre": "Salón de Eventos Jardín",
   "tipo": "Salón techado",
