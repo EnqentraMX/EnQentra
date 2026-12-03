@@ -1,5 +1,31 @@
 [
  {
+  "slug": "la-botanita",
+  "nombre": "La Botanita",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Barra de snacks para eventos",
+  "zona": "Oaxaca",
+  "tel": "+52 951 243 9734",
+  "facebook": null,
+  "fotos": [
+   "/img/la-botanita/f1.webp",
+   "/img/la-botanita/f2.webp",
+   "/img/la-botanita/f3.webp"
+  ],
+  "eventos": [],
+  "lema": "Hacemos más deliciosos tus momentos especiales",
+  "descripcion": "Las mejores barras de snacks para tus posadas, convivios, fiestas y eventos empresariales. Más de 25 servicios para consentir a tus invitados, personalizados para tu evento. Invítanos, nosotros nos encargamos de todo. Facturamos. Agenda con anticipación y asegura tu fecha.",
+  "items": [
+   "Barra de botanas dulces y saladas",
+   "Barra de elotes y esquites",
+   "Barra de mini hotcakes",
+   "Barra de maruchan y chilaquiles",
+   "Temporada: ponche, buñuelos y fresas con crema",
+   "Crepas y frappés",
+   "Servicio personalizado y facturamos"
+  ]
+ },
+ {
   "slug": "mobiliario-quintero",
   "nombre": "Banquete con Mobiliario Quintero",
   "categoria": "Mobiliario y carpas",
