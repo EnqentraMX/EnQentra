@@ -1,5 +1,52 @@
 [
  {
+  "slug": "salon-eventos-jardin",
+  "nombre": "Salón de Eventos Jardín",
+  "tipo": "Salón techado",
+  "zona": "Col. Jardín, Oaxaca",
+  "direccion": "Jazmines 425, Col. Jardín, Oaxaca de Juárez, Oax.",
+  "mapa_q": "Jazmines 425, Colonia Jardín, Oaxaca de Juárez, Oaxaca",
+  "tel": "+52 951 101 6986",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "El espacio perfecto para crear recuerdos inolvidables",
+  "descripcion": "Celebra tus momentos más especiales con tus familiares y amigos. Salón techado con barra y sanitarios para damas y caballeros, ideal para fiestas familiares (bautizos, primeras comuniones, cumpleaños), posadas navideñas, reuniones sociales, comidas especiales y eventos corporativos o presentaciones. Paquetes con mobiliario; pregunta por las promociones de apertura.",
+  "datos": [
+   [
+    "todos",
+    "Salón techado con mobiliario"
+   ],
+   [
+    "cumpleanos",
+    "Barra para bebidas"
+   ],
+   [
+    "empresariales",
+    "Ideal para presentaciones"
+   ],
+   [
+    "pin",
+    "Jazmines 425, Col. Jardín"
+   ]
+  ],
+  "desde": 2500,
+  "fotos": [
+   "/img/salon-eventos-jardin/f1.webp",
+   "/img/salon-eventos-jardin/f2.webp",
+   "/img/salon-eventos-jardin/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-adonai",
   "nombre": "Jardín Adonai",
   "tipo": "Jardín con alberca y palapa",
