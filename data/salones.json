@@ -1,5 +1,57 @@
 [
  {
+  "slug": "jardin-noelia",
+  "nombre": "Jardín Noelia",
+  "tipo": "Jardín de eventos",
+  "zona": "Matadamas, Etla",
+  "direccion": "Matadamas, Soledad Etla, Oaxaca",
+  "mapa_q": "Jardín Noelia, Matadamas, Soledad Etla, Oaxaca",
+  "tel": "+52 951 204 6965",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Graduaciones",
+   "Empresariales",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Tenemos el lugar perfecto para tu evento",
+  "descripcion": "Haz que tu celebración sea inolvidable en un espacio amplio, elegante y rodeado de naturaleza. Ideal para bodas, XV años, graduaciones, fiestas empresariales, cumpleaños, bautizos y ceremonias holísticas. Capacidad para hasta 400 personas, amplio estacionamiento, baños separados para damas y caballeros, cocina equipada para calentar alimentos, y mesas y sillas. Paquetes flexibles desde 6 horas hasta todo el día; de lunes a jueves, 8 horas desde $4,500. Pregunta por tarifas de fin de semana. También llamadas al 228 160 0422.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 400 personas"
+   ],
+   [
+    "todos",
+    "Mobiliario, cocina y baños separados"
+   ],
+   [
+    "calendario",
+    "Paquetes desde 6 horas"
+   ],
+   [
+    "pin",
+    "Amplio estacionamiento · Matadamas, Etla"
+   ]
+  ],
+  "cap": 400,
+  "desde": 4500,
+  "fotos": [
+   "/img/jardin-noelia/f1.webp",
+   "/img/jardin-noelia/f2.webp",
+   "/img/jardin-noelia/f3.webp",
+   "/img/jardin-noelia/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-los-tunillos",
   "nombre": "Salón Los Tunillos",
   "tipo": "Salón techado con jardín",
