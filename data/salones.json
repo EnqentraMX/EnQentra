@@ -1,5 +1,57 @@
 [
  {
+  "slug": "jardin-adonai",
+  "nombre": "Jardín Adonai",
+  "tipo": "Jardín con alberca y palapa",
+  "zona": "Santa María del Tule",
+  "direccion": "Santa María del Tule, Oaxaca",
+  "mapa_q": "Jardín Adonai Eventos, Santa María del Tule, Oaxaca",
+  "tel": "+52 951 168 5006",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Bautizos",
+   "Infantiles",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Renta de jardín para eventos en El Tule",
+  "descripcion": "Jardín para eventos en Santa María del Tule, con amplia área verde, palapa, alberca con camastros, y cocina techada con asador, estufa y tarja. Incluye mobiliario para 40 personas y bocina bluetooth, con capacidad máxima de 70 personas. Ideal para cumpleaños, reuniones familiares y convivios.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 70 personas"
+   ],
+   [
+    "chispa",
+    "Alberca y palapa"
+   ],
+   [
+    "cumpleanos",
+    "Cocina con asador"
+   ],
+   [
+    "todos",
+    "Mobiliario para 40 y bocina bluetooth"
+   ],
+   [
+    "pin",
+    "Santa María del Tule"
+   ]
+  ],
+  "cap": 70,
+  "fotos": [
+   "/img/jardin-adonai/f1.webp",
+   "/img/jardin-adonai/f2.webp",
+   "/img/jardin-adonai/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-noelia",
   "nombre": "Jardín Noelia",
   "tipo": "Jardín de eventos",
