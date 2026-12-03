@@ -1,5 +1,60 @@
 [
  {
+  "slug": "casa-aranza",
+  "nombre": "Casa Aranza",
+  "tipo": "Salón con jardín",
+  "zona": "Tlalixtac de Cabrera",
+  "direccion": "Calle Tiosba 104, Tlalixtac de Cabrera, Oax. (a la entrada de Tlalixtac, calle lateral de la principal)",
+  "mapa_q": "Calle Tiosba 104, Tlalixtac de Cabrera, Oaxaca",
+  "tel": "+52 951 461 4590",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/casa.aranza.2025",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Infantiles",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "El lugar donde comienzan tus mejores recuerdos",
+  "descripcion": "Salón con amplio jardín, ideal para ceremonias y recepciones al aire libre, y área techada con luces para disfrutar tu evento cualquier día del año. La renta incluye 12 mesas redondas, 120 sillas Tiffany blancas, 3 tablones, 3 mesas y 30 sillas para niños, manteles, hielera grande, cocina con parrilla y baños para damas y caballeros con insumos. Pregunta por los paquetes para tu fiesta.",
+  "datos": [
+   [
+    "usuarios",
+    "120 sillas Tiffany y 12 mesas"
+   ],
+   [
+    "chispa",
+    "Amplio jardín con iluminación"
+   ],
+   [
+    "todos",
+    "Área techada con luces"
+   ],
+   [
+    "infantiles",
+    "Mobiliario para 30 niños"
+   ],
+   [
+    "pin",
+    "Entrada a Tlalixtac de Cabrera"
+   ]
+  ],
+  "cap": 120,
+  "desde": 8500,
+  "fotos": [
+   "/img/casa-aranza/f1.webp",
+   "/img/casa-aranza/f2.webp",
+   "/img/casa-aranza/f3.webp"
+  ],
+  "logo": "/img/casa-aranza/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-colibri",
   "nombre": "Salón Colibrí",
   "tipo": "Salón techado con jardín",
