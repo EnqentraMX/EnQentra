@@ -1,5 +1,36 @@
 [
  {
+  "slug": "mobiliario-quintero",
+  "nombre": "Banquete con Mobiliario Quintero",
+  "categoria": "Mobiliario y carpas",
+  "tipo": "Renta de mobiliario y banquetes",
+  "zona": "Oaxaca",
+  "tel": "+52 951 288 9980",
+  "facebook": "https://www.facebook.com/EventossQuintero",
+  "fotos": [
+   "/img/mobiliario-quintero/f1.webp",
+   "/img/mobiliario-quintero/f2.webp",
+   "/img/mobiliario-quintero/f3.webp",
+   "/img/mobiliario-quintero/f4.webp"
+  ],
+  "eventos": [],
+  "lema": "Mobiliario, calefactores y más para tu evento",
+  "descripcion": "¿Necesitas mobiliario, calefactores y más para tu evento? Nosotros te los rentamos. Montajes completos de mobiliario de lujo, carpas y toldos, pista de baile iluminada, audio e iluminación, meseros y barra de bebidas para bodas, XV años, fiestas y eventos empresariales. Márcanos o escríbenos por WhatsApp.",
+  "items": [
+   "Mobiliario de lujo con montajes completos",
+   "Calefactores",
+   "Mesas periqueras y salas lounge",
+   "Módulos elegantes",
+   "Toldos, carpas, pérgolas y sombrillas gigantes",
+   "Pista de baile iluminada y de madera",
+   "Entarimado, templete, mamparas y vallas",
+   "Sonido DJ, audio e iluminación vintage",
+   "Baños portátiles",
+   "Meseros, barman y barra de bebidas",
+   "Loza y cristalería"
+  ]
+ },
+ {
   "slug": "fl-sweetbar",
   "nombre": "F&L SweetBar",
   "categoria": "Banquetes y snacks",
