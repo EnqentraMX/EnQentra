@@ -1,5 +1,54 @@
 [
  {
+  "slug": "salon-colibri",
+  "nombre": "Salón Colibrí",
+  "tipo": "Salón techado con jardín",
+  "zona": "San Pablo Huitzo",
+  "direccion": "Francisco I. Madero s/n, frente al Banco del Bienestar, San Pablo Huitzo, Oax. C.P. 68220",
+  "mapa_q": "Francisco I. Madero, San Pablo Huitzo, Oaxaca 68220",
+  "tel": "+52 951 289 8820",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/SalonColibriHuitzo",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Graduaciones",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Celebra con nosotros bellos momentos",
+  "descripcion": "Celebra con nosotros bellos momentos. Amplio salón techado con iluminación, barra de madera y jardín, ideal para bodas, XV años, fiestas, conferencias y eventos empresariales. Estamos en San Pablo Huitzo, frente al Banco del Bienestar. Mostramos el espacio sin compromiso alguno.",
+  "datos": [
+   [
+    "todos",
+    "Amplio salón techado"
+   ],
+   [
+    "chispa",
+    "Iluminación y barra de madera"
+   ],
+   [
+    "empresariales",
+    "Ideal para conferencias"
+   ],
+   [
+    "pin",
+    "Frente al Banco del Bienestar, Huitzo"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-colibri/f1.webp",
+   "/img/salon-colibri/f2.webp",
+   "/img/salon-colibri/f3.webp",
+   "/img/salon-colibri/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "chikifiestas-oaxaca",
   "nombre": "Chikifiestas Oaxaca",
   "tipo": "Salón jardín para fiestas infantiles",
