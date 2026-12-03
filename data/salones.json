@@ -1,5 +1,58 @@
 [
  {
+  "slug": "casa-macrina",
+  "nombre": "Casa Macrina",
+  "tipo": "Salón para fiestas con jardín",
+  "zona": "Santa María Atzompa",
+  "direccion": "Santa María Atzompa, Oaxaca de Juárez, Oax.",
+  "mapa_q": "Casa Macrina salón, Santa María Atzompa, Oaxaca",
+  "tel": "+52 951 107 1141",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61577695962349",
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Bautizos",
+   "Bodas",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "El lugar ideal para tus momentos especiales",
+  "descripcion": "Salón para fiestas, reuniones y celebraciones con renta flexible y ambiente familiar. Área techada con mobiliario, jardín con cactus y espacio para ceremonias, y sanitarios para damas y caballeros. Paquetes de fiestas infantiles con payaso, inflables, mobiliario y mantelería, decoración personalizada, área de piñatas, DJ y mucho más. ¡Llámanos y conoce el lugar!",
+  "datos": [
+   [
+    "todos",
+    "Área techada con mobiliario y mantelería"
+   ],
+   [
+    "infantiles",
+    "Payaso, inflables y área de piñatas"
+   ],
+   [
+    "chispa",
+    "Decoración personalizada y DJ"
+   ],
+   [
+    "bodas",
+    "Jardín para ceremonias"
+   ],
+   [
+    "pin",
+    "Santa María Atzompa"
+   ]
+  ],
+  "desde": 4000,
+  "fotos": [
+   "/img/casa-macrina/f1.webp",
+   "/img/casa-macrina/f2.webp",
+   "/img/casa-macrina/f3.webp",
+   "/img/casa-macrina/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "primaveras-jardin",
   "nombre": "Primaveras Jardín",
   "tipo": "Jardín de eventos con área techada",
