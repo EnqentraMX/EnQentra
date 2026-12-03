@@ -688,3 +688,33 @@ footer{background:#140E0C}
 .prov b{display:block}.prov span{font-size:.85rem;color:var(--gris)}
 body[data-pagina="servicio"] .p-cuerpo{padding-top:30px}
 @media (max-width:700px){body[data-pagina="servicio"]{padding-bottom:84px}.barra-wa.sv{display:flex}}
+/* cotizador */
+.cotiza{background:#fff;border:1px solid var(--linea);border-radius:20px;padding:20px;box-shadow:0 10px 30px -18px rgba(30,21,18,.35)}
+.cotiza h3{font-size:.95rem;margin:20px 0 10px;display:flex;justify-content:space-between;align-items:center}
+.cz-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cz-row label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.85rem}
+.cz-row input{font:inherit;font-size:16px;border:1.5px solid var(--linea);border-radius:12px;padding:10px 12px;background:#fff;width:100%;min-width:0}
+.cz-num{display:flex;align-items:center;border:1.5px solid var(--linea);border-radius:12px;overflow:hidden}
+.cz-num input{border:0!important;text-align:center;border-radius:0!important;-moz-appearance:textfield}
+.cz-num button{border:0;background:var(--crema);width:42px;align-self:stretch;font-size:1.2rem;font-weight:800;cursor:pointer}
+.cz-num.sm{border-radius:99px}.cz-num.sm button{width:34px;height:34px}.cz-num.sm span{min-width:28px;text-align:center;font-weight:800}
+.cz-ops{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.cz-op{text-align:left;border:1.5px solid var(--linea);background:#fff;border-radius:14px;padding:11px 12px;cursor:pointer;font:inherit;display:flex;flex-direction:column;gap:3px;transition:all .15s}
+.cz-op b{font-size:.92rem}.cz-op small{color:var(--gris);font-size:.78rem}
+.cz-op.on{border-color:var(--rosa);background:#fbefe9;box-shadow:inset 0 0 0 1px var(--rosa)}
+.cz-cnt{background:var(--tinta);color:var(--crema);font-size:.75rem;padding:3px 9px;border-radius:99px}
+.cz-chips{display:flex;flex-wrap:wrap;gap:7px}
+.cz-sub{width:100%;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--rosa);margin-top:6px}
+.cz-chip{border:1.5px solid var(--linea);background:#fff;border-radius:99px;padding:8px 13px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer}
+.cz-chip.on{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.cz-ex{display:grid;gap:8px}
+.cz-x{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--linea);border-radius:14px;padding:10px 12px}
+.cz-x b{display:block;font-size:.92rem}.cz-x small{color:var(--gris);font-size:.78rem}
+.cz-tg{border:1.5px solid var(--tinta);background:#fff;border-radius:99px;padding:7px 14px;font:inherit;font-weight:700;font-size:.82rem;cursor:pointer;white-space:nowrap}
+.cz-tg.on{background:var(--jade);border-color:var(--jade);color:#fff}
+.cz-tot{position:sticky;bottom:90px;margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--tinta);color:var(--crema);border-radius:16px;padding:14px 16px}
+.cz-tot small{opacity:.75;font-size:.78rem;display:block}.cz-tot b{font-size:1.6rem;font-family:var(--display);font-weight:400;display:block;line-height:1.1}.cz-tot span{font-size:.78rem;opacity:.8}
+.cz-tot .btn{margin:0;white-space:nowrap}
+.cz-nota{font-size:.78rem;color:var(--gris);margin-top:8px}
+@media (min-width:701px){.cz-tot{bottom:16px}}
+@media (max-width:700px){.cz-ops{grid-template-columns:1fr 1fr}.cz-tot .btn span{font-size:.9rem}}

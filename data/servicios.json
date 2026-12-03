@@ -1,5 +1,105 @@
 [
  {
+  "slug": "decor-snacks-suss",
+  "nombre": "Decor & Snacks By Suss",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Barra de snacks y decoración",
+  "zona": "Oaxaca",
+  "tel": "+52 951 236 6079",
+  "facebook": "https://www.facebook.com/profile.php?id=100089704421095",
+  "logo": "/img/decor-snacks-suss/logo.webp",
+  "fotos": [
+   "/img/decor-snacks-suss/f1.webp",
+   "/img/decor-snacks-suss/f2.webp",
+   "/img/decor-snacks-suss/f3.webp",
+   "/img/decor-snacks-suss/f4.webp"
+  ],
+  "eventos": [],
+  "lema": "Elige tus toppings favoritos y agenda tu evento",
+  "descripcion": "Barras de snacks y decoración para tu evento. Nuestra barra cuenta con 16 productos que tú eliges de un menú de más de 30 opciones: frutas, botanas, dulces y salsas, servidos y preparados al momento. También hacemos decoración con globos, mamparas y temáticas para cumpleaños, fiestas infantiles, bautizos y más.",
+  "items": [
+   "Barra de snacks con 16 productos a elegir",
+   "Más de 30 opciones en el menú",
+   "Paletas decoradas con toppings",
+   "Decoración con globos y mamparas",
+   "Decoración temática para fiestas"
+  ],
+  "cotiza": {
+   "titulo": "Arma tu barra",
+   "inv": 60,
+   "base_t": "¿Qué quieres para tu evento?",
+   "base": [
+    {
+     "n": "Barra de snacks (16 productos)",
+     "pp": 40,
+     "min": 40,
+     "on": true
+    },
+    {
+     "n": "Barra de paletas decoradas",
+     "pp": 35,
+     "min": 40
+    }
+   ],
+   "elige": {
+    "t": "Elige tus 16 productos",
+    "max": 16,
+    "opciones": [
+     "#Frutas y verduras",
+     "Pepino",
+     "Jícama",
+     "Sandía",
+     "Piña",
+     "Mango",
+     "Zanahoria",
+     "Pepino preparado",
+     "Piña preparada",
+     "#Botanas",
+     "Papas",
+     "Palomitas",
+     "Cacahuate japonés",
+     "Cacahuate enchilado",
+     "Churritos",
+     "Totopos",
+     "Doritos",
+     "Ruffles",
+     "Chicharrón de harina",
+     "#Dulces",
+     "Gomitas",
+     "Gomitas enchiladas",
+     "Panditas",
+     "Pica fresa",
+     "Mango enchilado",
+     "Pulparindo",
+     "Rielitos",
+     "Skwinkles",
+     "Bombones",
+     "Paleta de malvavisco",
+     "#Salsas y toppings",
+     "Chamoy",
+     "Valentina",
+     "Tamarindo",
+     "Miguelito",
+     "Limón"
+    ]
+   },
+   "extras": [
+    {
+     "n": "Decoración con globos",
+     "p": 1800
+    },
+    {
+     "n": "Mampara temática",
+     "p": 900
+    },
+    {
+     "n": "Mesa y mantel decorados",
+     "p": 400
+    }
+   ]
+  }
+ },
+ {
   "slug": "la-botanita",
   "nombre": "La Botanita",
   "categoria": "Banquetes y snacks",
@@ -23,7 +123,108 @@
    "Temporada: ponche, buñuelos y fresas con crema",
    "Crepas y frappés",
    "Servicio personalizado y facturamos"
-  ]
+  ],
+  "cotiza": {
+   "titulo": "Arma tu barra",
+   "inv": 60,
+   "base_t": "Elige tus servicios",
+   "base": [
+    {
+     "n": "Barra de snacks dulces y salados",
+     "pp": 40,
+     "min": 40,
+     "on": true
+    },
+    {
+     "n": "Elotes y esquites",
+     "pp": 35,
+     "min": 40
+    },
+    {
+     "n": "Mini hotcakes",
+     "pp": 45,
+     "min": 40
+    },
+    {
+     "n": "Maruchan",
+     "pp": 40,
+     "min": 40
+    },
+    {
+     "n": "Chilaquiles",
+     "pp": 55,
+     "min": 40
+    },
+    {
+     "n": "Ponche y buñuelos",
+     "pp": 35,
+     "min": 40
+    },
+    {
+     "n": "Fresas con crema",
+     "pp": 40,
+     "min": 40
+    },
+    {
+     "n": "Crepas",
+     "pp": 50,
+     "min": 40
+    },
+    {
+     "n": "Frappés",
+     "pp": 45,
+     "min": 40
+    }
+   ],
+   "elige": {
+    "t": "Elige tus snacks (hasta 16)",
+    "max": 16,
+    "opciones": [
+     "#Frutas y verduras",
+     "Pepino",
+     "Jícama",
+     "Sandía",
+     "Piña",
+     "Mango",
+     "Zanahoria",
+     "Pepino preparado",
+     "Piña preparada",
+     "#Botanas",
+     "Papas",
+     "Palomitas",
+     "Cacahuate japonés",
+     "Cacahuate enchilado",
+     "Churritos",
+     "Totopos",
+     "Doritos",
+     "Ruffles",
+     "Chicharrón de harina",
+     "#Dulces",
+     "Gomitas",
+     "Gomitas enchiladas",
+     "Panditas",
+     "Pica fresa",
+     "Mango enchilado",
+     "Pulparindo",
+     "Rielitos",
+     "Skwinkles",
+     "Bombones",
+     "Paleta de malvavisco",
+     "#Salsas y toppings",
+     "Chamoy",
+     "Valentina",
+     "Tamarindo",
+     "Miguelito",
+     "Limón"
+    ]
+   },
+   "extras": [
+    {
+     "n": "Factura",
+     "p": 0
+    }
+   ]
+  }
  },
  {
   "slug": "mobiliario-quintero",
@@ -54,7 +255,118 @@
    "Baños portátiles",
    "Meseros, barman y barra de bebidas",
    "Loza y cristalería"
-  ]
+  ],
+  "cotiza": {
+   "titulo": "Arma tu montaje",
+   "inv": 100,
+   "partes": [
+    {
+     "t": "Sillas",
+     "op": [
+      {
+       "n": "Cross back de madera",
+       "pu": 35,
+       "por": 1
+      },
+      {
+       "n": "Tiffany",
+       "pu": 30,
+       "por": 1
+      },
+      {
+       "n": "Plegable acojinada",
+       "pu": 15,
+       "por": 1
+      },
+      {
+       "n": "No necesito",
+       "pu": 0
+      }
+     ]
+    },
+    {
+     "t": "Mesas",
+     "op": [
+      {
+       "n": "Tablón de madera (10 pers.)",
+       "pu": 180,
+       "por": 10
+      },
+      {
+       "n": "Redonda (10 pers.)",
+       "pu": 90,
+       "por": 10
+      },
+      {
+       "n": "No necesito",
+       "pu": 0
+      }
+     ]
+    },
+    {
+     "t": "Mantelería",
+     "op": [
+      {
+       "n": "Mantel y camino de mesa",
+       "pu": 60,
+       "por": 10
+      },
+      {
+       "n": "No necesito",
+       "pu": 0
+      }
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "n": "Calefactor",
+     "p": 450,
+     "cant": true
+    },
+    {
+     "n": "Carpa / toldo 10×10",
+     "p": 2800,
+     "cant": true
+    },
+    {
+     "n": "Pista de baile iluminada",
+     "p": 3500
+    },
+    {
+     "n": "Sala lounge",
+     "p": 1200,
+     "cant": true
+    },
+    {
+     "n": "Mesa periquera",
+     "p": 250,
+     "cant": true
+    },
+    {
+     "n": "Mesero",
+     "p": 650,
+     "cant": true
+    },
+    {
+     "n": "Barman y barra de bebidas",
+     "p": 2500
+    },
+    {
+     "n": "Iluminación vintage",
+     "p": 1500
+    },
+    {
+     "n": "Sonido DJ (5 horas)",
+     "p": 4500
+    },
+    {
+     "n": "Baño portátil",
+     "p": 1200,
+     "cant": true
+    }
+   ]
+  }
  },
  {
   "slug": "fl-sweetbar",
@@ -83,6 +395,92 @@
    "Barra de frutas",
    "Box lunch",
    "Decoraciones"
-  ]
+  ],
+  "cotiza": {
+   "titulo": "Arma tu barra",
+   "inv": 60,
+   "base_t": "Elige tus barras",
+   "base": [
+    {
+     "n": "Barra de snacks",
+     "pp": 40,
+     "min": 40,
+     "on": true
+    },
+    {
+     "n": "Barra de mini hotcakes",
+     "pp": 45,
+     "min": 40
+    },
+    {
+     "n": "Barra de maruchans",
+     "pp": 40,
+     "min": 40
+    },
+    {
+     "n": "Barra de gomitas",
+     "pp": 30,
+     "min": 40
+    },
+    {
+     "n": "Barra de frutas",
+     "pp": 35,
+     "min": 40
+    },
+    {
+     "n": "Box lunch",
+     "pp": 85,
+     "min": 20
+    }
+   ],
+   "elige": {
+    "t": "Elige tus snacks (hasta 16)",
+    "max": 16,
+    "opciones": [
+     "#Frutas y verduras",
+     "Pepino",
+     "Jícama",
+     "Sandía",
+     "Piña",
+     "Mango",
+     "Zanahoria",
+     "Pepino preparado",
+     "Piña preparada",
+     "#Botanas",
+     "Papas",
+     "Palomitas",
+     "Cacahuate japonés",
+     "Cacahuate enchilado",
+     "Churritos",
+     "Totopos",
+     "Doritos",
+     "Ruffles",
+     "Chicharrón de harina",
+     "#Dulces",
+     "Gomitas",
+     "Gomitas enchiladas",
+     "Panditas",
+     "Pica fresa",
+     "Mango enchilado",
+     "Pulparindo",
+     "Rielitos",
+     "Skwinkles",
+     "Bombones",
+     "Paleta de malvavisco",
+     "#Salsas y toppings",
+     "Chamoy",
+     "Valentina",
+     "Tamarindo",
+     "Miguelito",
+     "Limón"
+    ]
+   },
+   "extras": [
+    {
+     "n": "Decoración de la barra",
+     "p": 800
+    }
+   ]
+  }
  }
 ]

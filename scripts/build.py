@@ -59,14 +59,14 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=11"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=12"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=13"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=14"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -155,15 +155,16 @@ def servicio(v):
 <div class="p-titulo">{f'<img class="p-logo" src="{e(v["logo"])}" alt="Logo de {e(v["nombre"])}">' if v.get("logo") else ""}<div><h1>{e(v["nombre"])}</h1><p class="lema">{e(v["lema"])}</p></div></div>
 <div class="p-meta"><span>{e(v["tipo"])}</span><span>{ic("pin","ic mini")}{e(v["zona"])}</span></div></div></section>
 <div class="wrap p-cuerpo"><div>
+{f'<div class="bloque cotiza" id="cotiza"><div class="b-head"><h2>{e(v["cotiza"]["titulo"])}</h2><span class="cuenta">Precio estimado</span></div><div id="cz"></div></div><script>window.COTIZA={json.dumps(v["cotiza"], ensure_ascii=False)};window.PROV={json.dumps({"nombre": v["nombre"], "tel": tel}, ensure_ascii=False)};</script>' if v.get("cotiza") else ""}
 <div class="bloque"><h2>Qué ofrecen</h2><ul class="incluye">{items}</ul></div>
 <div class="bloque"><h2>Sobre {e(v["nombre"])}</h2><p id="sobre-txt" class="corto">{e(v["descripcion"])}</p><button class="leer" type="button" hidden>Leer más</button></div>
 </div>
 <aside class="reserva"><div class="top"><span class="top-ic">{ic("whatsapp")}</span><div><h3>Cotiza sin compromiso</h3><p>Escríbeles directo por WhatsApp con la fecha y el número de invitados.</p></div></div>
-<div class="cuerpo"><a class="btn verde" href="https://wa.me/{tel}?text={msg}" target="_blank" rel="noopener">{ic("whatsapp")}<span>Cotizar por WhatsApp</span></a>
+<div class="cuerpo">{'<a class="btn rosa" href="#cotiza">' + ic("chispa") + '<span>' + e(v["cotiza"]["titulo"]) + ' y ve tu precio</span></a>' if v.get("cotiza") else ""}<a class="btn verde wa-sv" href="https://wa.me/{tel}?text={msg}" target="_blank" rel="noopener">{ic("whatsapp")}<span>Cotizar por WhatsApp</span></a>
 <div class="acciones"><a class="btn borde" href="tel:+{tel}">{ic("tel")}Llamar</a>{fb}</div>
 <p class="nota">EnQentra no cobra comisión. Tu mensaje llega directo al proveedor.</p></div></aside></div>
 <section class="parecidos"><div class="wrap"><h2 class="titulo" style="font-size:2rem;margin-bottom:18px">Salones para tu evento</h2><div class="fs-track">{sal}</div></div></section>
-<div class="barra-wa sv"><div><b>{e(v["nombre"])}</b><span>Respuesta directa del proveedor</span></div><a href="https://wa.me/{tel}?text={msg}" target="_blank" rel="noopener">{ic("whatsapp")}Cotizar</a></div>
+<div class="barra-wa sv"><div><b>{e(v["nombre"])}</b><span>Respuesta directa del proveedor</span></div><a class="wa-sv" href="https://wa.me/{tel}?text={msg}" target="_blank" rel="noopener">{ic("whatsapp")}Cotizar</a></div>
 {FOOT}"""
     titulo = f'{v["nombre"]} · {v["tipo"]} en {v["zona"]} | EnQentra'
     return HEAD.format(titulo=e(titulo), desc=e(v["descripcion"][:155]), url=f'{DOMINIO}/servicios/{v["slug"]}/', extra="", og=f'{DOMINIO}/servicios/{v["slug"]}/compartir.jpg?v=' + VER) + cuerpo

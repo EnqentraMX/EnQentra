@@ -251,6 +251,44 @@ function rastrea(){
   try{if(!sessionStorage.getItem('enq-v-'+s.slug)){sessionStorage.setItem('enq-v-'+s.slug,'1');cuenta(s.slug,'v');}}catch(e){cuenta(s.slug,'v');}
   document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]'); if(a) cuenta(s.slug,'wa');},true);
 }
+function cotizador(){
+  const C=window.COTIZA, P=window.PROV, el=document.getElementById('cz'); if(!C||!el) return;
+  const $m=n=>'$'+Math.round(n).toLocaleString('es-MX');
+  const st={inv:C.inv||60, fecha:'', base:new Set((C.base||[]).map((b,i)=>b.on?i:-1).filter(i=>i>=0)), elige:new Set(), partes:(C.partes||[]).map(()=>0), ex:(C.extras||[]).map(()=>0)};
+  const esc2=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let h=`<div class="cz-row"><label>Invitados<div class="cz-num"><button type="button" data-inv="-10">−</button><input id="cz-inv" type="number" min="10" step="10" value="${st.inv}"><button type="button" data-inv="10">+</button></div></label><label>Fecha<input id="cz-fecha" type="date"></label></div>`;
+  if(C.base) h+=`<h3>${esc2(C.base_t||'Elige tu servicio')}</h3><div class="cz-ops">${C.base.map((b,i)=>`<button type="button" class="cz-op${st.base.has(i)?' on':''}" data-b="${i}"><b>${esc2(b.n)}</b><small>${b.pp?$m(b.pp)+' por persona':$m(b.p||0)}</small></button>`).join('')}</div>`;
+  (C.partes||[]).forEach((g,gi)=>{h+=`<h3>${esc2(g.t)}</h3><div class="cz-ops">${g.op.map((o,i)=>`<button type="button" class="cz-op${i===0?' on':''}" data-g="${gi}" data-o="${i}"><b>${esc2(o.n)}</b><small>${o.pu?$m(o.pu)+(o.por>1?' c/u · 1 por '+o.por+' pers.':' c/u'):'—'}</small></button>`).join('')}</div>`;});
+  if(C.elige){h+=`<h3>${esc2(C.elige.t)} <span class="cz-cnt" id="cz-cnt">0/${C.elige.max}</span></h3><div class="cz-chips">`;
+    C.elige.opciones.forEach((o,i)=>{h+= o[0]==='#'?`<span class="cz-sub">${esc2(o.slice(1))}</span>`:`<button type="button" class="cz-chip" data-e="${i}">${esc2(o)}</button>`;}); h+='</div>';}
+  if(C.extras&&C.extras.length){h+=`<h3>Extras</h3><div class="cz-ex">${C.extras.map((x,i)=>`<div class="cz-x" data-x="${i}"><div><b>${esc2(x.n)}</b><small>${x.p?$m(x.p)+(x.cant?' c/u':''):x.pp?$m(x.pp)+' por persona':'Sin costo'}</small></div>${x.cant?`<div class="cz-num sm"><button type="button" data-xm="${i}">−</button><span id="cz-x${i}">0</span><button type="button" data-xp="${i}">+</button></div>`:`<button type="button" class="cz-tg" data-xt="${i}">Agregar</button>`}</div>`).join('')}</div>`;}
+  h+=`<div class="cz-tot"><div><small>Total estimado</small><b id="cz-total">$0</b><span id="cz-det"></span></div><a class="btn verde" id="cz-wa" target="_blank" rel="noopener">${icon('whatsapp')}<span>Enviar mi pedido</span></a></div><p class="cz-nota">Precio aproximado. El proveedor confirma disponibilidad y precio final por WhatsApp.</p>`;
+  el.innerHTML=h;
+  const inv=document.getElementById('cz-inv'), fe=document.getElementById('cz-fecha'); fe.min=new Date().toISOString().slice(0,10);
+  function calc(){
+    const n=Math.max(1,+inv.value||0); let t=0; const L=[];
+    (C.base||[]).forEach((b,i)=>{if(!st.base.has(i))return; const c=(b.pp||0)*Math.max(n,b.min||0)+(b.p||0); t+=c; L.push(`• ${b.n}`);});
+    (C.partes||[]).forEach((g,gi)=>{const o=g.op[st.partes[gi]]; if(!o.pu) return; const q=Math.ceil(n/(o.por||1)); t+=q*o.pu; L.push(`• ${q} × ${g.t.toLowerCase()}: ${o.n}`);});
+    if(C.elige&&st.elige.size) L.push(`• ${C.elige.t.replace(/\s*\(.*\)/,'')}: ${[...st.elige].map(i=>C.elige.opciones[i]).join(', ')}`);
+    (C.extras||[]).forEach((x,i)=>{const q=st.ex[i]; if(!q) return; t+=(x.p||0)*q+(x.pp||0)*n; L.push(`• ${x.cant?q+' × ':''}${x.n}`);});
+    document.getElementById('cz-total').textContent=$m(t);
+    document.getElementById('cz-det').textContent=`${n} invitados${fe.value?' · '+new Date(fe.value+'T12:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'}):''}`;
+    const cnt=document.getElementById('cz-cnt'); if(cnt) cnt.textContent=`${st.elige.size}/${C.elige.max}`;
+    const msg=`Hola, vi ${P.nombre} en EnQentra y quiero cotizar:\n\n${fe.value?'Fecha: '+new Date(fe.value+'T12:00').toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})+'\n':''}Invitados: ${n}\n${L.join('\n')}\n\nTotal estimado en EnQentra: ${$m(t)}\n¿Tienen disponible?`;
+    const url=`https://wa.me/${P.tel}?text=${encodeURIComponent(msg)}`;
+    document.querySelectorAll('#cz-wa,.wa-sv').forEach(a=>a.href=url);
+  }
+  el.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const d=b.dataset;
+    if(d.inv){inv.value=Math.max(10,(+inv.value||0)+ +d.inv);}
+    else if(d.b!==undefined){const i=+d.b; st.base.has(i)?st.base.delete(i):st.base.add(i); b.classList.toggle('on');}
+    else if(d.g!==undefined){st.partes[+d.g]=+d.o; el.querySelectorAll(`[data-g="${d.g}"]`).forEach(x=>x.classList.toggle('on',x===b));}
+    else if(d.e!==undefined){const i=+d.e; if(st.elige.has(i)){st.elige.delete(i);b.classList.remove('on');} else if(st.elige.size<C.elige.max){st.elige.add(i);b.classList.add('on');} else {b.animate([{transform:'translateX(-4px)'},{transform:'translateX(4px)'},{transform:'none'}],{duration:200});}}
+    else if(d.xp!==undefined||d.xm!==undefined){const i=+(d.xp??d.xm); st.ex[i]=Math.max(0,st.ex[i]+(d.xp!==undefined?1:-1)); document.getElementById('cz-x'+i).textContent=st.ex[i];}
+    else if(d.xt!==undefined){const i=+d.xt; st.ex[i]=st.ex[i]?0:1; b.classList.toggle('on',!!st.ex[i]); b.textContent=st.ex[i]?'Agregado ✓':'Agregar';}
+    calc();});
+  [inv,fe].forEach(x=>x.addEventListener('input',calc)); calc();
+  document.getElementById('cz-wa').addEventListener('click',()=>{try{cuenta(location.pathname.split('/')[2],'wa')}catch(e){}});
+}
 document.addEventListener('DOMContentLoaded',async()=>{
   document.querySelectorAll('[data-ventas-s]').forEach(a=>a.href=ventasLink('Hola, doy servicios para eventos y quiero anunciarme en EnQentra.'));
   if(document.body.dataset.pagina==='perfil') rastrea();
@@ -261,6 +299,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   document.querySelectorAll('.luces').forEach(luces);
   if(document.body.dataset.pagina==='home') iniciaHome();
   if(document.body.dataset.pagina==='perfil') iniciaPerfil();
+  if(document.body.dataset.pagina==='servicio') cotizador();
   if(document.body.dataset.pagina==='servicio'){
     const pg=document.getElementById('pg'), n=document.getElementById('pg-n');
     if(pg){pg.addEventListener('scroll',()=>{n.textContent=Math.round(pg.scrollLeft/pg.clientWidth)+1},{passive:true}); const t=document.querySelector('.pg-todas'); if(t) t.onclick=()=>pg.querySelector('a').click();}
