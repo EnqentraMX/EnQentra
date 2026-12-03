@@ -6,6 +6,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PUB = RAIZ / "public"
 F = RAIZ / "scripts" / "fuentes"
 SALONES = json.loads((RAIZ / "data" / "salones.json").read_text(encoding="utf-8"))
+SERVICIOS = json.loads((RAIZ / "data" / "servicios.json").read_text(encoding="utf-8"))
 DEMO = json.loads((RAIZ / "data" / "demo.json").read_text(encoding="utf-8"))
 e = H.escape
 MARCA = (RAIZ / "public" / "assets" / "marca.svg").read_text(encoding="utf-8")
@@ -87,7 +88,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--allow-file-access-from-files"])
         pg = await b.new_page(viewport={"width": 1200, "height": 630})
-        trabajos = [(PUB / "compartir.jpg", pagina_inicio())] + [(PUB / s["slug"] / "compartir.jpg", pagina_salon(s)) for s in SALONES + [DEMO]]
+        trabajos = [(PUB / "compartir.jpg", pagina_inicio())] + [(PUB / s["slug"] / "compartir.jpg", pagina_salon(s)) for s in SALONES + [DEMO]] + [(PUB / "servicios" / v["slug"] / "compartir.jpg", pagina_salon(v)) for v in SERVICIOS]
         tmp = RAIZ / "scripts" / "_og.html"
         for destino, htm in trabajos:
             tmp.write_text(htm, encoding="utf-8")

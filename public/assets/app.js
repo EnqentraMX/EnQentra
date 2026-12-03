@@ -261,4 +261,10 @@ document.addEventListener('DOMContentLoaded',async()=>{
   document.querySelectorAll('.luces').forEach(luces);
   if(document.body.dataset.pagina==='home') iniciaHome();
   if(document.body.dataset.pagina==='perfil') iniciaPerfil();
+  if(document.body.dataset.pagina==='servicio'){
+    const pg=document.getElementById('pg'), n=document.getElementById('pg-n');
+    if(pg){pg.addEventListener('scroll',()=>{n.textContent=Math.round(pg.scrollLeft/pg.clientWidth)+1},{passive:true}); const t=document.querySelector('.pg-todas'); if(t) t.onclick=()=>pg.querySelector('a').click();}
+    const st=document.getElementById('sobre-txt'), lm=document.querySelector('.leer');
+    if(st&&lm){lm.hidden=st.scrollHeight<=st.clientHeight+4; lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Leer más':'Leer menos';};}
+  }
 });

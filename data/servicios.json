@@ -1,0 +1,31 @@
+[
+ {
+  "slug": "fl-sweetbar",
+  "nombre": "F&L SweetBar",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Barra de snacks para eventos",
+  "zona": "Oaxaca",
+  "tel": "+52 951 165 0776",
+  "facebook": "https://www.facebook.com/profile.php?id=61591722338939",
+  "logo": "/img/fl-sweetbar/logo.webp",
+  "fotos": [
+   "/img/fl-sweetbar/f1.webp",
+   "/img/fl-sweetbar/f2.webp",
+   "/img/fl-sweetbar/f3.webp",
+   "/img/fl-sweetbar/f4.webp",
+   "/img/fl-sweetbar/f5.webp"
+  ],
+  "eventos": [],
+  "lema": "Nosotros servimos, tus invitados disfrutan",
+  "descripcion": "¡Llevamos el sabor a tu fiesta! Sorprende a tus invitados con una barra de snacks única, deliciosa y con una presentación impecable. Cuidamos cada detalle y nos adaptamos a todo tipo de evento: cumpleaños, bodas, XV años, fiestas infantiles y reuniones. Reserva tu fecha y cotizamos sin compromiso.",
+  "items": [
+   "Barra de snacks",
+   "Barra de mini hotcakes",
+   "Barra de maruchans",
+   "Barra de gomitas",
+   "Barra de frutas",
+   "Box lunch",
+   "Decoraciones"
+  ]
+ }
+]

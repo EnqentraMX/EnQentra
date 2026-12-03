@@ -678,3 +678,13 @@ footer{background:#140E0C}
 .arcos i:nth-child(2){height:380px;width:180px;border-color:rgba(181,83,44,.4);background:linear-gradient(180deg,rgba(232,162,59,.22),rgba(255,255,255,0))}
 .arcos i:nth-child(3){height:250px}
 @media (max-width:900px){.arcos{display:none}}
+/* servicios */
+.serv-track{margin-top:22px}
+.cat.si{border-color:var(--rosa);background:#fff}.cat.si small{color:var(--rosa);font-weight:700}
+.prov-lista{display:grid;gap:10px;margin-top:12px}
+.prov{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:8px;box-shadow:0 6px 18px -10px rgba(30,21,18,.3)}
+.prov img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.prov small{color:var(--rosa);font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
+.prov b{display:block}.prov span{font-size:.85rem;color:var(--gris)}
+body[data-pagina="servicio"] .p-cuerpo{padding-top:30px}
+@media (max-width:700px){body[data-pagina="servicio"]{padding-bottom:84px}.barra-wa.sv{display:flex}}
