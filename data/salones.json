@@ -1,5 +1,58 @@
 [
  {
+  "slug": "jardin-catalina",
+  "nombre": "Jardín Catalina",
+  "tipo": "Jardín con alberca",
+  "zona": "San Jacinto Amilpas",
+  "direccion": "Privada de Moctezuma 4, Col. Azteca, San Jacinto Amilpas, Oax. C.P. 68285",
+  "mapa_q": "Privada de Moctezuma 4, Colonia Azteca, San Jacinto Amilpas, Oaxaca 68285",
+  "tel": "+52 951 508 1614",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Aniversarios",
+   "Reuniones familiares",
+   "Pool party",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "Tu momento especial, en un lugar único",
+  "descripcion": "Salón de eventos sociales y culturales con alberca y jardín. Disfruta de un espacio cómodo, seguro y privado para celebrar, compartir y crear grandes recuerdos. Área techada, barra de madera, áreas verdes y alberca con cascada de piedra, con capacidad máxima de 50 personas. Ideal para cumpleaños, aniversarios, reuniones familiares, eventos sociales, talleres, exposiciones y convivencias privadas. Reserva con anticipación.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 50 personas"
+   ],
+   [
+    "chispa",
+    "Alberca con cascada"
+   ],
+   [
+    "cumpleanos",
+    "Barra de madera y área techada"
+   ],
+   [
+    "empresariales",
+    "Talleres y eventos culturales"
+   ],
+   [
+    "pin",
+    "Col. Azteca, San Jacinto Amilpas"
+   ]
+  ],
+  "cap": 50,
+  "fotos": [
+   "/img/jardin-catalina/f1.webp",
+   "/img/jardin-catalina/f2.webp",
+   "/img/jardin-catalina/f3.webp",
+   "/img/jardin-catalina/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-solee",
   "nombre": "Jardín Solée",
   "tipo": "Jardín con área techada",
