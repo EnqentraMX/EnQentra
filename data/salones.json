@@ -1,5 +1,57 @@
 [
  {
+  "slug": "casa-descanso-arrazola",
+  "nombre": "Casa Descanso Arrazola",
+  "tipo": "Casa con alberca climatizada",
+  "zona": "Arrazola, Xoxocotlán",
+  "direccion": "San Antonio Arrazola, Santa Cruz Xoxocotlán, Oaxaca",
+  "mapa_q": "Casa Descanso Arrazola, San Antonio Arrazola, Xoxocotlán, Oaxaca",
+  "tel": "+52 951 234 8585",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Celebra tus mejores momentos en un espacio único",
+  "descripcion": "Convierte tus celebraciones en momentos inolvidables en un espacio elegante, cómodo y exclusivo. Ambiente privado con alberca climatizada, área techada para 50 personas, pasto, terraza y espacio amplio para convivencia y música. Incluye baño limpio con papel y dos tablones. Renta de 6 horas más 2 horas antes para montar (8 horas en total). Lunes a jueves $3,500, viernes $4,000, sábado y domingo $4,500. Ideal para cumpleaños, reuniones familiares, bautizos y cenas privadas.",
+  "datos": [
+   [
+    "usuarios",
+    "Área techada para 50 personas"
+   ],
+   [
+    "chispa",
+    "Alberca climatizada"
+   ],
+   [
+    "calendario",
+    "6 horas + 2 de montaje"
+   ],
+   [
+    "todos",
+    "Lunes a jueves $3,500 · fines $4,500"
+   ],
+   [
+    "pin",
+    "Arrazola, Xoxocotlán"
+   ]
+  ],
+  "cap": 50,
+  "desde": 3500,
+  "fotos": [
+   "/img/casa-descanso-arrazola/f1.webp",
+   "/img/casa-descanso-arrazola/f2.webp",
+   "/img/casa-descanso-arrazola/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-catalina",
   "nombre": "Jardín Catalina",
   "tipo": "Jardín con alberca",
