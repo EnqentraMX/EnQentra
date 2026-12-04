@@ -1,5 +1,155 @@
 [
  {
+  "slug": "delicias-snack-bar",
+  "nombre": "Delicias Snack Bar Oaxaca",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Más de 20 barras para eventos",
+  "zona": "Oaxaca y alrededores",
+  "tel": "+52 951 129 5295",
+  "facebook": null,
+  "fotos": [
+   "/img/delicias-snack-bar/f1.webp",
+   "/img/delicias-snack-bar/f2.webp",
+   "/img/delicias-snack-bar/f3.webp",
+   "/img/delicias-snack-bar/f4.webp"
+  ],
+  "eventos": [],
+  "lema": "Más de 20 barras para tu evento",
+  "descripcion": "Barras para eventos en la ciudad de Oaxaca y alrededores, montadas con sus carritos blancos, sombrillas e iluminación: snacks, Maruchan, mini hot cakes, paletas de hielo, fresas con crema, mesa de postres, esquites, charcutería, cafés, crepas, pizzas italianas, chilaquiles, tacos, frutas con chocolate, cantaritos y clericot, hamburguesas, sodas italianas con perlas explosivas y aguas de sabor. También buffet italiano (pizzas, pastas, ensaladas y pan), buffet de cazuelas y pozole con flautas. También cotizaciones al 220 229 8404.",
+  "items": [
+   "Más de 20 barras a elegir",
+   "Snacks, Maruchan, mini hot cakes y crepas",
+   "Pizzas, hamburguesas, tacos y chilaquiles",
+   "Charcutería, postres y frutas con chocolate",
+   "Cafés, sodas italianas, cantaritos y clericot",
+   "Buffet italiano, cazuelas y pozole",
+   "Carritos con sombrilla e iluminación"
+  ],
+  "cotiza": {
+   "titulo": "Arma tu evento",
+   "inv": 80,
+   "base_t": "Combina tus barras",
+   "base": [
+    {
+     "n": "Barra de snacks",
+     "pp": 40,
+     "min": 50,
+     "on": true
+    },
+    {
+     "n": "Barra de Maruchan",
+     "pp": 40,
+     "min": 50
+    },
+    {
+     "n": "Barra de mini hot cakes",
+     "pp": 45,
+     "min": 50
+    },
+    {
+     "n": "Barra de paletas de hielo",
+     "pp": 35,
+     "min": 50
+    },
+    {
+     "n": "Barra de fresas con crema",
+     "pp": 40,
+     "min": 50
+    },
+    {
+     "n": "Barra de pasteles / mesa de postres",
+     "pp": 50,
+     "min": 50
+    },
+    {
+     "n": "Barra de esquites",
+     "pp": 35,
+     "min": 50
+    },
+    {
+     "n": "Barra de charcutería",
+     "pp": 80,
+     "min": 50
+    },
+    {
+     "n": "Barra de cafés",
+     "pp": 30,
+     "min": 50
+    },
+    {
+     "n": "Barra de crepas",
+     "pp": 50,
+     "min": 50
+    },
+    {
+     "n": "Barra de pizzas italianas",
+     "pp": 70,
+     "min": 50
+    },
+    {
+     "n": "Barra de chilaquiles",
+     "pp": 60,
+     "min": 50
+    },
+    {
+     "n": "Barra de tacos",
+     "pp": 90,
+     "min": 50
+    },
+    {
+     "n": "Frutas con chocolate",
+     "pp": 45,
+     "min": 50
+    },
+    {
+     "n": "Cantaritos y clericot",
+     "pp": 60,
+     "min": 50
+    },
+    {
+     "n": "Barra de hamburguesas",
+     "pp": 95,
+     "min": 50
+    },
+    {
+     "n": "Sodas italianas con perlas explosivas",
+     "pp": 35,
+     "min": 50
+    },
+    {
+     "n": "Aguas de sabor",
+     "pp": 20,
+     "min": 50
+    },
+    {
+     "n": "Buffet italiano",
+     "pp": 140,
+     "min": 50
+    },
+    {
+     "n": "Buffet de cazuelas",
+     "pp": 130,
+     "min": 50
+    },
+    {
+     "n": "Pozole y flautas",
+     "pp": 100,
+     "min": 50
+    }
+   ],
+   "extras": [
+    {
+     "n": "Barra cerrada personalizada con nombre",
+     "txt": "Pregunta precio"
+    },
+    {
+     "n": "Decoración floral de la barra",
+     "txt": "Pregunta precio"
+    }
+   ]
+  }
+ },
+ {
   "slug": "sorpresas-con-amor",
   "nombre": "Sorpresas con Amor by Vanesiux",
   "categoria": "Banquetes y snacks",
