@@ -1,5 +1,100 @@
 [
  {
+  "slug": "eventos-petitte",
+  "nombre": "Eventos Petitte Oaxaca",
+  "categoria": "Decoración",
+  "tipo": "Decoración con globos y mesas dulces",
+  "zona": "Oaxaca",
+  "tel": "+52 951 434 8291",
+  "facebook": null,
+  "fotos": [
+   "/img/eventos-petitte/f1.webp",
+   "/img/eventos-petitte/f2.webp",
+   "/img/eventos-petitte/f3.webp",
+   "/img/eventos-petitte/f4.webp",
+   "/img/eventos-petitte/f5.webp"
+  ],
+  "eventos": [],
+  "lema": "Convierte tu evento en un momento inolvidable",
+  "descripcion": "Creamos decoraciones con globos llenas de estilo, elegancia y detalles que enamoran. Cada montaje se diseña a tu medida, con tonos neutros y armoniosos para elevar cualquier celebración: bodas, cumpleaños, XV años, bautizos, baby showers o eventos corporativos. Déjanos transformar tu espacio en algo único.",
+  "items": [
+   "Arcos orgánicos de globos",
+   "Columnas y backdrops",
+   "Mesas dulces decoradas",
+   "Letreros de neón y números gigantes",
+   "Montajes temáticos personalizados"
+  ],
+  "cotiza": {
+   "titulo": "Arma tu decoración",
+   "inv": 80,
+   "base_t": "Elige tu montaje",
+   "base": [
+    {
+     "n": "Arco orgánico de globos",
+     "p": 1800,
+     "on": true,
+     "txt": "Desde $1,800"
+    },
+    {
+     "n": "Backdrop con arco de globos",
+     "p": 2800,
+     "txt": "Desde $2,800"
+    },
+    {
+     "n": "Montaje temático completo",
+     "p": 4500,
+     "txt": "Desde $4,500"
+    },
+    {
+     "n": "Mesa dulce decorada",
+     "p": 2500,
+     "txt": "Desde $2,500"
+    }
+   ],
+   "elige": {
+    "t": "Elige tus colores (hasta 3)",
+    "max": 3,
+    "opciones": [
+     "Nude / arena",
+     "Blanco",
+     "Dorado",
+     "Negro",
+     "Rosa",
+     "Palo de rosa",
+     "Verde olivo",
+     "Verde esmeralda",
+     "Azul cielo",
+     "Lila",
+     "Rojo",
+     "Café"
+    ]
+   },
+   "extras": [
+    {
+     "n": "Letrero de neón",
+     "p": 600
+    },
+    {
+     "n": "Números gigantes iluminados",
+     "p": 900
+    },
+    {
+     "n": "Cilindros / bases",
+     "p": 350,
+     "cant": true
+    },
+    {
+     "n": "Tapete decorativo",
+     "p": 250
+    },
+    {
+     "n": "Mesa dulce para invitados",
+     "pp": 35
+    }
+   ]
+  }
+ },
+ {
   "slug": "sweet-carolina",
   "nombre": "Sweet Carolina Oaxaca",
   "categoria": "Banquetes y snacks",
