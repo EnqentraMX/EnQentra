@@ -1,5 +1,59 @@
 [
  {
+  "slug": "jardin-solee",
+  "nombre": "Jardín Solée",
+  "tipo": "Jardín con área techada",
+  "zona": "Santa Rosa Panzacola",
+  "direccion": "Carretera Internacional 110-A, Santa Rosa Panzacola, Oaxaca de Juárez, Oax. C.P. 68039",
+  "mapa_q": "Carretera Internacional 110-A, Santa Rosa Panzacola, Oaxaca 68039",
+  "tel": "+52 951 170 0953",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Infantiles",
+   "Bautizos",
+   "Baby shower",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Excelente espacio para tus fiestas",
+  "descripcion": "Excelente espacio para fiestas con área techada para 100 personas, jardín y área verde para inflables y juegos. Cuenta con baños con papel, jabón y toallas para manos, área de cocina con parrilla de gas de 3 quemadores, refrigerador, hielera y 2 garrafones de agua purificada. Horario de 10:00 a. m. a 6:00 p. m.",
+  "datos": [
+   [
+    "usuarios",
+    "Área techada para 100 personas"
+   ],
+   [
+    "infantiles",
+    "Jardín para inflables y juegos"
+   ],
+   [
+    "cumpleanos",
+    "Cocina con parrilla y refrigerador"
+   ],
+   [
+    "calendario",
+    "Horario de 10 a. m. a 6 p. m."
+   ],
+   [
+    "pin",
+    "Santa Rosa Panzacola"
+   ]
+  ],
+  "cap": 100,
+  "fotos": [
+   "/img/jardin-solee/f1.webp",
+   "/img/jardin-solee/f2.webp",
+   "/img/jardin-solee/f3.webp",
+   "/img/jardin-solee/f4.webp",
+   "/img/jardin-solee/f5.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "casa-barroso",
   "nombre": "Casa Barroso",
   "tipo": "Salón de eventos con áreas verdes",
