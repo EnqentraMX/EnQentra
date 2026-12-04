@@ -1,5 +1,156 @@
 [
  {
+  "slug": "cocina-y-sabor",
+  "nombre": "Cocina y Sabor",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Banquetes, buffet y comida para eventos",
+  "zona": "Oaxaca",
+  "tel": "+52 951 400 7664",
+  "facebook": "https://www.facebook.com/isa.giarr",
+  "fotos": [
+   "/img/cocina-y-sabor/f1.webp",
+   "/img/cocina-y-sabor/f2.webp",
+   "/img/cocina-y-sabor/f3.webp",
+   "/img/cocina-y-sabor/f4.webp",
+   "/img/cocina-y-sabor/f5.webp",
+   "/img/cocina-y-sabor/f6.webp"
+  ],
+  "eventos": [],
+  "lema": "Cocinando con amor",
+  "descripcion": "Para tus convivios, reuniones y posadas, Cocina y Sabor tiene una gran variedad de preparaciones para disfrutar y degustar al máximo: buffet de cazuelas, buffet de snacks, pozole, tacos de canasta, tlayudas, fritangas, lasaña, desayunos completos y ponche. Y todo lo que se te antoje, con gusto lo preparamos. Menú decembrino con lasañas, carnes, pollo, guarniciones y postres (pedidos hasta el 22 y 29 de diciembre).",
+  "items": [
+   "Buffet de cazuelas y de snacks",
+   "Pozole, tacos de canasta, tlayudas y fritangas",
+   "Lasaña boloñesa, vegetariana o de mariscos",
+   "Lomo, pierna, costilla de cerdo y rollo de carne",
+   "Guarniciones: espagueti, ensaladas y puré",
+   "Postres: cheesecake, flan, pays y strudel",
+   "Ponche de frutas y clericot"
+  ],
+  "cotiza": {
+   "titulo": "Arma tu pedido",
+   "inv": 40,
+   "base_t": "¿Qué servicio buscas?",
+   "base_uno": true,
+   "base": [
+    {
+     "n": "Buffet de cazuelas",
+     "pp": 150,
+     "min": 30,
+     "on": true,
+     "txt": "Aprox. $150 por persona"
+    },
+    {
+     "n": "Pozole",
+     "pp": 110,
+     "min": 30,
+     "txt": "Aprox. $110 por persona"
+    },
+    {
+     "n": "Tacos de canasta",
+     "pp": 90,
+     "min": 30,
+     "txt": "Aprox. $90 por persona"
+    },
+    {
+     "n": "Tlayudas y fritangas",
+     "pp": 120,
+     "min": 30,
+     "txt": "Aprox. $120 por persona"
+    },
+    {
+     "n": "Buffet de snacks",
+     "pp": 80,
+     "min": 30,
+     "txt": "Aprox. $80 por persona"
+    },
+    {
+     "n": "Desayuno completo",
+     "pp": 130,
+     "min": 20,
+     "txt": "Aprox. $130 por persona"
+    },
+    {
+     "n": "Solo menú decembrino (abajo)",
+     "p": 0,
+     "txt": "Elige platillos abajo"
+    }
+   ],
+   "extras": [
+    {
+     "n": "Lasaña boloñesa (15 porciones)",
+     "p": 1700,
+     "cant": true
+    },
+    {
+     "n": "Lasaña de mariscos (15 porciones)",
+     "p": 2300,
+     "cant": true
+    },
+    {
+     "n": "Lomo de cerdo relleno (kg)",
+     "p": 850,
+     "cant": true
+    },
+    {
+     "n": "Pierna de cerdo adobada (kg)",
+     "p": 800,
+     "cant": true
+    },
+    {
+     "n": "Costilla de cerdo (kg)",
+     "p": 750,
+     "cant": true
+    },
+    {
+     "n": "Rollo de carne (kg)",
+     "p": 700,
+     "cant": true
+    },
+    {
+     "n": "Pollo relleno o adobado",
+     "p": 800,
+     "cant": true
+    },
+    {
+     "n": "Espagueti o sopa fría (kg)",
+     "p": 180,
+     "cant": true
+    },
+    {
+     "n": "Ensalada de coditos",
+     "p": 200,
+     "cant": true
+    },
+    {
+     "n": "Puré de papa",
+     "p": 200,
+     "cant": true
+    },
+    {
+     "n": "Cheesecake",
+     "p": 350,
+     "cant": true
+    },
+    {
+     "n": "Flan napolitano",
+     "p": 350,
+     "cant": true
+    },
+    {
+     "n": "Ponche de frutas (litro)",
+     "p": 80,
+     "cant": true
+    },
+    {
+     "n": "Clericot (litro)",
+     "p": 190,
+     "cant": true
+    }
+   ]
+  }
+ },
+ {
   "slug": "eventos-petitte",
   "nombre": "Eventos Petitte Oaxaca",
   "categoria": "Decoración",
