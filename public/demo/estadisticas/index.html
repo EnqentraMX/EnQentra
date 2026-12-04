@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ejemplo de estadísticas · EnQentra</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#1E1512;--barro:#B5532C;--cempa:#E8A23B;--jade:#3F5B4A;--crema:#F3EBDF;--papel:#FBF8F2;--linea:#E8DFD1;--gris:#7A6E66;--wa:#1f9e55}
+*{box-sizing:border-box;margin:0}body{font-family:Manrope,system-ui,sans-serif;background:var(--papel);color:var(--noche)}
+.aviso{background:var(--cempa);color:var(--noche);text-align:center;font-weight:800;font-size:.85rem;padding:9px 14px}
+header{background:var(--noche);color:#fff;padding:20px 18px 22px}header .m{font-weight:800}header .m b{color:var(--cempa)}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:2rem;margin-top:10px;line-height:1.05}header p{opacity:.75;font-size:.9rem;margin-top:6px}
+main{max-width:720px;margin:0 auto;padding:16px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.k{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:14px}
+.k small{color:var(--gris);font-weight:700;font-size:.78rem}.k b{display:block;font-size:1.9rem;font-family:"Instrument Serif",serif;font-weight:400;margin-top:2px}
+.k span{font-size:.78rem;font-weight:800;color:var(--jade)}
+.card{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:16px;margin-top:12px}
+.card h2{font-size:1rem;margin-bottom:12px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:140px}
+.bars i{flex:1;background:linear-gradient(180deg,var(--barro),#d07a50);border-radius:4px 4px 0 0;min-height:4px}
+.ejes{display:flex;justify-content:space-between;font-size:.72rem;color:var(--gris);margin-top:6px}
+.fila{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid var(--linea);font-size:.92rem}.fila:first-of-type{border-top:0}
+.fila b{font-weight:800}.barra{height:8px;border-radius:99px;background:var(--crema);margin-top:6px;overflow:hidden}.barra i{display:block;height:100%;background:var(--barro)}
+.embudo div{display:flex;justify-content:space-between;align-items:center;margin:8px 0;padding:12px 14px;border-radius:12px;color:#fff;font-weight:800}
+.nota{font-size:.8rem;color:var(--gris);margin:16px 4px 30px;line-height:1.5}
+</style></head><body>
+<div class="aviso">EJEMPLO CON DATOS SIMULADOS · así se verá su panel con 3,000 visitas al mes</div>
+<header><div class="m">en<b>q</b>entra · estadísticas</div><h1>Jardín Los Laureles</h1><p>Resumen del mes · diciembre</p></header>
+<main>
+<div class="kpis">
+ <div class="k"><small>Visitas a su perfil</small><b>3,000</b><span>personas buscando salón</span></div>
+ <div class="k"><small>Clics a WhatsApp</small><b>168</b><span>5.6% de las visitas</span></div>
+ <div class="k"><small>Vieron su calendario</small><b>742</b><span>revisaron fechas</span></div>
+ <div class="k"><small>Guardaron su salón</small><b>214</b><span>en favoritos</span></div>
+</div>
+<div class="card"><h2>Visitas por día</h2><div class="bars" id="b"></div><div class="ejes"><span>1 dic</span><span>15 dic</span><span>31 dic</span></div></div>
+<div class="card embudo"><h2>De visita a cliente</h2>
+ <div style="background:#5a3a2b">Vieron su perfil<span>3,000</span></div>
+ <div style="background:var(--barro);margin-right:12%">Vieron fotos y calendario<span>1,260</span></div>
+ <div style="background:#c7703f;margin-right:30%">Le escribieron por WhatsApp<span>168</span></div>
+</div>
+<div class="card"><h2>¿Para qué buscan?</h2>
+ <div class="fila"><span>Posadas y fin de año</span><b>41%</b></div><div class="barra"><i style="width:41%"></i></div>
+ <div class="fila"><span>Cumpleaños</span><b>22%</b></div><div class="barra"><i style="width:22%"></i></div>
+ <div class="fila"><span>XV años</span><b>14%</b></div><div class="barra"><i style="width:14%"></i></div>
+ <div class="fila"><span>Bodas</span><b>11%</b></div><div class="barra"><i style="width:11%"></i></div>
+ <div class="fila"><span>Bautizos y otros</span><b>12%</b></div><div class="barra"><i style="width:12%"></i></div>
+</div>
+<div class="card"><h2>¿De dónde llegan?</h2>
+ <div class="fila"><span>Directorio de EnQentra</span><b>52%</b></div>
+ <div class="fila"><span>Anuncios en Facebook</span><b>28%</b></div>
+ <div class="fila"><span>Google</span><b>13%</b></div>
+ <div class="fila"><span>Compartido por WhatsApp</span><b>7%</b></div>
+</div>
+<p class="nota">Estos números son un <b>ejemplo</b> para mostrar cómo funciona el panel de estadísticas. Cada salón activo ve aquí sus datos reales del mes: visitas, clics a WhatsApp y más.</p>
+</main>
+<script>
+const b=document.getElementById('b');let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+for(let d=1;d<=31;d++){const base=60+d*2.2+(d>10&&d<24?55:0)+(d%7==5||d%7==6?35:0);const v=Math.round(base+r()*30);const i=document.createElement('i');i.style.height=(v/190*100)+'%';i.title=d+' dic: '+v+' visitas';b.appendChild(i);}
+</script>
+</body></html>
