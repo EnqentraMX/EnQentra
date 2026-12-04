@@ -1,5 +1,61 @@
 [
  {
+  "slug": "casa-barroso",
+  "nombre": "Casa Barroso",
+  "tipo": "Salón de eventos con áreas verdes",
+  "zona": "Brenamiel, San Jacinto Amilpas",
+  "direccion": "Calle Manzanares 217, Col. Granjas y Huertos de Brenamiel, San Jacinto Amilpas, Oax. C.P. 68285",
+  "mapa_q": "Calle Manzanares 217, Brenamiel, San Jacinto Amilpas, Oaxaca 68285",
+  "tel": "+52 237 124 0605",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/casabarrosooax",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Baby shower",
+   "Bautizos",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Especialistas en hacer de tus eventos momentos inolvidables",
+  "descripcion": "El espacio perfecto para celebrar momentos inolvidables. Salón moderno con cortinas, pequeñas áreas verdes, cocina equipada, baños con insumos incluidos e internet. Renta de 2:00 p. m. a 2:00 a. m. Promoción especial: salón + mobiliario cross back para 100 personas por $5,900, todos los días excepto sábados. Servicios adicionales: DJ, meseros, loza, cristalería y mantelería. También informes al 951 504 8213.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 100 personas"
+   ],
+   [
+    "bodas",
+    "Mobiliario cross back incluido"
+   ],
+   [
+    "cumpleanos",
+    "Cocina equipada e internet"
+   ],
+   [
+    "calendario",
+    "Renta de 2:00 p. m. a 2:00 a. m."
+   ],
+   [
+    "pin",
+    "Brenamiel, San Jacinto Amilpas"
+   ]
+  ],
+  "cap": 100,
+  "desde": 5900,
+  "fotos": [
+   "/img/casa-barroso/f1.webp",
+   "/img/casa-barroso/f2.webp",
+   "/img/casa-barroso/f3.webp",
+   "/img/casa-barroso/f4.webp"
+  ],
+  "logo": "/img/casa-barroso/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "quinta-las-palapas",
   "nombre": "Quinta Las Palapas",
   "tipo": "Quinta con jardín y palapas",
