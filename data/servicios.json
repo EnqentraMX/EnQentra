@@ -1,5 +1,95 @@
 [
  {
+  "slug": "sorpresas-con-amor",
+  "nombre": "Sorpresas con Amor by Vanesiux",
+  "categoria": "Banquetes y snacks",
+  "tipo": "Barras para eventos y detalles personalizados",
+  "zona": "Oaxaca",
+  "tel": "+52 951 126 2637",
+  "facebook": null,
+  "logo": "/img/sorpresas-con-amor/logo.webp",
+  "fotos": [
+   "/img/sorpresas-con-amor/f1.webp",
+   "/img/sorpresas-con-amor/f2.webp",
+   "/img/sorpresas-con-amor/f3.webp",
+   "/img/sorpresas-con-amor/f4.webp"
+  ],
+  "eventos": [],
+  "lema": "Barras para eventos en todo Oaxaca",
+  "descripcion": "Detalles y obsequios 100% personalizables en contenido y temática, con servicio a domicilio en toda la ciudad de Oaxaca y poblaciones cercanas. Tenemos lo necesario para tus fiestas y convivios escolares y corporativos, con más de 15 opciones de alimentos y bebidas: box lunch, barra de esquites, dorilocos, pozole, cazuelas, barra de chilaquiles, mini hotcakes y aguas de sabor. Te apoyamos con la planeación y logística de tu evento. Sí facturamos y atendemos eventos en todo el estado de Oaxaca.",
+  "items": [
+   "Más de 15 opciones de alimentos y bebidas",
+   "Dorilocos y doriesquites",
+   "Barra de mini hotcakes",
+   "Barra de chilaquiles, pozole y cazuelas",
+   "Box lunch y aguas de sabor",
+   "Detalles y obsequios personalizados",
+   "Sí facturamos · eventos en todo el estado"
+  ],
+  "cotiza": {
+   "titulo": "Arma tu barra",
+   "inv": 50,
+   "base_t": "Elige tus barras",
+   "base": [
+    {
+     "n": "Dorilocos y doriesquites",
+     "pp": 45,
+     "min": 50,
+     "on": true
+    },
+    {
+     "n": "Barra de mini hotcakes",
+     "pp": 45,
+     "min": 50
+    },
+    {
+     "n": "Barra de esquites",
+     "pp": 35,
+     "min": 50
+    },
+    {
+     "n": "Barra de chilaquiles",
+     "pp": 60,
+     "min": 50
+    },
+    {
+     "n": "Pozole",
+     "pp": 90,
+     "min": 50
+    },
+    {
+     "n": "Cazuelas",
+     "pp": 120,
+     "min": 50
+    },
+    {
+     "n": "Box lunch",
+     "pp": 85,
+     "min": 20
+    },
+    {
+     "n": "Barra de aguas de sabor",
+     "pp": 20,
+     "min": 50
+    }
+   ],
+   "extras": [
+    {
+     "n": "Detalles / obsequios personalizados",
+     "txt": "Pregunta precio"
+    },
+    {
+     "n": "Planeación y logística del evento",
+     "txt": "Pregunta precio"
+    },
+    {
+     "n": "Factura",
+     "txt": "Sin costo extra"
+    }
+   ]
+  }
+ },
+ {
   "slug": "fiesta-movil",
   "nombre": "Fiesta Móvil",
   "categoria": "Banquetes y snacks",
