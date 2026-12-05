@@ -1,5 +1,60 @@
 [
  {
+  "slug": "jardin-la-luz",
+  "nombre": "Jardín de Eventos La Luz",
+  "tipo": "Jardín con alberca",
+  "zona": "San Francisco Tutla",
+  "direccion": "Calle Libertad 6, San Francisco Tutla, Oaxaca de Juárez, Oax.",
+  "mapa_q": "Calle Libertad 6, San Francisco Tutla, Oaxaca",
+  "tel": "+52 951 273 6619",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "Jardín con alberca para todo tipo de eventos",
+  "descripcion": "Jardín con alberca para todo tipo de eventos sociales, fiestas infantiles y reuniones familiares, con capacidad para hasta 300 personas. Amplia área verde arbolada con palmeras, espacio para carpas e inflables, terraza techada con cocina y baños. Escríbenos por WhatsApp para conocer disponibilidad y paquetes.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 300 personas"
+   ],
+   [
+    "chispa",
+    "Alberca rodeada de jardín"
+   ],
+   [
+    "infantiles",
+    "Espacio para inflables y carpas"
+   ],
+   [
+    "cumpleanos",
+    "Terraza techada con cocina"
+   ],
+   [
+    "pin",
+    "San Francisco Tutla"
+   ]
+  ],
+  "cap": 300,
+  "fotos": [
+   "/img/jardin-la-luz/f1.webp",
+   "/img/jardin-la-luz/f2.webp",
+   "/img/jardin-la-luz/f3.webp",
+   "/img/jardin-la-luz/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-mi-ranchito",
   "nombre": "Salón de Fiestas Mi Ranchito",
   "tipo": "Salón con jardín y carpa",
