@@ -1,5 +1,53 @@
 [
  {
+  "slug": "quinta-san-fernando",
+  "nombre": "Quinta San Fernando",
+  "tipo": "Quinta con jardín y carpa",
+  "zona": "Esquipulas, Xoxocotlán",
+  "direccion": "C. Hidalgo 55, Agencia de Policía Esquipulas, Santa Cruz Xoxocotlán, Oax. C.P. 71232",
+  "mapa_q": "Quinta San Fernando, Calle Hidalgo 55, Esquipulas, Santa Cruz Xoxocotlán, Oaxaca",
+  "tel": "+52 951 455 6499",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Graduaciones",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "El espacio ideal para todo tipo de eventos",
+  "descripcion": "Quinta San Fernando es el espacio ideal para todo tipo de eventos. Amplio jardín arbolado con área verde, carpa para tus invitados, bar y espacio para montajes de todo estilo: desde bodas con papel picado y sillas Tiffany hasta buffets de cazuelas de barro. Ideal para bodas, XV años, bautizos, cumpleaños y reuniones familiares. Escríbenos por WhatsApp para conocer disponibilidad y paquetes.",
+  "datos": [
+   [
+    "chispa",
+    "Amplio jardín arbolado"
+   ],
+   [
+    "todos",
+    "Carpa para tus invitados"
+   ],
+   [
+    "cumpleanos",
+    "Área de bar"
+   ],
+   [
+    "pin",
+    "Esquipulas, Xoxocotlán"
+   ]
+  ],
+  "fotos": [
+   "/img/quinta-san-fernando/f1.webp",
+   "/img/quinta-san-fernando/f2.webp",
+   "/img/quinta-san-fernando/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-las-mariposas",
   "nombre": "Salón Las Mariposas",
   "tipo": "Salón completamente techado",
