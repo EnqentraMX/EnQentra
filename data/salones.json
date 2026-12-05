@@ -1,5 +1,51 @@
 [
  {
+  "slug": "salon-mi-ranchito",
+  "nombre": "Salón de Fiestas Mi Ranchito",
+  "tipo": "Salón con jardín y carpa",
+  "zona": "Col. Mi Ranchito, Xoxocotlán",
+  "direccion": "Av. Lázaro Cárdenas 508, Col. Mi Ranchito, Santa Cruz Xoxocotlán, Oax. C.P. 71232",
+  "tel": "+52 951 409 9886",
+  "lat": 17.0363,
+  "lng": -96.74092,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Bodas",
+   "Bautizos",
+   "Infantiles",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Un lugar perfecto para tu fiesta",
+  "descripcion": "Un lugar perfecto para tu fiesta. Celebra tus eventos especiales con nosotros: cumpleaños, bodas, bautizos, reuniones familiares y más. Amplio espacio con carpa, patio adoquinado para pista, áreas verdes, y mesas redondas con sillas y mantelería. Estamos sobre Av. Lázaro Cárdenas, en la colonia Mi Ranchito, Xoxocotlán. Para información y reservaciones escríbenos por WhatsApp.",
+  "datos": [
+   [
+    "todos",
+    "Carpa con mesas y mantelería"
+   ],
+   [
+    "chispa",
+    "Patio adoquinado para pista"
+   ],
+   [
+    "cumpleanos",
+    "Áreas verdes"
+   ],
+   [
+    "pin",
+    "Av. Lázaro Cárdenas 508, Xoxo"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-mi-ranchito/f1.webp",
+   "/img/salon-mi-ranchito/f2.webp",
+   "/img/salon-mi-ranchito/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "quinta-san-fernando",
   "nombre": "Quinta San Fernando",
   "tipo": "Quinta con jardín y carpa",
