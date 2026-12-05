@@ -112,60 +112,73 @@
   "tel": "+52 951 641 0489",
   "facebook": "https://www.facebook.com/profile.php?id=61587182387015",
   "fotos": [
+   "/img/villalobos/f7.webp",
+   "/img/villalobos/f8.webp",
    "/img/villalobos/f1.webp",
    "/img/villalobos/f2.webp",
    "/img/villalobos/f3.webp",
    "/img/villalobos/f4.webp",
-   "/img/villalobos/f5.webp",
-   "/img/villalobos/f6.webp"
+   "/img/villalobos/f10.webp",
+   "/img/villalobos/f9.webp"
   ],
   "eventos": [],
-  "lema": "Momentos especiales, celebraciones inolvidables",
-  "descripcion": "Hacemos de tu evento una experiencia única. Renta de mobiliario vintage con paquete completo: mobiliario, vajilla en 4 tiempos, cristalería, mantelería y accesorios de servicio, con cortesía de mesa principal, mesa de regalos, mesa de pastel y mesa de apoyo en cocina. También servicio integral de banquete: menú en 3 tiempos, servicio de bebidas, mobiliario, meseros, DJ y decoración. Nosotros nos encargamos de cada detalle para que tú solo disfrutes. También informes al 951 236 8720.",
+  "lema": "Tu evento, nuestra pasión",
+  "descripcion": "Banquetes, mobiliario y eventos especiales en Oaxaca. Paquete Banquete, todo lo que necesitas en un solo lugar: menú en 3 tiempos (crema o sopa, pasta o ensalada, y corte relleno de ave o cerdo con 2 guarniciones y salsa a elegir), bebidas (Coca-Cola, Fresca, agua mineral, agua natural y hielo durante todo el evento), mobiliario vintage con sillas cross back, vajilla completa, cubiertos dorados o plateados, copas, servilletas y caminos de mesa a elegir, 1 mesero por cada 2 mesas con capitán de meseros, DJ con luz y sonido, pista luminosa y centros de mesa de flor natural. También renta de mobiliario: paquete completo desde $99 por persona. También informes al 951 236 8720.",
   "items": [
-   "Mobiliario vintage cross back y mesas de madera",
-   "Vajilla en 4 tiempos y cristalería",
-   "Mantelería y accesorios de servicio",
-   "Cortesía: mesa principal, de regalos y de pastel",
-   "Banquete: menú en 3 tiempos",
-   "Bebidas, meseros, DJ y decoración"
+   "Menú en 3 tiempos: sopa, pasta y corte relleno",
+   "Refrescos, aguas y hielo todo el evento",
+   "Mobiliario vintage y sillas cross back",
+   "Vajilla, cristalería y cubiertos dorados",
+   "1 mesero por cada 2 mesas + capitán",
+   "DJ, luz, sonido y pista luminosa",
+   "Centros de mesa de flor natural",
+   "Renta de mobiliario desde $99 por persona"
   ],
   "cotiza": {
    "titulo": "Arma tu evento",
    "inv": 100,
-   "base_t": "Elige tu servicio",
+   "base_t": "Elige tu paquete",
+   "base_uno": true,
    "base": [
     {
-     "n": "Paquete completo de mobiliario",
-     "pp": 99,
-     "on": true,
-     "txt": "$99 por persona"
+     "n": "Paquete Banquete todo incluido",
+     "txt": "Pregunta precio",
+     "on": true
     },
     {
-     "n": "Banquete en 3 tiempos",
-     "pp": 0,
-     "txt": "Pregunta precio"
+     "n": "Solo mobiliario completo",
+     "pp": 99,
+     "txt": "$99 por persona"
     }
    ],
+   "elige": {
+    "t": "Plato fuerte",
+    "max": 1,
+    "opciones": [
+     "Corte relleno de ave",
+     "Corte relleno de cerdo"
+    ]
+   },
    "extras": [
     {
-     "n": "Servicio de bebidas",
-     "txt": "Pregunta precio"
+     "n": "Pista luminosa",
+     "txt": "Incluida en banquete"
     },
     {
-     "n": "Meseros",
-     "txt": "Pregunta precio"
+     "n": "DJ luz y sonido",
+     "txt": "Incluido en banquete"
     },
     {
-     "n": "DJ",
-     "txt": "Pregunta precio"
+     "n": "Centros de mesa de flor natural",
+     "txt": "Incluidos en banquete"
     },
     {
-     "n": "Decoración",
+     "n": "Meseros extra",
      "txt": "Pregunta precio"
     }
    ]
-  }
+  },
+  "logo": "/img/villalobos/logo.webp"
  },
  {
   "slug": "delicias-snack-bar",
