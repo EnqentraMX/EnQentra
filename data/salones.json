@@ -1,5 +1,59 @@
 [
  {
+  "slug": "salon-las-mariposas",
+  "nombre": "Salón Las Mariposas",
+  "tipo": "Salón completamente techado",
+  "zona": "Xoxocotlán",
+  "direccion": "Emiliano Zapata 111, Col. Emiliano Zapata, Santa Cruz Xoxocotlán, Oax. (a 250 m de Aurrera Santa Anita)",
+  "tel": "+52 951 216 0651",
+  "lat": 17.08043,
+  "lng": -96.71627,
+  "facebook": null,
+  "eventos": [
+   "Cumpleaños",
+   "Baby shower",
+   "Bautizos",
+   "Infantiles",
+   "Empresariales",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Haciendo de tus eventos momentos inolvidables",
+  "descripcion": "Si buscas un lugar acogedor y bien equipado para celebrar tus momentos especiales, Salón Las Mariposas es tu mejor opción. Completamente techado, con capacidad para 80 personas. Incluye mesas, sillas acojinadas, manteles y cubremantel, bufetero, bocina para música e insumos para 2 baños. Ideal para cumpleaños, baby shower, comidas, cenas, desayunos, capacitaciones, talleres y despedidas de soltero. También informes al 951 292 6379.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 80 personas"
+   ],
+   [
+    "todos",
+    "Completamente techado"
+   ],
+   [
+    "cumpleanos",
+    "Mesas, sillas acojinadas y manteles"
+   ],
+   [
+    "empresariales",
+    "Capacitaciones y talleres"
+   ],
+   [
+    "pin",
+    "A 250 m de Aurrera Santa Anita"
+   ]
+  ],
+  "cap": 80,
+  "desde": 3500,
+  "fotos": [
+   "/img/salon-las-mariposas/f1.webp",
+   "/img/salon-las-mariposas/f2.webp",
+   "/img/salon-las-mariposas/f3.webp",
+   "/img/salon-las-mariposas/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "salon-gardenias",
   "nombre": "Salón Gardenias",
   "tipo": "Salón con arcos y patio",
