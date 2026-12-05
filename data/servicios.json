@@ -195,12 +195,13 @@
    "/img/delicias-snack-bar/f4.webp"
   ],
   "eventos": [],
-  "lema": "Más de 20 barras para tu evento",
-  "descripcion": "Barras para eventos en la ciudad de Oaxaca y alrededores, montadas con sus carritos blancos, sombrillas e iluminación: snacks, Maruchan, mini hot cakes, paletas de hielo, fresas con crema, mesa de postres, esquites, charcutería, cafés, crepas, pizzas italianas, chilaquiles, tacos, frutas con chocolate, cantaritos y clericot, hamburguesas, sodas italianas con perlas explosivas y aguas de sabor. También buffet italiano (pizzas, pastas, ensaladas y pan), buffet de cazuelas y pozole con flautas. También cotizaciones al 220 229 8404.",
+  "lema": "Barras & Buffets Premium",
+  "descripcion": "Barras para eventos en la ciudad de Oaxaca y alrededores, montadas con sus carritos blancos, sombrillas e iluminación: snacks, Maruchan, mini hot cakes, paletas de hielo, fresas con crema, mesa de postres, esquites, charcutería, cafés, crepas, pizzas italianas, chilaquiles, tacos, sushi, frutas con chocolate, cantaritos y clericot, hamburguesas, sodas italianas con perlas explosivas y aguas de sabor. También buffet italiano (pizzas, pastas, ensaladas y pan), buffet de cazuelas y barra de pozole. También cotizaciones al 220 229 8404.",
   "items": [
    "Más de 20 barras a elegir",
    "Snacks, Maruchan, mini hot cakes y crepas",
    "Pizzas, hamburguesas, tacos y chilaquiles",
+   "Barra de sushi",
    "Charcutería, postres y frutas con chocolate",
    "Cafés, sodas italianas, cantaritos y clericot",
    "Buffet italiano, cazuelas y pozole",
@@ -278,6 +279,11 @@
      "min": 50
     },
     {
+     "n": "Barra de sushi",
+     "pp": 95,
+     "min": 50
+    },
+    {
      "n": "Frutas con chocolate",
      "pp": 45,
      "min": 50
@@ -313,7 +319,7 @@
      "min": 50
     },
     {
-     "n": "Pozole y flautas",
+     "n": "Barra de pozole",
      "pp": 100,
      "min": 50
     }
