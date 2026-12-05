@@ -1,5 +1,59 @@
 [
  {
+  "slug": "salon-gardenias",
+  "nombre": "Salón Gardenias",
+  "tipo": "Salón con arcos y patio",
+  "zona": "Col. Nochebuena, Xoxocotlán",
+  "direccion": "Calle Gardenias, Col. Nochebuena, Santa Cruz Xoxocotlán, Oax.",
+  "mapa_q": "Salón Gardenias, calle Gardenias, Colonia Nochebuena, Santa Cruz Xoxocotlán, Oaxaca",
+  "tel": "+52 951 464 3420",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Infantiles",
+   "Graduaciones",
+   "Empresariales",
+   "Posadas"
+  ],
+  "lema": "El lugar ideal para tu evento",
+  "descripcion": "Salón con arcos, área techada y patio con pista, en la calle de Gardenias, Col. Nochebuena, Xoxocotlán. Contamos con todos los servicios que necesites para tu evento: mobiliario, loza y cristalería, decoración, mesas de dulces y de postres, barra de snacks, alimentos rápidos, banquetería, barra de bebidas con y sin alcohol, música (DJ, mariachi, grupo versátil, violinista), meseros, organizadora de eventos, inflables, animadores y payasos, y foto y video. Cualquiera de nuestros servicios lo podemos llevar a cualquier lugar.",
+  "datos": [
+   [
+    "todos",
+    "Salón con arcos y patio con pista"
+   ],
+   [
+    "cumpleanos",
+    "Banquetería y barra de bebidas"
+   ],
+   [
+    "chispa",
+    "Decoración, mesa de dulces y DJ"
+   ],
+   [
+    "infantiles",
+    "Inflables, animadores y payasos"
+   ],
+   [
+    "pin",
+    "Col. Nochebuena, Xoxocotlán"
+   ]
+  ],
+  "fotos": [
+   "/img/salon-gardenias/f1.webp",
+   "/img/salon-gardenias/f2.webp",
+   "/img/salon-gardenias/f3.webp",
+   "/img/salon-gardenias/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "alberca-tlalixtac",
   "nombre": "Salón con Alberca Tlalixtac",
   "tipo": "Salón con alberca climatizada",
