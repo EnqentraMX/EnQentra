@@ -1,5 +1,59 @@
 [
  {
+  "slug": "alberca-tlalixtac",
+  "nombre": "Salón con Alberca Tlalixtac",
+  "tipo": "Salón con alberca climatizada",
+  "zona": "Tlalixtac de Cabrera",
+  "direccion": "1a Privada de los Compadres 103, entrada a Tlalixtac de Cabrera (a 3 min del crucero de Cd. Administrativa y a 5 min de la parada del Binnibus)",
+  "mapa_q": "1a Privada de los Compadres 103, Tlalixtac de Cabrera, Oaxaca",
+  "tel": "+52 951 171 8219",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Pool party",
+   "Bautizos",
+   "Posadas"
+  ],
+  "lema": "Tu fiesta infantil o reunión familiar con alberca",
+  "descripcion": "Lugar para tu fiesta infantil o reunión familiar con alberca, cualquier día de la semana. Paquete para 50 personas por 10 horas: 50 sillas metálicas, 4 tablones grandes con mantel blanco, $3,500. Paquete para 60 personas por 10 horas: 50 sillas, 5 tablones con mantel, $4,000. Incluye área de cocina con parrilla de gas, área con pantalla de TV e internet, alberca climatizada con energía solar, asador de carnitas, baños y regaderas. El brincolín y el mobiliario adicional se rentan por separado.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 60 personas"
+   ],
+   [
+    "chispa",
+    "Alberca climatizada solar"
+   ],
+   [
+    "calendario",
+    "10 horas de renta, cualquier día"
+   ],
+   [
+    "cumpleanos",
+    "Cocina, asador de carnitas y TV con internet"
+   ],
+   [
+    "pin",
+    "Entrada a Tlalixtac de Cabrera"
+   ]
+  ],
+  "cap": 60,
+  "desde": 3500,
+  "fotos": [
+   "/img/alberca-tlalixtac/f1.webp",
+   "/img/alberca-tlalixtac/f2.webp",
+   "/img/alberca-tlalixtac/f3.webp",
+   "/img/alberca-tlalixtac/f4.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "casa-descanso-arrazola",
   "nombre": "Casa Descanso Arrazola",
   "tipo": "Casa con alberca climatizada",
