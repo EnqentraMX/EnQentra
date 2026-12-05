@@ -1,5 +1,53 @@
 [
  {
+  "slug": "loo-yuxe",
+  "nombre": "Jardín Loo-Yuxe",
+  "tipo": "Jardín con carpa y alberca",
+  "zona": "Villa de Zaachila",
+  "direccion": "Villa de Zaachila, Oaxaca",
+  "mapa_q": "Jardín Loo-Yuxe, Villa de Zaachila, Oaxaca",
+  "tel": "+52 951 244 1127",
+  "lat": null,
+  "lng": null,
+  "facebook": "https://www.facebook.com/1.jardin.real.azul",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Bautizos",
+   "Cumpleaños",
+   "Reuniones familiares",
+   "Pool party",
+   "Posadas"
+  ],
+  "lema": "El encanto para tus fiestas · \"Lugar de arena\"",
+  "descripcion": "Loo-Yuxe, \"Lugar de arena\", es el encanto para tus fiestas en la Villa de Zaachila. Amplio jardín arbolado con carpa grande para tus invitados y alberca. Trabajamos todo para tu evento: desde la limpieza, el adorno, los muebles, la comida, el pastel, recuerditos de mesa, manualidades, loza y más.",
+  "datos": [
+   [
+    "chispa",
+    "Amplio jardín con carpa grande"
+   ],
+   [
+    "todos",
+    "Mobiliario, loza y adorno"
+   ],
+   [
+    "cumpleanos",
+    "Comida, pastel y recuerditos"
+   ],
+   [
+    "pin",
+    "Villa de Zaachila"
+   ]
+  ],
+  "fotos": [
+   "/img/loo-yuxe/f1.webp",
+   "/img/loo-yuxe/f2.webp",
+   "/img/loo-yuxe/f3.webp"
+  ],
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "diverti-fiesta-zaachila",
   "nombre": "Salón Diverti Fiesta",
   "tipo": "Salón infantil con jardín",
