@@ -1,5 +1,58 @@
 [
  {
+  "slug": "diverti-fiesta-zaachila",
+  "nombre": "Salón Diverti Fiesta",
+  "tipo": "Salón infantil con jardín",
+  "zona": "Villa de Zaachila",
+  "direccion": "Privada de Xadani (entre calle Bidoo, esq. Av. Ferrocarril), Barrio de la Soledad, Zaachila, Oax.",
+  "mapa_q": "Salón Diverti Fiesta, Barrio de la Soledad, Zaachila, Oaxaca",
+  "tel": "+52 951 636 6912",
+  "lat": null,
+  "lng": null,
+  "facebook": null,
+  "eventos": [
+   "Infantiles",
+   "Cumpleaños",
+   "Bautizos",
+   "Baby shower",
+   "Reuniones familiares",
+   "Posadas"
+  ],
+  "lema": "Haz de tu evento algo único",
+  "descripcion": "Salón Diverti Fiesta te ofrece lo que necesitas para una celebración inolvidable. Incluye área techada con capacidad para 100 personas, mobiliario para 100 personas más mobiliario infantil, área kids con casita y resbaladilla, área de videojuegos, área de inflable, espacio especial para piñatas, barra de cocina, jardín y sanitarios para dama y caballero.",
+  "datos": [
+   [
+    "usuarios",
+    "Hasta 100 personas"
+   ],
+   [
+    "infantiles",
+    "Área kids, inflable y videojuegos"
+   ],
+   [
+    "todos",
+    "Mobiliario para adultos y niños"
+   ],
+   [
+    "cumpleanos",
+    "Barra de cocina y área de piñatas"
+   ],
+   [
+    "pin",
+    "Barrio de la Soledad, Zaachila"
+   ]
+  ],
+  "cap": 100,
+  "fotos": [
+   "/img/diverti-fiesta-zaachila/f1.webp",
+   "/img/diverti-fiesta-zaachila/f2.webp",
+   "/img/diverti-fiesta-zaachila/f3.webp"
+  ],
+  "logo": "/img/diverti-fiesta-zaachila/logo.webp",
+  "pid": "",
+  "activo": true
+ },
+ {
   "slug": "jardin-la-luz",
   "nombre": "Jardín de Eventos La Luz",
   "tipo": "Jardín con alberca",
