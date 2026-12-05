@@ -66,7 +66,7 @@ NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-lab
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=15"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=16"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -150,13 +150,13 @@ def servicio(v):
     sal = "".join(f'''<a class="card mini" href="/{x["slug"]}/"><div class="portada"><img class="foto" src="{e(x["fotos"][0])}" alt="{e(x["nombre"])}" loading="lazy"></div><div class="info"><h3>{e(x["nombre"])}</h3><div class="zona">{e(x["zona"])}</div></div></a>''' for x in salones)
     cuerpo = f"""<body data-pagina="servicio">{SPRITE}{NAV}
 <section class="p-gal"><div class="pg-track n{min(len(fotos),5)}" id="pg">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(v["nombre"])}, foto {i+1}"{"" if i == 0 else ' loading="lazy"'}></a>' for i, u in enumerate(fotos))}</div>
-<span class="pg-cont"><b id="pg-n">1</b>/<span>{len(fotos)}</span></span><button class="pg-todas" type="button">{ic("camara","ic mini")}Ver las {len(fotos)} fotos</button></section>
+<span class="pg-cont"><b id="pg-n">1</b>/<span id="pg-t">{len(fotos)}</span></span><button class="pg-todas" type="button">{ic("camara","ic mini")}Ver las {len(fotos)} fotos</button></section>
 <section class="p-cab"><div class="wrap"><div class="migas"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / {e(v["categoria"])}</div>
 <div class="p-titulo">{f'<img class="p-logo" src="{e(v["logo"])}" alt="Logo de {e(v["nombre"])}">' if v.get("logo") else ""}<div><h1>{e(v["nombre"])}</h1><p class="lema">{e(v["lema"])}</p></div></div>
 <div class="p-meta"><span>{e(v["tipo"])}</span><span>{ic("pin","ic mini")}{e(v["zona"])}</span></div></div></section>
 <div class="wrap p-cuerpo"><div>
 {f'<div class="bloque cotiza" id="cotiza"><div class="b-head"><h2>{e(v["cotiza"]["titulo"])}</h2><span class="cuenta">Precio estimado</span></div><div id="cz"></div></div><script>window.COTIZA={json.dumps(v["cotiza"], ensure_ascii=False)};window.PROV={json.dumps({"nombre": v["nombre"], "tel": tel}, ensure_ascii=False)};</script>' if v.get("cotiza") else ""}
-<div class="bloque"><h2>Qué ofrecen</h2><ul class="incluye">{items}</ul></div>
+<div class="bloque"><h2>Qué ofrecen</h2><ul class="incluye" id="sv-items">{items}</ul></div>
 <div class="bloque"><h2>Sobre {e(v["nombre"])}</h2><p id="sobre-txt" class="corto">{e(v["descripcion"])}</p><button class="leer" type="button" hidden>Leer más</button></div>
 </div>
 <aside class="reserva"><div class="top"><span class="top-ic">{ic("whatsapp")}</span><div><h3>Cotiza sin compromiso</h3><p>Escríbeles directo por WhatsApp con la fecha y el número de invitados.</p></div></div>
@@ -286,6 +286,8 @@ def main():
     for s in SALONES:
         if s.get("activo"):
             (PUB / "d" / f'{s["slug"]}.json').write_text(json.dumps({k: s.get(k) for k in ("slug", "nombre", "tel", "fotos", "recientes", "ocupadas", "descripcion", "cap", "desde", "facebook", "instagram")}, ensure_ascii=False), encoding="utf-8")
+    for v in SERVICIOS:
+        (PUB / "d" / f'{v["slug"]}.json').write_text(json.dumps({"servicio": True, **{k: v.get(k) for k in ("slug", "nombre", "tel", "fotos", "descripcion", "facebook", "instagram", "items", "cotiza")}}, ensure_ascii=False), encoding="utf-8")
     (PUB / "d" / "_lista.json").write_text(json.dumps([{"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "pagado": s.get("pagado")} for s in SALONES if s.get("activo")], ensure_ascii=False), encoding="utf-8")
     for v in SERVICIOS:
         d = PUB / "servicios" / v["slug"]; d.mkdir(parents=True, exist_ok=True)

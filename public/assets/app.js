@@ -236,6 +236,15 @@ async function aplicaPanel(){
   const br=document.getElementById('b-recientes');
   if(br&&d.recientes){br.hidden=!d.recientes.length; br.querySelector('.eventos').innerHTML=d.recientes.map(r=>`<article class="evento"><img src="${esc(r.foto)}" alt="${esc(r.tipo)}" loading="lazy"><div><span class="ev-tipo">${icon(EVI[r.tipo]||'todos','ic mini')}${esc(r.tipo)}</span><b>${esc(r.texto)}</b><small>${esc(r.fecha)}</small></div></article>`).join('');}
 }
+async function aplicaServicio(){
+  const slug=location.pathname.split('/')[2]; if(!slug) return;
+  const d=await conTiempo(fetch('/api/s/'+slug).then(r=>r.ok?r.json():null).catch(()=>null),2500); if(!d) return;
+  const g=document.getElementById('pg');
+  if(g&&d.fotos&&d.fotos.length){g.className='pg-track n'+Math.min(d.fotos.length,5); g.innerHTML=d.fotos.map((u,i)=>`<a href="${esc(u)}" data-lb><img src="${esc(u)}" alt="foto ${i+1}"${i?' loading="lazy"':''}></a>`).join(''); const t=document.getElementById('pg-t'); if(t) t.textContent=d.fotos.length;}
+  const st=document.getElementById('sobre-txt'); if(st&&d.descripcion) st.textContent=d.descripcion;
+  const ul=document.getElementById('sv-items'); if(ul&&d.items&&d.items.length) ul.innerHTML=d.items.map(x=>`<li>${icon('chispa')}<span>${esc(x)}</span></li>`).join('');
+  if(d.cotiza&&window.COTIZA) window.COTIZA=d.cotiza;
+}
 async function aplicaResumen(){
   const r=await conTiempo(fetch('/api/resumen').then(x=>x.ok?x.json():null).catch(()=>null),1500); if(!r||!window.SALONES) return;
   window.SALONES.forEach(s=>{const o=r[s.slug]; if(!o) return; if(o.foto) s.foto=o.foto; if(o.cap) s.cap=o.cap; if(o.desde) s.desde=o.desde;});
@@ -299,6 +308,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   document.querySelectorAll('.luces').forEach(luces);
   if(document.body.dataset.pagina==='home') iniciaHome();
   if(document.body.dataset.pagina==='perfil') iniciaPerfil();
+  if(document.body.dataset.pagina==='servicio') await aplicaServicio();
   if(document.body.dataset.pagina==='servicio') cotizador();
   if(document.body.dataset.pagina==='servicio'){
     const pg=document.getElementById('pg'), n=document.getElementById('pg-n');

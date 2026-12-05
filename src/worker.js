@@ -17,6 +17,22 @@ function limpia(d, slug) {
     cap: num(d.cap), desde: num(d.desde),
     facebook: url(d.facebook), instagram: url(d.instagram),
     t: Date.now(),
+    ...(d.servicio ? limpiaServ(d) : {}),
+  };
+}
+const pr = v => { const n = Number(v); return Number.isFinite(n) && n >= 0 && n < 1e6 ? Math.round(n) : 0; };
+function limpiaServ(d) {
+  const c = d.cotiza && typeof d.cotiza === "object" ? d.cotiza : null;
+  const it = x => ({ n: txt(x && x.n, 70), pp: pr(x && x.pp), p: pr(x && x.p), min: pr(x && x.min), on: !!(x && x.on), cant: !!(x && x.cant), txt: txt(x && x.txt, 50) });
+  return {
+    servicio: true,
+    items: (Array.isArray(d.items) ? d.items : []).map(x => txt(x, 90)).filter(Boolean).slice(0, 14),
+    cotiza: c ? {
+      titulo: txt(c.titulo, 40) || "Arma tu pedido", inv: pr(c.inv) || 50, base_t: txt(c.base_t, 60), base_uno: !!c.base_uno,
+      base: (Array.isArray(c.base) ? c.base : []).map(it).filter(x => x.n).slice(0, 30),
+      elige: c.elige && Array.isArray(c.elige.opciones) ? { t: txt(c.elige.t, 60), max: Math.min(pr(c.elige.max) || 1, 60), opciones: c.elige.opciones.map(x => txt(x, 50)).filter(Boolean).slice(0, 80) } : undefined,
+      extras: (Array.isArray(c.extras) ? c.extras : []).map(it).filter(x => x.n).slice(0, 30),
+    } : undefined,
   };
 }
 
@@ -39,7 +55,7 @@ export default {
           const sobran = [...viejo.fotos, ...viejo.recientes.map(r => r.foto)].filter(x => x.startsWith("/api/img/") && !usadas.has(x));
           await Promise.all(sobran.map(x => env.PANEL.delete("img:" + x.split("/").slice(3).join("/"))));
           const res = (await env.PANEL.get("resumen", "json")) || {};
-          res[slug] = { foto: nuevo.fotos[0] || null, cap: nuevo.cap, desde: nuevo.desde };
+          if (!nuevo.servicio) res[slug] = { foto: nuevo.fotos[0] || null, cap: nuevo.cap, desde: nuevo.desde };
           await env.PANEL.put("resumen", JSON.stringify(res));
           return J({ ok: true });
         }

@@ -70,11 +70,14 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 .cargando{opacity:.6;pointer-events:none}
 .toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--jade);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;z-index:50;transition:transform .3s}
 .toast.ver{transform:translate(-50%,0)}
+.pr{display:grid;grid-template-columns:1fr 92px 34px;gap:6px;align-items:center;margin-top:10px}
+.pr input,.pr select{padding:10px;font-size:15px}.pr .u{grid-column:1/3;font-size:13px;padding:8px}.pr button{border:0;background:#f6e3da;color:#b3261e;border-radius:10px;height:42px;font-weight:800}
+.pr+.pr{border-top:1px dashed var(--linea);padding-top:10px}
 </style></head>
 <body>
 <header><div class="top"><div class="marca">en<b>q</b>entra · panel</div><a class="ver" id="ver" target="_blank" rel="noopener">Ver mi página ↗</a></div>
 <h1 id="nombre">Cargando…</h1>
-<nav class="tabs"><button data-t="fechas" class="on">📅 Fechas</button><button data-t="fotos">📸 Fotos</button><button data-t="eventos">🎉 Eventos</button><button data-t="datos">✏️ Datos</button></nav></header>
+<nav class="tabs"><button data-t="fechas" class="on">📅 Fechas</button><button data-t="fotos">📸 Fotos</button><button data-t="eventos">🎉 Eventos</button><button data-t="precios" hidden>💲 Precios</button><button data-t="datos">✏️ Datos</button></nav></header>
 
 <main id="app">
 <section id="fechas" class="on"><p class="ayuda">Toca un día para marcarlo como <b>ocupado</b>. Tócalo otra vez para liberarlo. Tus clientes lo ven en tu calendario.</p>
@@ -94,9 +97,15 @@ textarea{min-height:150px;resize:vertical;line-height:1.45}
 <label for="ev-txt">Título</label><input id="ev-txt" maxlength="90" placeholder="XV años de Valeria">
 <button class="btn" id="ev-add">Agregar evento</button></div></section>
 
+<section id="precios"><p class="ayuda">Estos son los productos y precios que ven tus clientes en tu cotizador. Cambia nombres y precios, agrega o quita lo que quieras.</p>
+<div class="card"><b id="pb-t">Servicios</b><div id="pbase"></div><button class="btn sec" id="padd-b" type="button">＋ Agregar servicio</button></div>
+<div class="card" id="pel-c" style="margin-top:12px"><b id="pel-t">Opciones a elegir</b><p class="nota">Una opción por renglón. Para un subtítulo empieza el renglón con #</p><textarea id="pel" style="min-height:220px"></textarea></div>
+<div class="card" style="margin-top:12px"><b>Extras</b><div id="pext"></div><button class="btn sec" id="padd-x" type="button">＋ Agregar extra</button></div></section>
+
 <section id="datos"><div class="card">
 <label for="d-desc">Descripción</label><textarea id="d-desc" maxlength="1500"></textarea>
-<div class="fila"><div><label for="d-cap">Capacidad (personas)</label><input id="d-cap" type="number" inputmode="numeric" min="1"></div>
+<div id="sv-it" hidden><label for="d-items">Qué ofreces (uno por renglón)</label><textarea id="d-items"></textarea></div>
+<div class="fila" id="d-capdesde"><div><label for="d-cap">Capacidad (personas)</label><input id="d-cap" type="number" inputmode="numeric" min="1"></div>
 <div><label for="d-desde">Precio desde ($)</label><input id="d-desde" type="number" inputmode="numeric" min="1" placeholder="Opcional"></div></div>
 <label for="d-fb">Facebook (enlace)</label><input id="d-fb" type="url" placeholder="https://facebook.com/…">
 <label for="d-ig">Instagram (enlace)</label><input id="d-ig" type="url" placeholder="https://instagram.com/…">
@@ -117,6 +126,10 @@ try{const r=await fetch('/api/auth',{method:'POST',headers:H}); if(!r.ok) return
 const base=await fetch('/d/'+slug+'.json').then(r=>r.json());
 const extra=await fetch('/api/s/'+slug,{cache:'no-store'}).then(r=>r.json()).catch(()=>null);
 const D=Object.assign({fotos:[],recientes:[],ocupadas:[],descripcion:'',cap:null,desde:null,facebook:'',instagram:''},base,extra||{});
+const SV=!!base.servicio;
+if(SV){ document.querySelectorAll('[data-t=fechas],[data-t=eventos]').forEach(b=>b.remove()); $('#fechas').remove(); $('#eventos').remove();
+  const bp=$('[data-t=precios]'); bp.hidden=false; bp.classList.add('on'); $('#precios').classList.add('on'); $('#d-capdesde').remove(); $('#sv-it').hidden=false;
+  document.querySelector('#fotos .ayuda').innerHTML='Máximo <b>8 fotos</b>. La primera es la <b>portada</b>. Usa fotos de tus montajes y tu comida con buena luz.'; }
 for(const k of ['fotos','recientes','ocupadas']) if(!Array.isArray(D[k])) D[k]=[];
 for(const k of ['descripcion','facebook','instagram']) if(D[k]==null) D[k]='';
 $('#nombre').textContent=D.nombre||base.nombre; $('#ver').href='/'+slug+'/'; document.title='Panel · '+base.nombre;
@@ -128,7 +141,7 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.que
 
 // Calendario
 const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-const ocu=new Set(D.ocupadas), hoy=new Date(); hoy.setHours(0,0,0,0);
+const ocu=new Set(D.ocupadas||[]), hoy=new Date(); hoy.setHours(0,0,0,0);
 let vista=new Date(hoy.getFullYear(),hoy.getMonth(),1);
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 function cal(){
@@ -141,7 +154,7 @@ function cal(){
   const fut=[...ocu].filter(k=>k>=iso(hoy)).length; $('#cuenta').textContent=fut?`${fut} ${fut===1?'fecha ocupada':'fechas ocupadas'} de hoy en adelante`:'Aún no marcas fechas ocupadas';
   $('#ant').disabled=vista<=new Date(hoy.getFullYear(),hoy.getMonth(),1);
 }
-$('#ant').onclick=()=>{vista.setMonth(vista.getMonth()-1);cal();}; $('#sig').onclick=()=>{vista.setMonth(vista.getMonth()+1);cal();}; cal();
+if(!SV){$('#ant').onclick=()=>{vista.setMonth(vista.getMonth()-1);cal();}; $('#sig').onclick=()=>{vista.setMonth(vista.getMonth()+1);cal();}; cal();}
 
 // Reducir y subir fotos
 async function reduce(file,max=1600){
@@ -172,7 +185,7 @@ function evs(){
   $('#levs').innerHTML=D.recientes.map((r,i)=>`<div class="ev"><img src="${r.foto}" alt=""><div><span class="tipo">${r.tipo}</span><b>${r.texto.replace(/</g,'&lt;')}</b><small>${(r.fecha||'').replace(/</g,'&lt;')}</small></div><button data-x="${i}">Borrar</button></div>`).join('');
   $('#levs').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{if(!confirm('¿Borrar este evento?'))return;D.recientes.splice(+b.dataset.x,1);cambio();evs();});
 }
-$('#ev-fecha').value=meses[hoy.getMonth()].replace(/^./,c=>c.toUpperCase())+' '+hoy.getFullYear();
+if(!SV){$('#ev-fecha').value=meses[hoy.getMonth()].replace(/^./,c=>c.toUpperCase())+' '+hoy.getFullYear();
 $('#ev-add').onclick=async()=>{
   const f=$('#ev-foto').files[0], t=$('#ev-txt').value.trim(); if(!f) return alert('Elige una foto del evento.'); if(!t) return alert('Escribe un título corto.');
   const b=$('#ev-add'); b.disabled=true; b.textContent='Subiendo…';
@@ -180,16 +193,34 @@ $('#ev-add').onclick=async()=>{
   catch(err){alert('No se pudo subir la foto: '+err.message);}
   b.disabled=false; b.textContent='Agregar evento';
 };
-evs();
+evs();}
 
 // Datos
-const campos={desc:'descripcion',cap:'cap',desde:'desde',fb:'facebook',ig:'instagram'};
+const campos=SV?{desc:'descripcion',fb:'facebook',ig:'instagram'}:{desc:'descripcion',cap:'cap',desde:'desde',fb:'facebook',ig:'instagram'};
+if(SV){ const C=D.cotiza=D.cotiza||{titulo:'Arma tu pedido',inv:50,base:[],extras:[]}; C.base=C.base||[]; C.extras=C.extras||[];
+  $('#d-items').value=(D.items||[]).join('\n'); $('#d-items').oninput=cambio;
+  if(C.base_t) $('#pb-t').textContent=C.base_t;
+  if(C.elige){ $('#pel-t').textContent=C.elige.t+' (máximo '+C.elige.max+')'; $('#pel').value=C.elige.opciones.join('\n'); $('#pel').oninput=cambio; } else $('#pel-c').remove();
+  const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fila=(x,k,i)=>{const u=x.pp?'pp':(x.p||!x.txt)?'p':'txt', val=x.pp||x.p||'';
+    return `<div class="pr" data-k="${k}" data-i="${i}"><input class="n" value="${esc(x.n)}" placeholder="Nombre"><input class="v" type="number" inputmode="numeric" min="0" value="${val}" placeholder="$"${u==='txt'?' disabled':''}><button type="button" class="x" aria-label="Quitar">✕</button>
+      <select class="u"><option value="pp"${u==='pp'?' selected':''}>por persona</option><option value="p"${u==='p'?' selected':''}>precio fijo${x.cant?' (por pieza)':''}</option><option value="txt"${u==='txt'?' selected':''}>pregunta precio</option></select></div>`;};
+  function pinta(){ $('#pbase').innerHTML=C.base.map((x,i)=>fila(x,'base',i)).join(''); $('#pext').innerHTML=C.extras.map((x,i)=>fila(x,'extras',i)).join(''); }
+  function lee(){ ['base','extras'].forEach(k=>{ document.querySelectorAll(`.pr[data-k=${k}]`).forEach(r=>{ const x=C[k][+r.dataset.i]; x.n=r.querySelector('.n').value.trim(); const u=r.querySelector('.u').value, v=Math.max(0,+r.querySelector('.v').value||0);
+      x.pp=u==='pp'?v:0; x.p=u==='p'?v:0; x.txt=u==='txt'?'Pregunta precio':''; r.querySelector('.v').disabled=u==='txt'; }); });
+    C.base=C.base.filter(x=>x.n); C.extras=C.extras.filter(x=>x.n); }
+  ['#pbase','#pext'].forEach(id=>{ const el=$(id); el.addEventListener('input',()=>{lee();cambio();}); el.addEventListener('change',()=>{lee();cambio();});
+    el.addEventListener('click',e=>{const b=e.target.closest('.x'); if(!b) return; const r=b.closest('.pr'); C[r.dataset.k].splice(+r.dataset.i,1); pinta(); cambio();}); });
+  $('#padd-b').onclick=()=>{C.base.push({n:'Nuevo servicio',pp:0,p:0,min:0}); pinta(); cambio();};
+  $('#padd-x').onclick=()=>{C.extras.push({n:'Nuevo extra',p:0}); pinta(); cambio();};
+  pinta(); window.__leeSV=()=>{ lee(); D.items=$('#d-items').value.split('\n').map(x=>x.trim()).filter(Boolean); if(C.elige) C.elige.opciones=$('#pel').value.split('\n').map(x=>x.trim()).filter(Boolean); };
+}
 for(const [id,k] of Object.entries(campos)){const el=$('#d-'+id); el.value=D[k]??''; el.oninput=cambio;}
 
 // Guardar
 gu.onclick=async()=>{
   for(const [id,k] of Object.entries(campos)) D[k]=$('#d-'+id).value.trim();
-  D.ocupadas=[...ocu]; gu.disabled=true; est.textContent='Guardando…'; est.className='';
+  if(SV&&window.__leeSV) window.__leeSV(); else D.ocupadas=[...ocu]; gu.disabled=true; est.textContent='Guardando…'; est.className='';
   try{const r=await fetch('/api/s/'+slug,{method:'POST',headers:{...H,'content-type':'application/json'},body:JSON.stringify(D)}); if(!r.ok) throw 0;
     sucio=false; est.textContent='Todo guardado ✓'; const t=$('#toast'); t.classList.add('ver'); setTimeout(()=>t.classList.remove('ver'),2500);}
   catch(e){est.textContent='No se guardó. Revisa tu internet e intenta de nuevo.'; est.className='pend'; gu.disabled=false;}
