@@ -7,7 +7,7 @@ PUB = RAIZ / "public"
 SALONES = json.loads((RAIZ / "data" / "salones.json").read_text(encoding="utf-8"))
 SERVICIOS = json.loads((RAIZ / "data" / "servicios.json").read_text(encoding="utf-8"))
 SERV_F = [v for v in SERVICIOS if v.get("fotos")]  # con fotos: los que se muestran en tarjetas
-CATS = [("chispa","DJ y audio"),("corazon","Decoración"),("todos","Mobiliario y carpas"),("cumpleanos","Banquetes y snacks"),("camara","Foto y video"),("infantiles","Inflables y show"),("estrella","Pasteles y postres"),("bodas","Flores y arreglos")]
+CATS = [("chispa","DJ y audio"),("corazon","Decoración"),("todos","Mobiliario y carpas"),("cumpleanos","Banquetes y snacks"),("camara","Foto y video"),("infantiles","Inflables y show"),("estrella","Pasteles y postres"),("bodas","Flores y arreglos"),("xv","Novias y belleza")]
 DEMO = json.loads((RAIZ / "data" / "demo.json").read_text(encoding="utf-8"))
 DOMINIO = "https://enqentramx.com"
 WA_VENTAS = "529511836468"  # mismo WhatsApp que LicLink
