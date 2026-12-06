@@ -6,6 +6,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PUB = RAIZ / "public"
 SALONES = json.loads((RAIZ / "data" / "salones.json").read_text(encoding="utf-8"))
 SERVICIOS = json.loads((RAIZ / "data" / "servicios.json").read_text(encoding="utf-8"))
+SERV_F = [v for v in SERVICIOS if v.get("fotos")]  # con fotos: los que se muestran en tarjetas
 CATS = [("chispa","DJ y audio"),("corazon","Decoración"),("todos","Mobiliario y carpas"),("cumpleanos","Banquetes y snacks"),("camara","Foto y video"),("infantiles","Inflables y show"),("estrella","Pasteles y postres"),("bodas","Flores y arreglos")]
 DEMO = json.loads((RAIZ / "data" / "demo.json").read_text(encoding="utf-8"))
 DOMINIO = "https://enqentramx.com"
@@ -136,9 +137,10 @@ def prov_card(v):
     return f'''<a class="prov" href="/servicios/{v["slug"]}/"><img src="{e(v["fotos"][0])}" alt="{e(v["nombre"])}" loading="lazy"><div><small>{e(v["categoria"])}</small><b>{e(v["nombre"])}</b><span>{e(v["lema"])}</span></div></a>'''
 
 def servs_home():
-    cards = "".join(f'''<a class="card mini" href="/servicios/{v["slug"]}/"><div class="portada"><img class="foto" src="{e(v["fotos"][0])}" alt="{e(v["nombre"])}" loading="lazy">{f'<img class="logo-mini" src="{e(v["logo"])}" alt="">' if v.get("logo") else ""}</div><div class="info"><h3>{e(v["nombre"])}</h3><div class="zona">{e(v["categoria"])}</div><div class="linea">{e(v["lema"])}</div></div></a>''' for v in SERVICIOS)
+    cards = "".join(f'''<a class="card mini" href="/servicios/{v["slug"]}/"><div class="portada"><img class="foto" src="{e(v["fotos"][0])}" alt="{e(v["nombre"])}" loading="lazy">{f'<img class="logo-mini" src="{e(v["logo"])}" alt="">' if v.get("logo") else ""}</div><div class="info"><h3>{e(v["nombre"])}</h3><div class="zona">{e(v["categoria"])}</div><div class="linea">{e(v["lema"])}</div></div></a>''' for v in SERV_F)
     hay = {v["categoria"] for v in SERVICIOS}
-    cats = "".join(f'<div class="cat{" si" if n in hay else ""}">{ic(i)}<b>{n}</b><small>{sum(v["categoria"]==n for v in SERVICIOS) or "Próximamente"}{" proveedor" if n in hay else ""}</small></div>' for i, n in CATS)
+    cuenta = lambda n: sum(v["categoria"] == n for v in SERVICIOS)
+    cats = "".join(f'<div class="cat{" si" if n in hay else ""}">{ic(i)}<b>{n}</b><small>{(str(cuenta(n)) + (" proveedores" if cuenta(n) > 1 else " proveedor")) if n in hay else "Próximamente"}</small></div>' for i, n in CATS)
     return (f'<div class="fs-track serv-track">{cards}</div>' if cards else "") + f'<div class="cats">{cats}</div>'
 
 def servicio(v):
@@ -148,13 +150,25 @@ def servicio(v):
     fb = f'<a class="btn borde" href="{e(v["facebook"])}" target="_blank" rel="noopener">{ic("facebook")}Facebook</a>' if v.get("facebook") else ""
     salones = [x for x in SALONES if x.get("activo") and x.get("fotos")][:6]
     sal = "".join(f'''<a class="card mini" href="/{x["slug"]}/"><div class="portada"><img class="foto" src="{e(x["fotos"][0])}" alt="{e(x["nombre"])}" loading="lazy"></div><div class="info"><h3>{e(x["nombre"])}</h3><div class="zona">{e(x["zona"])}</div></div></a>''' for x in salones)
+    logo = f'<img class="p-logo" src="{e(v["logo"])}" alt="Logo de {e(v["nombre"])}">' if v.get("logo") else ""
+    meta = f'<div class="p-titulo">{logo}<div><h1>{e(v["nombre"])}</h1><p class="lema">{e(v["lema"])}</p></div></div><div class="p-meta"><span>{e(v["tipo"])}</span><span>{ic("pin","ic mini")}{e(v["zona"])}</span></div>'
+    migas = f'<div class="migas"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / {e(v["categoria"])}</div>'
+    if not fotos:  # perfil de muestra (sin activar)
+        cabeza = f'<section class="p-hero"><div class="fondo"></div><div class="wrap">{migas}{meta}</div></section>'
+        bloqueo = f'''<div class="dueno-banner"><div class="db-ic">{ic("verificado")}</div><div><h3>¿Este es tu negocio?</h3><p>Actívalo: sube tus fotos, paquetes y redes, y recibe clientes directo en tu WhatsApp.</p></div>
+<a class="btn rosa" data-ventas target="_blank" rel="noopener">Activar mi perfil {ic("flecha","ic mini")}</a></div>
+<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("candado","ic mini")}Bloqueada</span></div>
+<div class="galeria bloqueada"><div></div><div></div><div></div><div></div><div></div>
+<div class="candado">{ic("candado")}<b>Fotos próximamente</b><span>Se publican cuando el proveedor activa su perfil</span></div></div></div>'''
+    else:
+        cabeza = None; bloqueo = ""
     cuerpo = f"""<body data-pagina="servicio">{SPRITE}{NAV}
-<section class="p-gal"><div class="pg-track n{min(len(fotos),5)}" id="pg">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(v["nombre"])}, foto {i+1}"{"" if i == 0 else ' loading="lazy"'}></a>' for i, u in enumerate(fotos))}</div>
+{cabeza or f'''<section class="p-gal"><div class="pg-track n{min(len(fotos),5)}" id="pg">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(v["nombre"])}, foto {i+1}"{"" if i == 0 else ' loading="lazy"'}></a>' for i, u in enumerate(fotos))}</div>
 <span class="pg-cont"><b id="pg-n">1</b>/<span id="pg-t">{len(fotos)}</span></span><button class="pg-todas" type="button">{ic("camara","ic mini")}Ver las {len(fotos)} fotos</button></section>
 <section class="p-cab"><div class="wrap"><div class="migas"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / {e(v["categoria"])}</div>
 <div class="p-titulo">{f'<img class="p-logo" src="{e(v["logo"])}" alt="Logo de {e(v["nombre"])}">' if v.get("logo") else ""}<div><h1>{e(v["nombre"])}</h1><p class="lema">{e(v["lema"])}</p></div></div>
-<div class="p-meta"><span>{e(v["tipo"])}</span><span>{ic("pin","ic mini")}{e(v["zona"])}</span></div></div></section>
-<div class="wrap p-cuerpo"><div>
+<div class="p-meta"><span>{e(v["tipo"])}</span><span>{ic("pin","ic mini")}{e(v["zona"])}</span></div></div></section>'''}
+<div class="wrap p-cuerpo"><div>{bloqueo}
 {f'<div class="bloque cotiza" id="cotiza"><div class="b-head"><h2>{e(v["cotiza"]["titulo"])}</h2><span class="cuenta">Precio estimado</span></div><div id="cz"></div></div><script>window.COTIZA={json.dumps(v["cotiza"], ensure_ascii=False)};window.PROV={json.dumps({"nombre": v["nombre"], "tel": tel}, ensure_ascii=False)};</script>' if v.get("cotiza") else ""}
 <div class="bloque"><h2>Qué ofrecen</h2><ul class="incluye" id="sv-items">{items}</ul></div>
 <div class="bloque"><h2>Sobre {e(v["nombre"])}</h2><p id="sobre-txt" class="corto">{e(v["descripcion"])}</p><button class="leer" type="button" hidden>Leer más</button></div>
@@ -207,7 +221,7 @@ def perfil(s, todos):
         resen = f'''<div class="bloque resenas"><div class="g"><div class="logoG">{ic("google")}</div><div><h2 style="margin:0">Reseñas en Google</h2>
 <div class="estrellas">{ic("estrella")*5}</div><p>Opiniones reales de quienes ya celebraron aquí.</p></div></div>
 <a class="btn borde" href="{e(resenas)}" target="_blank" rel="noopener">Leer reseñas {ic("flecha","ic mini")}</a></div>'''
-        dueno = f'''<div class="bloque provs"><h2>Proveedores para tu evento</h2><p>Complementa tu evento en {e(s["zona"])} con estos proveedores de Oaxaca.</p><div class="prov-lista">{"".join(prov_card(v) for v in SERVICIOS[:4])}</div>
+        dueno = f'''<div class="bloque provs"><h2>Proveedores para tu evento</h2><p>Complementa tu evento en {e(s["zona"])} con estos proveedores de Oaxaca.</p><div class="prov-lista">{"".join(prov_card(v) for v in SERV_F[:4])}</div>
 <a class="enlace" data-ventas-s target="_blank" rel="noopener">¿Das servicios para eventos? Anúnciate aquí {ic("flecha","ic mini")}</a></div>'''
     else:
         galeria = f'''<div class="bloque"><div class="b-head"><h2>Galería</h2><span class="cuenta">{ic("candado","ic mini")}Bloqueada</span></div>

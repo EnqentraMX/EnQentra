@@ -63,10 +63,10 @@ def pagina_salon(s):
     lema = s.get("lema") or f'El lugar para tu próximo evento en {s["zona"]}'
 
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS.replace('{fs}', str(fs))}</style></head><body>
-<div class="izq"><div class="marca"><div class="logo">{MARCA}<span class="wm">en<b>q</b>entra</span></div><span class="tag">SALONES EN OAXACA</span></div>
+<div class="izq"><div class="marca"><div class="logo">{MARCA}<span class="wm">en<b>q</b>entra</span></div><span class="tag">{"SERVICIOS PARA EVENTOS" if s.get("categoria") else "SALONES EN OAXACA"}</span></div>
 <h1>{e(n)}</h1><p class="sub">{e(sub)}</p>
 <p class="lema">“{e(lema)}”</p>
-<span class="cta">{"Ver fotos y preguntar fecha" if foto and foto.startswith("/") else "Ver salón y preguntar fecha"} →</span>
+<span class="cta">{("Ver perfil y cotizar" if s.get("categoria") else "Ver fotos y preguntar fecha" if foto and foto.startswith("/") else "Ver salón y preguntar fecha")} →</span>
 <div class="pie"><span>{WA}{tel_bonito(s["tel"])}</span><span>{PIN}{e(s["zona"])}</span></div></div>
 <div class="der">{der}{logo}</div>
 <script src="file://{PUB}/assets/app.js"></script>
