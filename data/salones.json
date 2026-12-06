@@ -3085,10 +3085,33 @@
   ],
   "facebook": "",
   "pid": "ChIJvaIsIbkjx4URxZemyXuW75k",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0594107,
-  "lng": -96.6925142
+  "lng": -96.6925142,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUizdkVZlFMlz9_wfODOz3_yMArjFq1xho1LwXRNM7Wxh-3bDRY1B9licas3-mFSXUcXw388delxyLgsV3JS6UNT23KdIK9ncZ_g24JUdSoDfmkx8Nems5LoK2gVrGiDw6KLzZ=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Garden Santo Domingo es un jardín de eventos en Santa Lucía del Camino, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Lucía del Camino"
+   ]
+  ]
  },
  {
   "slug": "jardin-de-fiestas-el-campanario",
@@ -3106,10 +3129,33 @@
   ],
   "facebook": "",
   "pid": "ChIJV1L8A7Ijx4URhz54L6Qd6og",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0501024,
-  "lng": -96.701504
+  "lng": -96.701504,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZ8hQFIKNj8VEqFZeQ-fHKN3gXpjObRGQGkIOsUlVgc-vquu4xeSYPSjOiFHDF2Sq8x53l0BMPAOxX8m4w7DirVTLDUsDVsV_OAXYu-gcyhiXCxIaKDsL77Kq_LZmMjwSp4Bup_w=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Jardín de Fiestas El Campanario es un jardín de eventos en Santa Lucía del Camino, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Lucía del Camino"
+   ]
+  ]
  },
  {
   "slug": "quinta-los-laureles",
@@ -3127,10 +3173,34 @@
   ],
   "facebook": "",
   "pid": "ChIJM2B7GJUix4UR8pt-5Vtg_5w",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.016015,
-  "lng": -96.7293617
+  "lng": -96.7293617,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QEKvJ7YptjH8V2p_NMy2YXBmdqwnxN2XJkA9WD97PJwIWC2OBaxGCBqs490MRbVgUyrsa3YjucHeWg_1JTIzOtZ1QgCBo6aWk8J53Xu6QqUWYeTuuyxQ2fuJgZLgQWdD0HEVc9=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2KkrNurfk9XSk7y8Apvy5HfUmQAVkmaXKv23eyM_s5OQ623VW8DWIkqgXwCjXBp3rXd-tKJ__oxI8MPRtG2Yh26fm1buL2Pp2V5hLTxhype6QwIe4FyHpVAdBIZKrpp9aUXTEog=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Quinta Los Laureles es un quinta para eventos en Santa Cruz Xoxocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Cruz Xoxocotlán"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-lidxi-guie",
@@ -3148,10 +3218,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ3SJ1qLtVlYUR_nB4n__My8A",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4326025,
-  "lng": -95.0371094
+  "lng": -95.0371094,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlIBR34pBxrPOf6IcJfwI8xq_hVICgFajFJ8yzq1uMs4Le_47INRWyYmCBTQS8BNGrrWLJ0NCeVkFFQJYEoj70qjr_gDow1sCJWEN3JiZwxHsg2EWLB2NGdXu-egMkvFmHcd46=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TUfBVxqoeMyQ1jJsiXLCtv3KRCQ4yQydXdvvoz3neO-P1Tn8kc1YmdNZWGWBvUs94aWp9Gxe5NF4ReNszebrqzB1ypHiLa9_1Wi_kShcN1w6ZevJsX85WR4qC3n8-UBXzbmfxpV3v-XoqL=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7hkK8zDZOHBeQJE-qH12cDCEuZN3GF8C8yD5gYtqTM2Ld6W0xsjiF2xyo-3xxPl0wXuZke32622ceWo-NWVhXVf8vgJfQIS2RQqgKnrWWUdn5basmnM4hxg2P3JAut4szQSGf70rP4K7R=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Salón de Eventos Lidxi Guié es un salón de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "las-palmas-salon-de-eventos-y-alberca",
@@ -3169,10 +3264,34 @@
   ],
   "facebook": "",
   "pid": "ChIJl7PNe6dVlYURVp0AM4jRvkk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4503911,
-  "lng": -95.0019173
+  "lng": -95.0019173,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1i7ji5CcivWlndEO6iCLjO-m5jhhBd0rpucFZzTX8oJace3pvFm_WnUTG6JnpPFBZBtwfNwpXR1Yzyk-eV2kQdh5b4J0cRYWnhAGe-MA_c3ur2q6gvjFB1psbPglTaAGkQEqr=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RvFN926NcGu0mxHFevJIpkvokWDLz5nqAaMBU1UKQuuN8u4fBNjPuBtmvKqvdM1IBFCz1lvw8Q0AYvFR7B2_bFkWFUQ_IK6CoZCqUSlofPffF2P0KmiPnHVBQjnjZ0vkNFHGGXzg=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Las Palmas Salón de Eventos y Alberca es un salón con alberca en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón con alberca"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-castillo",
@@ -3190,10 +3309,34 @@
   ],
   "facebook": "",
   "pid": "ChIJA3FTNgBVlYURDLs-Xq3_gZM",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4268225,
-  "lng": -95.0226595
+  "lng": -95.0226595,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sm_vc6Z17ehWP3I-IHPQsO3JAbtPKoJnsnxWopBHFtyJ2xqY7FrXGi3QnEwiXzdfoIGOT8JldEMf5_xfbj1hkzaRWC-_qVufonA6ruuutJYraOBkhUFg5NjZ2sF-q_lVzuJ__7cW3dD5GJ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tq-jvvVF1irrZ_-Zg1GxWBvBLdr7o6DB0FavfxyjT-SgTDuvJqAJ1Dc_hGsj4aAMQ4jDAmgYZYom6iiW-9QQQw1neQ6toHkyTQTmeA_4epRgHfd6QO3KRJKbwOJ2SiNQDbOT7aJ0aQw6Ic=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salón de Eventos Castillo es un salón de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "salon-arboledas",
@@ -3211,10 +3354,35 @@
   ],
   "facebook": "",
   "pid": "ChIJRwj4mN1VlYUR8G2eYQHVwH4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4615927,
-  "lng": -95.0298208
+  "lng": -95.0298208,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIMpqYCt6gdDqjuMnBgOtbhMZXBoxc65DaQ7Z40CA7gKzD_JTN7p-Z7p-6Fc6DrUnwNVe8yL_TauyikckUX5z1IA8JQi4WAX5Cz4GnVeAXCecXsCuUU5xVCRLgEsg6AWkW2guT55y751pM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPN6CGYejkAxrid3o9a07C9om7lfySPyd8QoukfuIMd3BIpTYtgkWK3CEa0IB3_4MIEpNgErrpXOzn7yWHPftAkTYqq328VahBlzDN6D6rMJ-Wc5kmV1RLcFdGXqegstwodB4026R594XK=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNNjpOn4vm62-3wNqnXuLHUQtN14-T-d2VzowZAKvhNIHVwc6KklZecrZaC80ObPQcxxTyTZGSYWfLmti5wdZdiPPumI9hjHSa_qxAiDqAro__1IT1YgLmezbcU2k28wxi-MGiVA=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salón Arboledas es un salón de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "garden-living-enriqueta",
@@ -3232,10 +3400,36 @@
   ],
   "facebook": "",
   "pid": "ChIJ00Vmnrzlv4URzkFDNDY5BBc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.2222038,
-  "lng": -95.2007045
+  "lng": -95.2007045,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RcVTIuJ_Jg2fgyCikSeuDtFrIWWKuyRgDRsr9aMiDsArYLGLOL6aD3_IQbcAow1BIqur58VbSczOpMmfpOZ4LPZ9vJGba4it1PQ1stzxl8vDcPUBEranl1Hpw_lcWOfT48Fa-aJJ8dcZ8=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDQYEyXTmlpasJzIXDkw5PeANwpZ63xuIFQzG3zOymQ2NMRIYqOx6OYSmlguJugRUrfqf0asxTWOGqHYRAHju0EFX41U9d4j8hf00LAE-xMPJWBRNzofUZBD8XLG7Hq_-Nkb2J70PH7Ned=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qna0bpmpSBu8D5zXIJ9Ugn7aK6i8fMJ70XiK_ai_iCiQKHa24cwtaXSHUvz3B-Qv-wkC6EPiezjUTJ_8xXtwS89WNcmvaweVN2nIjH8WiJY7nRjSPPoJANcEetYPLMBv8jJ64=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Re2tWR0RIX26kYSEzi3bWKhMCebYMvhTEHwd90wu5jaQylK57qibwhqAl9d4QhFvhOQ6EFGzigAX3PLfolNSqs8ayO4ZEzV6zpl-GDrRtnmS2CLyM73r0BMcpcECYQSD4INzW4fJQLYRH7=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Garden Living Enriqueta es un jardín de eventos en Salina Cruz, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Salina Cruz"
+   ]
+  ]
  },
  {
   "slug": "la-finca-salon",
@@ -3253,10 +3447,34 @@
   ],
   "facebook": "",
   "pid": "ChIJo3Wqwd7lv4UR0PN8uMJ-mzk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.2063386,
-  "lng": -95.1990151
+  "lng": -95.1990151,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlVQ7Cq4ChyOH9801hEIag8u6L0mxuXMbGLL72f3KW9kB7lG_dNkRwFxX2tdOod9gENJaYdMnckoEe6XxiErAAPSt_QP8JZtyxZ4MC33JdiFXZaX-ECrzpWNKvxjJJS5trldUhJnvr0SA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QTgHGIcSc7eL0TuhI0K4iC26l0xLz-9gTPHdCcySlP9muGSlckXsiwlreSJ40EFsuLN2AVsRj4ShZrRBBQzbBG-ji2-kHJRpc7gUaY8DP5ucTVE9-extPj8hsidqT-OwQl-62E=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "La Finca Salón es un salón de eventos en Salina Cruz, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Salina Cruz"
+   ]
+  ]
  },
  {
   "slug": "salon-crodas",
@@ -3274,10 +3492,35 @@
   ],
   "facebook": "",
   "pid": "ChIJmxq5hunRw4URuNFuQtWiXxk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1129312,
-  "lng": -95.8805291
+  "lng": -95.8805291,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sdz2UdDLFbMbTa5tL2wK7H6luD2Bxbcc8ZoL5SMqC3xKEc3uPt2ItRmrGGEpWGREzM7ixlT59M8dstoZNmG--Sp4sAXwPygAE3B_dwrgzbmMGON5Ta9x-bklNkfdyogg1eQYIP=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THoUI8AjOogPjIZgtrv_eIU9GvcJynrf7oPBERN6QxkJcQiGCPwNUSZ__4GjQqg5hkn6veUwhtFyz4HsKQ4XaHeHsiWbHVliBicXJHfB5gqsa10BKhB-m1KSlcMEY39DN9kkCxqBgI2Svy=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_OylUHLEVHA6b39osBHVPvMJfaWyZXanKOAK3rEl8p_1Dg9f_9jvhAGjpOTihBw3ZCz0V00ku-Ovdnp4KKFLnuEG-QyNCnhdDa0YEvpmJlTz4FaLCz-31583WlxbPE9HQaSGaUA=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón Crodas es un salón de eventos en Loma Bonita, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Loma Bonita"
+   ]
+  ]
  },
  {
   "slug": "jardin-eventos-blassi",
@@ -3295,10 +3538,33 @@
   ],
   "facebook": "",
   "pid": "ChIJORVVlI7Rw4URGO5kEDp5DNM",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1071901,
-  "lng": -95.8773846
+  "lng": -95.8773846,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SbCBjbT2ZxG8zYsKA0AIe2rfYR2SzQzRT0DIef3Jsy3a4XQyzJysBAufRQW7p_VvyZQCJEVuU60kvEDeqrn1D6WBIj0GKK0WbKYKY3lsoEPoWU4whMSNYKya1OtNzqeD_UNHzGvw=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Jardín & Eventos Blassí es un jardín de eventos en Loma Bonita, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Loma Bonita"
+   ]
+  ]
  },
  {
   "slug": "boho-eventos",
@@ -3316,10 +3582,34 @@
   ],
   "facebook": "",
   "pid": "ChIJCTq0xUTRw4UR9mS71a2w26Y",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1187652,
-  "lng": -95.8793703
+  "lng": -95.8793703,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q39LvAJZklDk0WRp3O_kyoaw_2hKcYTNBujzOcC_no8Rl_8bap4hYcjtA7QmHnIITsZmKCIjGWWPxh-K45m4vKfWA6zdE14iTTEvTA_QDHdepYInYrhRzqdcmeqPgRifR-PA8eKA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6rewm_Oq0VImAfvaVvh0oNk0TbALSPyQanUaVBdXQpAAta4u722AjwviRwHjacjM7opJ6bP8CkDUsicggwzP_Qr7Ndw8Fuja7oqWnEm-74sFVQJwqDn0t3WmzTXEE-fgCdvIf=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "BOHO Eventos es un salón de eventos en Loma Bonita, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Loma Bonita"
+   ]
+  ]
  },
  {
   "slug": "quinta-juquila",
@@ -3337,10 +3627,34 @@
   ],
   "facebook": "",
   "pid": "ChIJe7Z-M58BwIURy3prBx4JlS4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.5409911,
-  "lng": -95.0861844
+  "lng": -95.0861844,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SN_s63PPwnAJ1BYfJ_6oF8E_7XqhblBUmMAWPs1-BHw1I3uEdEu49qnClzbABOPidS6JuLLB52wZEQg4F0j47ZxixLerhUsftyWB61KNR2xpoxmh-KKrqve0Sez8ExTjS4YfCP=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QiMpCkK9Rmtil-cVKiRZhqYtc6PSI1012tNcRGKJ84DVSZBBSPs7SrxUqqym-oaGSoPEla-jNUk8ZtVmRI7cZHdvYVdD_2ex7NBEPGh8XJaNC10biZ_fIU8BLQ6mb0OdZua9CM=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Quinta Juquila es un quinta para eventos en Ciudad Ixtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ciudad Ixtepec"
+   ]
+  ]
  },
  {
   "slug": "salon-zandunga",
@@ -3358,10 +3672,34 @@
   ],
   "facebook": "",
   "pid": "ChIJtZRdfYEBwIURVWBWwhpStXw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.5610397,
-  "lng": -95.0984172
+  "lng": -95.0984172,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJ9xWlvXx_3rdUCtMZXVzhOlnACDjYIybbM0JdJgfqa97QnZqw15aVsMwwx6nbiFIs2OGnaFkVmPZxx2bDt7nDNkOLYhulU7Nzb4eQxH_hkyQMnT7-RrF-Tz8bCtzX-kC6qv-IU8_5_H30=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1-uiamAlkef_sHMNDEhr_HVO5gC_DbzrXFzvMrjfxXuwkjVIkMquxm4BRNU0hXKemvNms7ayhg92lLa49-op8jm2k74lKY8E7ZLtiOf5IkYJmVE06QXmo-wEKCe7gdkgpjrVKltFKoNej=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salón Zandunga es un salón de eventos en Ciudad Ixtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ciudad Ixtepec"
+   ]
+  ]
  },
  {
   "slug": "salon-mariely",
@@ -3379,10 +3717,33 @@
   ],
   "facebook": "",
   "pid": "ChIJRy3v44EBwIURvBetGPr0dlE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.5620529,
-  "lng": -95.1012578
+  "lng": -95.1012578,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxbBmUA1zWSoWTbt-tUnLO9lnTH7TDcVxKQmHicZEhGcNCRlMIwwF0n2Ks7QGQ1i8a-V8xW92MnEvUxVjDMOQshOJgsYaoWKBxAoZjL00DffZOap235_Fnm0ZVOEE4bfFy1LY5=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón Mariely es un salón de eventos en Ciudad Ixtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ciudad Ixtepec"
+   ]
+  ]
  },
  {
   "slug": "salon-princess",
@@ -3400,10 +3761,34 @@
   ],
   "facebook": "",
   "pid": "ChIJXXIUffRNlYUR5qAEYjwmfhE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4735036,
-  "lng": -94.8296977
+  "lng": -94.8296977,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZP8ybbMDPajQrXAKyCcma6oJCh3Z1nAR37UF5SuT0wH1mW6J2mNWkbOiwxJJDCl9qfflIfdtETlt3m0ZmN1d-cAPJPw6HAQMwivvRYuLpnRbIICDzs1pCbuoIbArl0bD_tScT=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SA160W7Rf107DazvFCYEy-2_iwikl5E1BBVdGcjgvae-YRLlA6m2K06JLxOxzOximd6ZHclqsRR5pvxAioA1K92XCPjOw969mAi9WFEmbY_75sZAPgrnngSF8oKfxI9W3q-uQ=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón Princess es un salón de eventos en Unión Hidalgo, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Unión Hidalgo"
+   ]
+  ]
  },
  {
   "slug": "salon-angelus",
@@ -3421,10 +3806,33 @@
   ],
   "facebook": "",
   "pid": "ChIJKeLJBwBdxoURheYi4I8LKD8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.4620953,
-  "lng": -97.2260766
+  "lng": -97.2260766,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Saz1ropPzNug8-ji9_lCBIlFFZb8v3nkroXC0IUSeKeHRaPAYD-2BK948LxOZzwMjm3p1RCuQyyU39YZuKNfo7jkZQBjYEAV567_cCA7ocNzbiZn0Fx9iQncX3LpGo0r2iBKk5=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón Angelus es un salón de eventos en Nochixtlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Nochixtlán"
+   ]
+  ]
  },
  {
   "slug": "la-quinta-luna",
@@ -3442,10 +3850,37 @@
   ],
   "facebook": "",
   "pid": "ChIJS-1-HQBdxoURLJ2Vb375KZE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.4767219,
-  "lng": -97.2337833
+  "lng": -97.2337833,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QEjOSxMhnVUxsO750GVc-H0Q8kTd7804ETS9Ma62IdPwln05LIG-uu-PZvndsKpgseBMuJBzY7TTkBjy4npXphFO4y4uDqe_uyH8ELLV9sEcMobbqcsG51huLn6ujStRbG0Fqz9Isquhhc=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SxG-N4_pySNonPL7cnoBPcZAQiIMOpq8q-ZOp6UCgiwR_z8gfGKgHa3-t31qhIP3TAhUA6K-DA_ChW_bHPBYhB7d2cFn5WhM9WNc-5wDN83xpQBapaOCuZCRYOURvX3OuYDOz6VGZImDFn=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwzEDHt-Nx6QnIN2PHxt6QTj1MHDn1f2E0pr1XKD-pvZlm1iYKn8Lmua7m86SmtrqHCsYPrfRhUPBLA3pUdadG5gWbOk408IB_6R5N7ReRoI9aPt9J8PbLuBUDaHJ4p9wqhtFA6CY-W2A=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9N4HhCvBUyTp96cuylCtJb7e3VHuSC0p8SiofbggzEbogTYGfE0d_9BpFG8kTnOH-illDZ6PdqjmyqfxDZGmNtI40_Y7j4uP5KrBKFdMdwWt3bb-ms8Km2HO9gylpSuYHXyRpkg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QodkRHT81x6GwdgXpHLQk_jYrEGV8n9yJP-vTuC_ChtX4nnC8lLS3-X4YmiuG9tpS3izSQ3uybRN1gb_AzhiY248B3ZJNMjDAnmh67AO8NgD1S-o95Y5ltt2QuhQl91poKm0ta3gXR6gGm=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "La Quinta Luna es un quinta para eventos en Nochixtlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Nochixtlán"
+   ]
+  ]
  },
  {
   "slug": "eventos-sociales-fenix",
@@ -3463,10 +3898,33 @@
   ],
   "facebook": "",
   "pid": "ChIJcRgmrtxdxoURGa3Ydpw-Zh0",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.456544,
-  "lng": -97.2260041
+  "lng": -97.2260041,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StIkPdqQ8h2ohk4o7FFYiEOdbe9QFAhC3hfhR9_19MTrqpom8v3T9G12lLB5dq-76pHb0KbbowbqQxUslmHBJBN8WrXIWJGML21_QsHahYo4PZZ9EYN5HVkD22BEkRv_HlxED3Wg=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Eventos Sociales Fénix es un salón de eventos en Nochixtlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Nochixtlán"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-el-guayacan",
@@ -3484,10 +3942,34 @@
   ],
   "facebook": "",
   "pid": "ChIJh8um7rXVuIUR9hel-oY_uQk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.7482533,
-  "lng": -96.46342
+  "lng": -96.46342,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQdCaEP_1XVg_LxHK0LFMyipM28UYKkm0SrORiJCYTSdgagwv-hmVe_Zw6_xnk8pdYumCfbA3OCfXMvNLTx8MnQUr0Duf4Pty5UaIkoAsdgqaxF7ah5xTtok1aGEG0mIOGnPiN=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S3E-qaXAqDM57cdwqIes4-pZwy0Hy0j5UczVFXi36OzVSzXGxdju1LDMc8E3u3pNzAGIXM-ReE0sm0noWB6JL8ZhZt881hxnHpbq-UG9mBvYDEPyF-vanaKcQXkSoYZQXCn5g=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Salón de Eventos El Guayacán es un salón de eventos en Pochutla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pochutla"
+   ]
+  ]
  },
  {
   "slug": "los-jardines-pochutla",
@@ -3505,10 +3987,33 @@
   ],
   "facebook": "",
   "pid": "ChIJhZrvC3HVuIURW754DOwmWqs",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.732896,
-  "lng": -96.4725115
+  "lng": -96.4725115,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qd5jUrs49Kd7Hh4xSjiP3kchUEz9ILAKQb_k_CYfGkhw-y2XlHXzbpVM1TDo2rmXtWojwDrC6NBnEjl2YnrB1IrCiHilug9cBZ9sCkv14qIZ-_ZUlW-yZ12nhxva2oBor2ijB8=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Los Jardines Pochutla es un jardín de eventos en Pochutla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pochutla"
+   ]
+  ]
  },
  {
   "slug": "salon-conimar",
@@ -3526,10 +4031,34 @@
   ],
   "facebook": "",
   "pid": "ChIJgUJieE_UuIUR5RnAsY2Wz58",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.7438443,
-  "lng": -96.4637428
+  "lng": -96.4637428,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rr7eJMLzbYrA1vRn8qk58GHo5Hei-nS8IgnVQ16ySmmLS9uk780l5XJgEY6NOwGq1DaNoTtKrCZajGJHQvouw2HyABGICvBNujifXSv5AV2hE5YlxYWBp1lufLPWwoY7dHqyFi=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7R8wvk1bChMuGyVbfu0Vgfsw073C6LW7uQpZkkS-vxgjtOrb22LEwpuxrGS-QwNwAkwrv1dYimXNcaoWze_OAL-DyQ8wgLQ4ae52HME-XoeTA4JxBLYlfhc7G4hhVlE5y37c9=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón Conimar es un salón de eventos en Pochutla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pochutla"
+   ]
+  ]
  },
  {
   "slug": "salon-jardin-la-finca-tuxtepec",
@@ -3547,10 +4076,35 @@
   ],
   "facebook": "",
   "pid": "ChIJAXHYW0Xlw4URQ0RQueGcgbo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.0822047,
-  "lng": -96.1636447
+  "lng": -96.1636447,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlH5nKdWZFOGC6R32SA2efbMJ8r30ijHLgZuPI9ZT-sShqzfqwnhWiAT4xTBhdcnCk3JbVW8Sh-1NBfvoBAboRVSAAX_e7AfVYUfNSrCe4hYm3pYGYJ93v5xlGhp5BG50vW3Tflw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rs8vHjTEmTDspMsR07PYbsSxzFDRwO7WaPsH7hjyfWdeGW7Zu4U_IvNYADQEzE1c6EbavS0x80KYx8SYcBM1WMxZIsPi0kw4cd-N8L0z4DPN_B8I7qxupXnezYa8dc2ubn80ZBaQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TR5zDseLVzt1xlFfBp4ncaYSPArS77-bctj1slAlNCokxB6MZLNcNEyqIyFc3N2WJEgFeNHi4nrGsZ7VvIVhTpzEgOZCwrcswiXftDtH7TiB1enxN5QjiOHu9m5nxxerYULB7KGA=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salón Jardín La Finca Tuxtepec es un jardín de eventos en Tuxtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tuxtepec"
+   ]
+  ]
  },
  {
   "slug": "el-naranjito-jardin-de-eventos",
@@ -3568,10 +4122,35 @@
   ],
   "facebook": "",
   "pid": "ChIJqZPvvvvmw4URp6NaiFg2Wao",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.0858436,
-  "lng": -96.1171872
+  "lng": -96.1171872,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QSZRHKVlFYU7VTMt5SmWg-Z4cnnpV_-oObLNvQxKPbvaOKzFayHA20Y0CByDR1oNbxa_QSl6NftUOVuHH4gbGL3eqqfu1dozulrLDfrZHGwTroMkGVRRdjWWq-56MN7QyVrIN109DDbV0h=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SY-3UnBJ44SNv6KhRgt8HI1M1Ozp6bwCgJ59Adgs-JnxXrGiTHBXk3IVR4vQf5qMKTvCIfbKBOJE_JrtVMRY4_nbQDWi_cdZ5p2UCniofYkoppE6WeR8gL9O3UTDtkyjN_7gMVpGQFsxZc=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCpbAm5mhsYVxJ_-sIfm8aB_2-jzMgOTtndZWwEsNjY7HXiHH-jB1FCubYagCLVgkpryyklldkRRkcH2rG9IE1DLEyV62oDZnGATCHQQyZaeiHdFHltpBHL0HRRAbPSNlbEEw6jRnwizSX=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "El Naranjito Jardín de Eventos es un jardín de eventos en Tuxtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tuxtepec"
+   ]
+  ]
  },
  {
   "slug": "espacio-s-salon-de-eventos-y-jardin",
@@ -3589,10 +4168,35 @@
   ],
   "facebook": "",
   "pid": "ChIJATG_U3vnw4URFhWXQRQd7Nc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.0831542,
-  "lng": -96.1350198
+  "lng": -96.1350198,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QfeXiFacDGWPV5WR5TJdM1Vj34SMSwbDGI6S55gVxCdLoGAPk1rmTOBch10TUgs4UV9dSAVmdzjU5WNB2pBAz2rCFm7IgsUV8LmTFjIZfiQ2IhJG46Z5eoaxUSNmDeYjzYCnzC=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUeFU1mJzPzJrGFBii9LLKo5XOKSdEum5WOMGJM3OcPfbWoDqeQhCKthjWHw3NPiDipWznXm8Q5-ae_VDrdz-hchyG1lxhWNHLHxKD-C1JCOf2R_pqps4dhgqhgI9H7g3zmXppnE6virfc=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZwRJqkDBZiBbmhInMMGlNs3m6UvgsRHh5nxpIJdAtUkABs720_74MR7akD0EKuJ0kXMvw6sZdmJrmw6lRhZWMA9_JQskM5UgcrcrMt3rMLmSY7aJPFQVzec7edTPgebURmk7z=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Espacio's Salón de Eventos y Jardín es un jardín de eventos en Tuxtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tuxtepec"
+   ]
+  ]
  },
  {
   "slug": "salon-jardin-terraza",
@@ -3610,10 +4214,34 @@
   ],
   "facebook": "",
   "pid": "ChIJKVCnIujnw4URD1xBtFAQL1k",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.0904557,
-  "lng": -96.1135925
+  "lng": -96.1135925,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sd_Uf6WJrY9gYt3LF7zb4X-OBrPpeNwh-f_XAlBdxE65BQ9z89L5SSzoRAjSXXxVA7hEpo6_zj8ihF7tlWXqtMNJReDMxp70NC8gusBFHbtt1i63jpkT1y8X4tGblGEQXzu7yemw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4mX_G-u4nUy8c59qoYiUHExkfP4CJGq7oyQAxsKwKH9tkPidJdr-XGbNjCHIkRWecuNF7WId-HGh4MOnipE3-6NUj1i_orW4kya4MyvyvhaUg6SCNZoVIIZR70jIcjiIOzTgN=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón Jardín Terraza es un jardín de eventos en Tuxtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tuxtepec"
+   ]
+  ]
  },
  {
   "slug": "bambu-alberca-y-jardin-de-eventos",
@@ -3631,10 +4259,36 @@
   ],
   "facebook": "",
   "pid": "ChIJ7ccPDZFVlYUR4_opFbMutfk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4272968,
-  "lng": -95.0320209
+  "lng": -95.0320209,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TVIs7ZCFWwkBVj6ZOBmwqGUb5CAODc0JRBEyrEJVkbIAHdGhPvaQfzSTj3Oe7UJoUTcvUho9ix86G8HGSn4-d0r_a3uDov2Xb6FhB9qFYzln-H5YXBeFhhJV95CW84XTvfW4WZ7A=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUyRROXGXFWeIc3sJnN2NLymNt6tLf9DgG0wDzlDsAdvnj_QXDXHW8t_uj2e8fa8UADlLiobxGJiiHAsAiBLc6Nl0ZMbO8XR9h15pH8K55fiLEMGFIUBixMIVS_GzNS5QsZxAW=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qg4quadBnVI521PfVjiQcg41au5gO3wRbcyK8SzD0fSyy-i__d0hprdLw1tay5NNURBxVpk3COh8706yiA_mMnNCacMGYZQdAcxJiksDy9_kQCWRzUpZxiJU83P_kbzkFtAOGe3dViCQwQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SUSaauRaD8dIvlf0Z00aW_yFY8_3tflzdh80FQkpEFyIoPsUosoGRqT2Li9dTj7KgiwlUPCKcR2aX8X9jFvr1eI_ZiRdfE5apLg6Qn9mbfIjnFmqjc7_5fLspb-IwkCYk4vr7bNA=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Bambú Alberca y Jardín de Eventos es un jardín de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "guidxi-guie-jardin-de-eventos",
@@ -3652,10 +4306,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ79Q20HJVlYURml0xYXnwhGc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.434754,
-  "lng": -95.0260282
+  "lng": -95.0260282,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqvaQKc73YrIixA-PdVnHY4LYFcOTCi3GCxwCGECXmc1eqtAq-F_zIYpAY0_McFeY3lRUpbtzbqSNsowzCMfdFNv1_vv1t6i0vk-kPb3Lz9lK8_G3KHFD5-uEX3pL4Rtbcno3TxQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdoID3AkJ7TU0NGaFhOYhvPdHoWIg05tfAjifAZHO-Wu8Xm9KtzN4gEKwYnufAQV-35ibpfI-OUlBVzCsnxjJABhCTTrNjJHpqYOGXttkiPPHb0rX29U0pyUMDh9tUDvmIjpNI=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Guidxi Guie' Jardín de Eventos es un jardín de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "jardin-las-flores-juchitan",
@@ -3673,10 +4351,36 @@
   ],
   "facebook": "",
   "pid": "ChIJdfmn-8hVlYURmioE6BBLppk",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4307595,
-  "lng": -95.0349757
+  "lng": -95.0349757,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ra3GHO8865jJH-DIJn0SYwQ6ivwMSX78LtUXK7RMVl01oC0mE8RDZt6v_xxb7E5KjcsqNvRyUQ8MFcWndRQf1xRgt-bQCc-UBHvZiJSeQBTJ0DlN51ZrhqESfXEDfYK6hrY4vpdQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RrmV4P0GMNvIC-gjflwS7dQuaVCeyjwFp6KTJQSc7tSNJrWX1cSLDHJ8FQipDk8tT9hLntx-x5ydvdqP9hOqgHFFOpjnNMBWrYkfKnJt27gCu4RtFsBKtkcPmhvSzYQphSat1E=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RHPZ5QHCYTwfHgiDP-wvPOTRi93IkzasoN8yTRQ5494VbDlk_zYD6FSFbR0EJYR1rA_aIdqj0yJXyS3OMeMFrUmdmwYdd7r6XHjIFR0xvz4k2uRCbjz3eC2dz4L-grI1BrjxcF=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RsBsARhjgEieMR8LKOoCcnh4FoTUkuEHe8iiwy-9Ia1zap_uQWkHwOIib97kDVo8iqmbYrrPh74MrVktOwUbQx4y6uCVet-3riUM2hfoumeVMSqnht7YCxc0VsSBWd9EzbrsfM=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Jardín Las Flores Juchitán es un jardín de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "jardin-de-eventos-guie-chachi",
@@ -3694,10 +4398,33 @@
   ],
   "facebook": "",
   "pid": "ChIJRf-GemtVlYURIHgxzqhS96c",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4327807,
-  "lng": -95.0368749
+  "lng": -95.0368749,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRWwlz-mEdUabkoS9LTckFPfv3IHDYz_qQf57RFCaYU2068phhoZVMh37bwNVuqPccmHp195pm_GJGfhBjDqM6PBNsBXKwzWGiYPjczS4SyDxd1egYd-LLB-ipVp9G2-S2kvEGAA=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Jardín de Eventos Guie' Chachi es un jardín de eventos en Juchitán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Juchitán"
+   ]
+  ]
  },
  {
   "slug": "jardin-magico-salon-para-eventos",
@@ -3715,10 +4442,34 @@
   ],
   "facebook": "",
   "pid": "ChIJCXClGen3uIURj06zj-OCqZE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8736974,
-  "lng": -97.0787554
+  "lng": -97.0787554,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RClodtVq4UI3jfLQKTBeN3A8BhcajwRBG6F6Drb5QR9Y6wCvbh8yrUyr7dm3RxSS9wAFDQElSWT9teZ_y43r3MprWLwpM8Sh4oFbi5pjw4ZLl2ZMIMPv14F5aHMIjosSddnVab=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9ERdP5k1ZtwpZjLQWBpmRirlxm0DnT7WjylExit8vsylL1NAkOvnPmPF2WAQFUMj6VbTJsvkGrQxZF8fVok5a65FQYM0I_k2GlDWnNoYQCf12vvIPZGqJQH4e1povi7STXqYe=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Jardín Mágico Salón para Eventos es un jardín de eventos en Puerto Escondido, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Puerto Escondido"
+   ]
+  ]
  },
  {
   "slug": "velaria-la-cascada",
@@ -3736,10 +4487,36 @@
   ],
   "facebook": "",
   "pid": "ChIJNxGfVQ8BxoURxlBY_aCl5yg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.8135429,
-  "lng": -97.7623933
+  "lng": -97.7623933,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TopFB5FE_5Pvxlg7ykOwYYhnKkLgJKF0-LUF_eHMitDXQtneeYDQuN_C6yhOR2LRbcwAeFLR4Lw7Ns7Z1RS3T2eDt1N55zQLSe8_a9sSFWkFh1_P8dK4J_5PFKqEvU2jWAqUQn0XEyVMkc=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rb8qF-3nyd8SrQHqEER0dQfQvzRGSJL8ujO7zvu-jPo4z-TBb_s0hXJlgwg8yJ2pwwVbkEJ1dEVVqawWS8JBwxYeal86WfKvNOfXTGEzXVld3AKFwz9NtUK9abs-2IIOpDrcYOX1IqT_59=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TrKhr_SnM7i9RC3FXWwB4tXh2S0mjCZqKcXBzJ2m_qXpPlMntKSRMCYjjv-aZT55iy3ZD_QwZbwoDx08Nk_-EoGIU5Oo-HgRR2CvDfswopVsaftt5LvfG0bAfOEu0xpCjqTihAAD__4xbV=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RWMoQ3ErlvfLlByrX9SwEasyZX8CncNYIeLa3ISU-Ou98B7bM8h_D085zpB2qLr3xdF1ddZQTX_aH-AzBYIXuwR5wbyrFKAd6vapGOrHUNFEKTgQ7cSeGgV4NATRkBj4-22J4w=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Velaria La Cascada es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "salon-social-la-vaka-negra",
@@ -3757,10 +4534,33 @@
   ],
   "facebook": "",
   "pid": "ChIJ85qYYAAzxIURpaRvSfcx1XA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1361701,
-  "lng": -97.0713659
+  "lng": -97.0713659,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SigLlaJ9m_9HQxx_onTCG-vydLyxobIJOMs4DzvT59H5LKK6UELBIX18jz5xLn_4Bn1BP6jT090XTik-oMvMDO5F6DUdjWxRnKR7zn-gT4tv8xWTcW2p_r4b1Hm0DH7MlsktEryg=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón Social La Vaka Negra es un salón de eventos en Teotitlán de Flores Magón, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Teotitlán de Flores Magón"
+   ]
+  ]
  },
  {
   "slug": "la-casa-de-los-abuelos-salon",
@@ -3778,10 +4578,34 @@
   ],
   "facebook": "",
   "pid": "ChIJv8upfAA7xIUR2DrpZgQraPs",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1325363,
-  "lng": -96.839719
+  "lng": -96.839719,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZgcaXOHSqnxfruIkgiACw_0o9qr3Wsvqx6Kopvhiumiz4U3U-FkhlkzSgxI5lbykYhhnVFxxfn6IZzMTGk6QYCSG96rzBEPgPgrhK_UumVVV3txJzfODMRN4dslR0HQh_9KAnkxKtxURD=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBy2nnTcpXcadKjjI2E-urI1l6XUKzI-0fcZXxZfAy0xP3dZuS5efFGBjb4chNXbiyCC3PyG6_zFkrVeOrTvfpX-vkrb_l9k1tSCcy04s6w_SwIF2cFdbGSXJxXAjBYYBF0I3y8w=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "La Casa de los Abuelos Salón es un salón de eventos en Huautla de Jiménez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huautla de Jiménez"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-los-generales",
@@ -3799,10 +4623,34 @@
   ],
   "facebook": "",
   "pid": "ChIJm4MLZ0s7xIURkquZeWAY0f8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.1333738,
-  "lng": -96.848141
+  "lng": -96.848141,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAK2EO8CbPmUTIg5Gfc4y67Pl-5cx7SDsM2zEenJat_NjlFautYwcmLVjVDHLoU67ckp1JQCBe9Nq6ayN16y-Fd4l7s2ZHD-5q2txH_eNon3iqi_kijreIAXUOuX9fJMKG1AIs=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Spw8fdnUZWO9-gPGA1qbFojqAwswkMXgNTYByFy91P_HFGE7PoJSgeRYifT8305qhVgmDeUgtQyr4cUJOmB2yNAPaSoGUYRWkBrAdFFX1VYS6n6ooE5JgMqkq8KkIfnLn8d8G-SQ=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón de Eventos Los Generales es un salón de eventos en Huautla de Jiménez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huautla de Jiménez"
+   ]
+  ]
  },
  {
   "slug": "quinta-de-los-morales",
@@ -3820,10 +4668,34 @@
   ],
   "facebook": "",
   "pid": "ChIJtVHiUtWr6oURv9v_1iGuSqw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4921093,
-  "lng": -95.0335034
+  "lng": -95.0335034,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAR7E7pP_gs9XkFLeBP1VqIsMxxFioFpUZwQkrFZlQNHUJSE4EJOpRyYl0B8_AEnmn-NDfTm351RMNf23wW4kctv1Drq7irwFL83I4E05qjmPz6H3oHZegx7RMowirjntKSrHjPQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBOnwswFoOsTAeHxM6XVu70Ts7Ny3tnF9QruZZUNvQ3WBKD1zpeJWHB7IRmxI9wFC_cotC2TVwyRvcB3iDCZs_f0l6fvJTBGWT0DPmwhmWVqyomz_1j-BMrKno5WluphURCRqtLA=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta de los Morales es un quinta para eventos en El Espinal, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "El Espinal"
+   ]
+  ]
  },
  {
   "slug": "salon-de-fiestas-rincon-de-la-soledad",
@@ -3841,10 +4713,34 @@
   ],
   "facebook": "",
   "pid": "ChIJU-COc9sjx4URgOJLEJu-fIo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0600272,
-  "lng": -96.7308761
+  "lng": -96.7308761,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sqzoal_MOk2Yj7XI_QUgM_JHD_TpyLouBHyp34PnQknem31oG9CL8L-GFL_NvvqXy0Wly2Vuaut-aMvkPVdwBALsESEfSgJrmvoNuxWLTP6dUAXcgSPvtyZX6pvzpQ2OUluSSP_99rUppx=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RT4U1ZlY2gcaG-w34nmegIJVA8YrmjzSZThfef7DUgcAZcU3vw1NjN5CXxZxd8Wk59tUP2cLfuQVj65-SxaZuvB42qClWyYnti3hOjRX8KUAWJa0Ks6lN1KOMAL660hvx2oudB96jpgCU=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón de Fiestas Rincón de La Soledad es un salón de eventos en Centro, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Centro"
+   ]
+  ]
  },
  {
   "slug": "jardines-la-soledad",
@@ -3862,10 +4758,36 @@
   ],
   "facebook": "",
   "pid": "ChIJrTCgDKwYx4UREKXoCmcL5XU",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0787248,
-  "lng": -96.7552273
+  "lng": -96.7552273,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QupMvuwgTtvFV3Zsswf1P64_fuIMivGGg4dFamoV7_kbNiUxbmVd7B5f8huejIuAkugNBEozV9Yr5pDptQYdUZ030khmQvr60rDt_Q4f4iQz9r4cBMHR-09WNzmcHQPsrCWu6jpFBjb0M=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TosQeFtL6ZpsVQhC_143gHTU8tSTFQtTsReZ8z9f62Q3sjRiju1kF-r7n25Yc6LnepxEgPhZ541bKozJgEJEF3ylp0vWuT2pSwvh2kBGUEqIjMzZUMdHHHI-og7-whiM5Rm-yA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROUEdlPFPXWuxyKtC4CxClScmyM3JMoTLXgLyp1z79iGite1tbZLjHsaS0RrGfO1qM_4RFXHshs9CXWqoWLLLapJltLDu0UZKHNM8OKhH7_K6QuQ_lT-0OJxG2NYYwhwWuMw_LWviMBhOY=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZYtm-qGwiywxaXHj1Mik9Y-lJaKxZpk0apcnUBlXFLb0ExmewaZpF3VEBSGyaRViHQ-EG2rjNLGoqy1yKivNpx3TvKSoyI6JFMBAbImw9cDiy8UuTGOEBzH-10k_FnNNOgEa5xcurvqFT=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Jardines La Soledad es un jardín de eventos en San Jacinto Amilpas, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Jacinto Amilpas"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-los-olivos",
@@ -3883,10 +4805,36 @@
   ],
   "facebook": "",
   "pid": "ChIJvUSzHUFBuIURO2W8C-FxulY",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.0078446,
-  "lng": -97.4301656
+  "lng": -97.4301656,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvGQ1BbITvrjH_28twRZU8hGCisr23mKEiqPfuw-Rhc0xL4A0LUNwy8oNxotJ0PGSkrNoEYeptuElub8nd_eLms1e69_pyfYKpHkFTZijOunq8L8pYyhaNiNwnwPTJNntCB7k=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R47w3IBTrpp2ZY4CiJg1PLgvXHYbcNtxYuS1tYiqosyPMJSQHgGIygIxNT47_o6nu_VZTwVbK5rwR0E1HrR6HQlhgSxl3nqtq1IQk7MM8K6iZPsoz9iX4DwI6Gq0UJ-nB0DJU=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3YWMhLhm8JtOhBHyrUSTWx5o3FuNU4fe0LeQ_JKmFxkVR-OAzGo9jdcfhiduBuZfpW8GjyfJpAqbeDDsDrKoJyp7-uRg2fDPw1kr5aUG6Mpn_Cq6IKqCF7YxJNIXRPIx1Mlxg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWukEOhAbpR0qIfun7Nx_xWu_RyTst8lbHNNfMRFO0kv7RxW0q7ZeIxQSCBp94eRwpvZcKoKDRdBbk5Ow9YqE8lmIpACXBbDzSG52ybFaKOkKZXJO1OqJ1ZG42TUM1KsE_t-forg=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salón de Eventos Los Olivos es un salón de eventos en Río Grande, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Río Grande"
+   ]
+  ]
  },
  {
   "slug": "terraza-magno",
@@ -3904,10 +4852,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ3xzujoTlv4URL9MTBIBmPTY",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.2103538,
-  "lng": -95.195122
+  "lng": -95.195122,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1WRn0vLFv4Yewr7aJwSjnw6-8JKq1T4ChMpVE2e9Jwxj-ydVDEH7rF6H2m7Lnsll-RNpiS8-S1Vaju9C2i9Q5sgn046N9W3ADqILQt88M2g-m7sfdx73weN8LKN8th3XWi-TWYdcg2do=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ra8o_Hz-QhGf5Amz7mNc9zE07BDIShYnHELKXn_vLmCEWmpAjnADJZ24ZoA36sp9eh5rqViPlUYNM6lni5s-CYvwWO3I7alBSF0J0ra1Ymmr4XCLgfFSg_lVfuKKmKCPukcs8a0Hn7UL-c=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1XIBN0M1v-pTpj2CTbml73MSZ2boQAaCppw9GlAYH99bT9pNm0uS5xRxyYh1-Dh0SAZ-MXAos24f_AkiDvwuxV7UOz0GyFA0Po8aNzV25XB7bRJocTG9lLW1yYM8O5bwGW_xMiONyj1W0=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Terraza Magno es un terraza para eventos en Salina Cruz, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Terraza para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Salina Cruz"
+   ]
+  ]
  },
  {
   "slug": "salon-campestre-el-eden",
@@ -3925,10 +4898,34 @@
   ],
   "facebook": "",
   "pid": "ChIJFfUbqdDnw4URQChOCpEkm9o",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.0792318,
-  "lng": -96.1325765
+  "lng": -96.1325765,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TL1AubId_vmL_pG1eDHfCJ4PEhhF4F3eyLPJ3I4OqRKLB5cdiHf3hx6B8OtaagmkuFWCshBhHSoH1AjJCCTrQobpd_zGnwc7uWsfi-9sgSxYUDAIipM7Tn_HUZoSsGrtR922qqPw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sh7DD_0RRX2nZ1vdjKcyDP9-kLrmpz_W9dh40vyO0VTz06GBHqfw1--atmxPXgX79MtGIFcaiu1FcYMixOtpT5hDFLbZQqvncxxq_Lx5tWrvnxZPcDIVl17sYa2xA1vjh5BzoQ=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salón campestre \"El Edén es un salón de eventos en Tuxtepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tuxtepec"
+   ]
+  ]
  },
  {
   "slug": "el-rincon-de-las-flores",
@@ -3946,10 +4943,35 @@
   ],
   "facebook": "",
   "pid": "ChIJIWyQ_y73uIURdPCo_FaiYAA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8871287,
-  "lng": -97.073949
+  "lng": -97.073949,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqeLbYDx0o1kKLb8DYB-OSZW3M5r-d1H6tGuQ01PI6qiMbLCP0y5hrSeNG7umljSFGLAaVCfM_nU9WWHI5al0r9vxQMDk4t5_I_1ASHbf_HpQFC_5MIlRfHcFwfhCfhkM_Xrv0Onshgds=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5RKwZHAD57PT_NP26h1APvrPJ0J63My3q2LpZXaH60rAqTpUTVr-aUEB4twlJWeboKeH_dqbdW_gNsXyoj4092McX1wgNOnctrQOCvjdDQT_hSfL5fH6XDItcCNq25WaVzH9gn6MFtlpR=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ru1-vmRGpHlhlpw029OIaHK0AYCpKawtxF3759llGh1f1_vxZiH-sFVNNmaLWAjN-b8BwVQ-ROj-xrAONS0UAzMVxVvRLc086r-5lbcq6Zwqer2VY4KQhfbBx6JN_n_r4eTi6D_3Q2rJrp=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "El Rincón de las Flores es un salón de eventos en Puerto Escondido, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Puerto Escondido"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-climatizado-puerto-escondido",
@@ -3967,10 +4989,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ_RxLBKf5uIUR-qDlHz9LWec",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8310522,
-  "lng": -97.0418337
+  "lng": -97.0418337,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tnw0qBHnVfPZzrBNoimpdltVHHXsNUhraBrjgYdyLzGIT-s1V7agv1DLZmkzhEfFqtZRM39p_GoejpE23NaYh8EW44un71WVmkvzXa-LXNLfw1LeWkeKYZqwBcMDTTtaWzRirAIHiqeWbI=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RQmMHLQrg45hILc6muCviOMgT5Lg_cOepuDzsjbigCJuhASJhSN1lXXy2FA2jNuwS3kQ6KRBxiwFIGR2z6aK9JLkHxLypw_EG3ycRv1yxeThQzvVT_lQHOB98ENUSM5G-e0lh_-FJSnqY=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4sZHdR6jo0iohKvobQfIgEwHQc1RNXiiTY-aej40h_MWNqmr1EO1S_evvOqlGHpxQ6SPEFmuqrwTufBVedNK5Q9FIjrjAnfBPSJgy_mgWU5eA7NNbCVa7oQIiaMoBdR_BluhTZ-QBNcAM=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salón de Eventos Climatizado Puerto Escondido es un salón de eventos en Puerto Escondido, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Puerto Escondido"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-laura-isela",
@@ -3988,10 +5035,33 @@
   ],
   "facebook": "",
   "pid": "ChIJA1l9tKr3uIUR4n4x-Wc9szc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8834375,
-  "lng": -97.0895354
+  "lng": -97.0895354,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TIf0ak49W9dfzPpTf-C48_hbX7zPUSOVOfW-aXJQFaEmSu4QPfZyOCASS2B_P2JISuYRalFcqrdv2PsJZO9GYH6aBpa7jv4FxKGvlNvLgg5ey8URG9Yku_ADkyXkyvc6mYAvmjuBAhm76e=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon de eventos Laura isela es un salón de eventos en Puerto Escondido, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Puerto Escondido"
+   ]
+  ]
  },
  {
   "slug": "encanto-jardin-de-eventos",
@@ -4009,10 +5079,36 @@
   ],
   "facebook": "",
   "pid": "ChIJJ2Ew0xovv4URIIzTli0kN0s",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.832564,
-  "lng": -96.316158
+  "lng": -96.316158,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TY3cS7VEk5kjtfxHdFC8ODbKBUSxeVD_xbYV445AyViItXz2uPeHNql0GlAbSiAI2gSNuzNY1aYzbSIHrPyX9iv1U7335SOFm0ALVVI_LUNZzA9ekvs98Go9GWON6dVA474FE_=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TTNgenF5QDqzlJWG08woaUGacJ5NSE7fPOTK0_AQia0Fn2oosc_LO1InIxVNm6ReCTOrf91H6o_AeNMS4Wl87nsNWYQJ7j20Wb8jhg2E00A_RZ9Mt0lskOBHFBxoErTA8vLhlIKg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWQxsG2_v88BJjSLaGaPKf-GhH_m7mxaHvkANRelzRTv1DMwC-JaAvDXHJyC-nCipp_tkGeai5cCVif3ESay2odeWneVod4lDN0r3iyu9gzFe8bCbO7JlfnGOVL1hGsmzATiuuhHXEVgw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qtr1gULKTh6elRFbW4LgN9bRLFbm5JSJBJmdIEBR4KtcfEzOg7dBhg1SQNxxdLeGwfQVJxZvly2-MYtlvlHCxB1xFlICDyMwvV8hIktKNfyXhe90afs-6I3jsZkpc1oQTerAHND1t1SPs=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Encanto Jardín de Eventos es un jardín de eventos en Huatulco, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huatulco"
+   ]
+  ]
  },
  {
   "slug": "sea-soul-huatulco-club",
@@ -4030,10 +5126,37 @@
   ],
   "facebook": "",
   "pid": "ChIJR5vMlw8hv4URisa-kVpBW2M",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.7594633,
-  "lng": -96.1236837
+  "lng": -96.1236837,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q_XoOu4XyiCAQtOYX3OZ7K6hejvHnEbUAglN-u-rdRNMacs6Hrf-JA_k6vqe_6vKbmW4oYpJRaafdciM8a_HuYMvnMYqJEeFGRTL8_IX3fT1277_thA7wHvRC03QgxrYDS-O4N=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgQ0bEb953QSo3BOpjCFHmBWhWHP5byaP5vDI6E-Ic1dppcZe976B3pePVcb-CyPFxFQJAzvRDlMkRzDDLZh-3pQBYB7F0igyoIW4CobGC331TfNn-Zc-hmxsfPXl3oW-n_cKoDq3rGUE=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sf7oY1cXYzA4lxR0K8YqTmnzkwvn6p4aCLL8JsSHSDpclC6Kx1IaZnPIyNHIGcwYEjT5K5p6ZvkqRWR9_2bM1MJ2Wtl6bP-2f-iXkzdPBEOq_fjGraFtSBDPRlY_3qcdaEgWou=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-ox0n88iDqKRuCuUBK02-jKvhGiLU4864i7f80rRQtB-7pqlY55hFEw6qz4rCK5ajPW8MsGTixTpy4Jq3bXS83pfWJvAKYivvMT60qusnMuRegIwRhSlQuVr-GVQYG_QoFo2gVg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sg4q914J16BW7PY5TkGVkkIeWgC5iY3gx0Et0L-Cln_e8TmkDf6QgzenmAAqjaxFQf7avsGLMp2c09kQSRmjTw46y0XKOsAb8bvkDlyD_HCopmoZNfa0P9D3enl_zyCfpfYfYz6qstOqw=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Sea Soul Huatulco Club es un salón de eventos en Huatulco, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huatulco"
+   ]
+  ]
  },
  {
   "slug": "festus-eventos",
@@ -4051,10 +5174,37 @@
   ],
   "facebook": "",
   "pid": "ChIJzdUsCIEuv4URtc0hFzTq8OQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8271862,
-  "lng": -96.3197988
+  "lng": -96.3197988,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJwvyHR8QsuLSfgVfSBAi7eQ3dr58kvzIZsGHxUj3RS2rMBwN2t_s2e5_XxBQjVhV9jlBOet8hs8IFQ1b-3Y85bPTxTt-uKELGloq29lxRO51zwH5C9bqM7K_RMa0BKn3z_HjQgRhUeYo=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QosyXotYlaKR62rZU2ZE4Ny9QKOF67kJW3nOBsEYLmBSMWvrFsWwQ0RcNQfSbXeThhK3nSScIvLL7Nf9K5FR9FQxg3FSYHRVYPrksVqdYnszEeXxduY-L-eeY92UIJjBQyyAke=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Te84qMIlzfgWHfYxogxf41oTdLVzGq1yUW0MRrszNJcQrBIOp_5H900V93kyNuatNujRPWUl91JZ6BDwLlmMiWZJffOtbSiUs9XNwGlvkT0BUfrgg6PJBtWIm212Z5UVnUWX5CdqxgmaaS=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SRsYGCwjWwlQjLDlSi3wovwEgxonbedYJV1Apru1gi9ye4r-Me6Kq0AOuqeBDiDv5eR6nQ1jrPrkXm98o1mORK02Hx57qFY1e77zdyDe60FbhxPiSGsck1pvr0DjS-K2MlWuvQwxJr3skb=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rq3IT793IwNS746T2iPa1LD5r5YoVpaBLk-ueiXaHPfi7AsBorI6zUANcTtlm_1oLPUchM88IE3jlzQksapj5UaYo1IjXNHtT_JSDNOe20A1qXIRGdfkPn23ftg3OtTsKidOVJBA4VmZc=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Festus Eventos es un salón de eventos en Huatulco, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huatulco"
+   ]
+  ]
  },
  {
   "slug": "el-porton-espacio-para-eventos",
@@ -4072,10 +5222,34 @@
   ],
   "facebook": "",
   "pid": "ChIJO5f0HQAtv4URC0LcRXgu3sM",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 15.8318986,
-  "lng": -96.3255111
+  "lng": -96.3255111,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAzKuR9GkFFgnh1ZbPDNMj1hzFnGoZRz6JQ-nigD5AHtzACnBwRGpAtfmOqfdV0bkoYohXEaqxFyoCES7C6HLIzWxWlEZdeLMY0Zd1l1q8DZFiclXIGYDq4Ru1d6ere6V1za4vIcUSmLjz=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TL6Nem2iFQaRc2DL8kxvEG76j75CuzPnZ5g4YYRZ7X9bTtJEqwpkF-x1_uHoUcf1PbiNbEpTKl_BsJNchALjmET-GZxVSn9XIna1ZsQBjii-XCvb8AuE-AjGRfTmprDE-U35GAmIcOhWxn=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "El Portón - Espacio para Eventos es un salón de eventos en Huatulco, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huatulco"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-santo-domingo",
@@ -4093,10 +5267,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ-RPx0esBxoURe8f0XLs6qiA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.819178,
-  "lng": -97.768377
+  "lng": -97.768377,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0HUdMKmn0WDMbxCs8fBNc5nYiYvpuigVEXtSUCt8cMPxB-DrSEnDH7uYVTIC1GksnTa9-ENpTXdhTXtmG4YTGrX4YDFjLAKBWY4cGBb-L0gHlQaQeG8JY1Gb6xlyW4RhS8mk-=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SQBhguqfzMPqInpRdXrD4Eeye_GvePbb7KKtbFyyAIqwW800tTMxEAiIPDy8tPJJZVUEfnEH5aJaKZ3TwXFSelPwPI1UfydpQlvOKj4-nw9ApNbjRAylBP6nOA2uCMeyVd1LCskg=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón de Eventos \"Santo Domingo es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-el-gaban",
@@ -4114,10 +5312,35 @@
   ],
   "facebook": "",
   "pid": "ChIJA_tmtnmqyIURVCKbbNYlGdQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.8349822,
-  "lng": -97.78827
+  "lng": -97.78827,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWCt6wQj_M97-PHwCxBj8RbM3jKRmHScqPWKQl9KNj0Ua1rDIZfHvDcKlyZxp4aXghXAQC5nMq0abebrLw0bwk-vNeYTeg7DiBCsasqyA_YvshdLb4-_Z74XujQpRJmC0hFY4lNw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6GR0vb3NSHxKHNqJa0eJqV81_WobXZnIM3EuYWLYjY1kPLgn4q9Z5wXHde0UEaNIZxh2IeBQnyR9FT-YTSQvJDE2HOBX7L6vYK53wRyVopVOW6xo13qxe9S0sUA0u30bVB0svHLSQaTXu=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcczhrJn5ZSgTcZRz0t-ofSRoh1Fk6UTkTohO5DAHKiXdO2NR1bn6E30GVHtXONQoCu3_Z0TiP-62GAWBNBgfQvxUhw6CIsyecEJs04yInRoqG-Ay0VXA1rGpcbSgCL2oXz240=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Salon De Eventos El Gaban es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-casavegas",
@@ -4135,10 +5358,35 @@
   ],
   "facebook": "",
   "pid": "ChIJjwWRnOUBxoURa4Y7hkg5LK4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.8136027,
-  "lng": -97.77506419999999
+  "lng": -97.77506419999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SnvUZv64Gbs9OKKC__91rHjMKHHughoi_L69oigG_uoPf6QYZi2prJYkODbCbY9akhlytV_JyE27HVQ_JNKbMwVessR9IoULPWe1Vcd7D_VgD4R0mzgJghUte_V8WGs9NzXTwU=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5baeh-UXjRDvD0-d7qrigxSL7F3bV8HrutEC48u3HxRFi58BWeojflHQmI0s7XJiRZWvT5g3eGZGpwK__wG1xoeJ8O1E3aEsYrwW4scHFrKHN7hasWrNN97vVxRRr3IzbqtZq=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZHBIeD2pTc-3PG46bLqKtM5r_BJu-78wZFfZV5jP6WMaaF1Etem_m4yTgN7BUAt0h6NEQS1Vm1iIIfIusFOV24yKc8kde8x4LV21mkz0Q2yYktNVxlUh6qTvv-X7vdyt_UMGCp0zPHbr9=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon de Eventos Casavegas es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "quinta-santa-fe",
@@ -4156,10 +5404,35 @@
   ],
   "facebook": "",
   "pid": "ChIJB6iWOgAvxoURiovEZyf_tGU",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.2821371,
-  "lng": -97.67320250000002
+  "lng": -97.67320250000002,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzhMBW00TEahdvV1U5p1xBKihe2fNWkR2_YgICr2V8YVkyi1A9NrgZrjcvrn0NOZwrd3j9mIYaOAwHeqGG8ACvvyfV4FESj_ULYtoTdfs7LK_gFZ89IYJyoGjexKCyJKJXdzKhvxyh2Rmu=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RE9QK3Vs5CKmvH3P0luLHGKEqyTaVsrfFsXFYUIzVqo0xmb0YZUJqypbEDG2MLPjmw30OOWar_pOy9Hu5xxi0cRK1OqjEdv--zBcGNJdlyT5lsPQyfk3ISCVuCbAw24TmYcRUg7nXx_rcM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUtSwM2uFfSvxfclXThoJ6QaiHbewC8KtyylXrt5JWbojgSCvlUCtvLz33aDy6qEXsdwOkaBSgOfv8__X58ghmrD0DAUaU9-3uzEoYGy8Q6hLq4x0XWZF29mqWsinkfevSCcGN2OYMjlQD=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Quinta Santa Fe es un quinta para eventos en Tlaxiaco, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlaxiaco"
+   ]
+  ]
  },
  {
   "slug": "jardin-de-eventos-las-alondras",
@@ -4198,10 +5471,35 @@
   ],
   "facebook": "",
   "pid": "ChIJbV6MgYHht4URxCgYjibqs8o",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.336695,
-  "lng": -98.05166
+  "lng": -98.05166,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QNMDJVcpPhBL402d8EATZ47dTcmJtK9aAdcpXGU88boHRxaT6zt42ekImDjuNolR7cFIiu0WRtTVgsFSFtVbSoQPwu-R4rMIT6J06H_IVcEXLixp3W8jn-SyLPEILbEr4RYIki=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rw4rXGTcwbRHjoJjEtwbrlVImmfsgqlI3rfBGv-2vKDZW1lZjKkRaPN6UWFTN4ZA59n-vEFf9DKBK73OdmCZ12RjSFTmcb0kJWZJNALMSfpyD28oM8q0l7SLbePJpLdnOFbMV2=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TX3nT_nG7zlc28c5wf7bPUVSojz_DX5nFmHf8_SV2e9eYfTU8LgG3NqYHKldarY1JNlOTO7cw8MtMTCn7SGgUJLGi3CeUb_ySZFOCTsMR3ARt0pfuRz5so51_W3dT_7ce2HHJN8Q=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Roppongy Pinotepa es un salón de eventos en Pinotepa Nacional, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pinotepa Nacional"
+   ]
+  ]
  },
  {
   "slug": "jardin-quinta-del-carmen",
@@ -4219,10 +5517,34 @@
   ],
   "facebook": "",
   "pid": "ChIJE2qjm3fht4UR3-xS0mPQm-0",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3311497,
-  "lng": -98.058302
+  "lng": -98.058302,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKSbGwoujABCjPHyJcnNkrXVcuJ1BPUCCvtDj47G24Om583d98JiUJ7PnJeO2FoOCL32xYQQ9EdS7T-eOm9Eyo8Ts19OXjDI6PCIvexFhdbZ-5f0e9WcTYnY469yMfHd0aVIM_=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWa4f3mNAz4btsQxgMOEbvf0o_wqKEnhmobZaGnYXjGUnTbl_rsWi0M8tTkUgrjrj_7xUhf50xYAZJlw5rTaaHlRB2hOi20H5TAP-WOyeMRWtYWNE0PD-ldrYkP7pxvZPiOI5H=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Jardín Quinta del Carmen es un jardín de eventos en Pinotepa Nacional, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pinotepa Nacional"
+   ]
+  ]
  },
  {
   "slug": "jardin-tierra-nueva",
@@ -4240,10 +5562,34 @@
   ],
   "facebook": "",
   "pid": "ChIJnR4DW4nht4URFmTNZgMaZcQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.351430699999998,
-  "lng": -98.0518815
+  "lng": -98.0518815,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SM3fl-v-HRosFM0V4CeVVO4-TFQL130T5MUNpr1_MkL5oBicu73XZGqsWsHwc9G7EhPlsi0OI4Fn6V1HQwngH7Fyh8KjtjSWW1daBGENzQYDDREHZIN7UU-Qj7-8j0ZqQW-KRPQJzCBFvE=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWXnclfo6mUZfipsw58_BZWlaHVlPtuh5RCm06BUOvPiG8k3DOTOKwPH3Pg3dO5SdkJpgXmPrbC7H-Kq1dTbfhBE5D851DjY5UEGysYZNGXwFGYjSB-pkWLeSM_mFPvDM42h70LZnsUdFz=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Jardín Tierra Nueva es un jardín de eventos en Pinotepa Nacional, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pinotepa Nacional"
+   ]
+  ]
  },
  {
   "slug": "jardin-de-eventos-quinta-alta",
@@ -4261,10 +5607,35 @@
   ],
   "facebook": "",
   "pid": "ChIJdSHnbwDht4URKgnKczbo9ww",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3370344,
-  "lng": -98.05537070000001
+  "lng": -98.05537070000001,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sbl-_JaDFLK38I-sqfuIaPHdavDOD2x9hbQYes5WsyAllTvA7x-6UKo94Fu-Ni5SgUs3OGChrjGHPBBV_ELDFLaqVw3hFoUygt3OxWSHOyRT-MS8cE0nf7hqRXot2F59EOv9bfx1GPcjU=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TR1_o5tnDIPaQqaAvt1o8p7DTCQi-ZQHojI7ALLjfC4KwhxcmGp4yBij9kxFqcrM73G_QQs7gZMW6fXNfN90yNk3XCd1CAc4EGM_SDPPmjN_AmNjJTfxJ_AATbnXm1AEu9PcEC3zxEB4VM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpC8dLTBz-KWnsAj8iKDm6QyS6UkTgrYNdyqdVdFyN9PMxU_naVhsAQe7aVj4xqZTfqMqBjNOzcTqqUSEQes6eu4VEFKa0JhnvhHM73T93BfzRF26lKDqpFTPW_1Ko9zDt2ldOOVfX93o=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Jardín de Eventos “Quinta Alta es un jardín de eventos en Pinotepa Nacional, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Pinotepa Nacional"
+   ]
+  ]
  },
  {
   "slug": "didxhaza-salon-eventos-banquetes",
@@ -4282,10 +5653,37 @@
   ],
   "facebook": "",
   "pid": "ChIJj7BA-Pnxv4URumrZEyDx2qo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3239943,
-  "lng": -95.2482836
+  "lng": -95.2482836,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3ecc121WH6-H1aoBbM6yjsKEBp0O6cN0siCe2-neKLKCHLUQuBbxY0N1a7OrMzyV8RoaIb3etPwG8PlmOuNMAMuP1P9qRiQnkLBjTbLt4qJX53owqGC6pyPp4gxovCgm88NsCLA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SANF_7WyvnzclfDGM89ZvMASDtdC8B7EbHgpsiDAHSdbmSNRYCrRooxnc1T0KbcKAV__YD3IsPs5ARBrOj8fD8yH_Cc9-hk1VKpG3PQRLlP9LXm3GWLSL9HLWRVzyG1lp6Fj_8CQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAylC_M4u-4U0ohsshUDgIbjhayYYH4gL8F3BH-1C_V5lX53Z7v-Mml0RkZH7rUCw-LTbsyvI_WOXoVa9n9R-pi54CSpKGOohCev0Ex_rr5bwsR1Tl8S8FUG_2f002Z68TCRmEQA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7tgP8E10A_Qk6vfTjyWTS1tgFHLspJUqtkxMDKsvmt5a47clzo3RftdEqAmToxVJIkU7wRZKTAdG72DasCg_2gcP8AYYFr5fttW4I3OfzLXQt1vXRW1SwegnIluv3NJgbmyK-=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TT4lMp0_oez9t_WBpWRgCUeX6KNAzBQggJKsI-TsPAwJjdAdha7LgsfPqWvbmnmX6VIPSxlP8mKb-BjIQQmgGivTRxsYfauZaT23cxiju1MIqR0MiQvv3wJa24xD0TDHSc_Xw=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "DIDXHAZA - Salón, Eventos & Banquetes es un salón de eventos en Tehuantepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tehuantepec"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-guie-scaru",
@@ -4303,10 +5701,36 @@
   ],
   "facebook": "",
   "pid": "ChIJzaSFdd7xv4URLSPHPMom8L8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3225762,
-  "lng": -95.23970969999999
+  "lng": -95.23970969999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TK3cJQZItapsERGp8LIA4XWfx0rzQA9Z1DLj7zhQ9h84eWDJnvq0OC298NjQQ4kPtkzc9Bng9GxQGXLG_o9sHduF2PwppuJvpxH9BIxFQyYD_vbj5ogU0pk1U4PWcRsC1j2OJv=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TbZk_2CoAHZwMonU7fo3BSSmbPN4h0sHeGSKykWAF_B_rfrKxakkod2kOjaNKgXDpxUpkQbGkDwaRdXcvozio4ZNuX5os4r2mQVqTnZN92wd2isf5gDRqZ83I3BfaH8JrtG3pEvhKRcGY=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Thub_aVIBkoWWyMNLF9UOIh3CsVgLzovjutAiOTrT5N9D6FGRPopg-Q3UKEEQSantwF870C6-g9U51xwLLy_2_0qHKOyPk6K7E2pbSpp3fed6KrdwJxxjP-i-xH_yIi1deebW5Kw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8zsgdMkPBUqUwWd_qVSp5hQtmdaKC4_7sgoZwudXEScNZLv9VlsMsu4tVRThCT4d4GJ6TyJ97W-LPlSCOUdzENy2LKEZHre5ssrA5tGnHktchClRkCNtBLCJO_8pMjfB7767x=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salón de eventos Guie' Scaru' es un salón de eventos en Tehuantepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tehuantepec"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-paulette",
@@ -4345,10 +5769,33 @@
   ],
   "facebook": "",
   "pid": "ChIJM3lpKBef6oURe9ueoDgjE7A",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8894102,
-  "lng": -95.03628529999999
+  "lng": -95.03628529999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TUlRtRxVs31QAiyw4ZFAWJsuC8zlkLM05knb36nj9KmNaiIEaCxBQjRlw6DuPvXwx53ITBWJHKIWx3UZuODDMKPKvTj-y0FDbapCqsM0jXfmez29az0bp9OS2zKbeVplRpz2z6=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Alberca y salón de eventos especiales \"el delfín es un salón con alberca en Matías Romero, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón con alberca"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Matías Romero"
+   ]
+  ]
  },
  {
   "slug": "salon-los-arcos",
@@ -4366,10 +5813,34 @@
   ],
   "facebook": "",
   "pid": "ChIJDZ88IC6luIUR3U-9vLFM9yA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3189656,
-  "lng": -96.5911277
+  "lng": -96.5911277,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjQTGuXwUzQJsRO5wxF5rKI_Ay5Dpqj9IYVD3hpDWDfZzNqcGtyY5UZlKlwinbJqgLwG0WDr6zz-h1RowIQpnFz8ykwoQDZqLBEWDr8hPdXrVghYRu4IJE_e7Exu6LZ1bMV85o=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOWlg7b3PL_STleERov3Za03r4Sv9kRNFBg4CIJozhfArJgNvXkc4a-EU4SPnIyiT1IWot4ibDoex7HFcKZ7dF2BEomUm1cUWRr7Dql1yfIqCy2ZnynNjPc9eCjEnDVoK9YZp8u4dTUp4=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salon Los Arcos es un salón de eventos en Miahuatlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Miahuatlán"
+   ]
+  ]
  },
  {
   "slug": "salon-de-usos-multiples-gardenias",
@@ -4387,10 +5858,33 @@
   ],
   "facebook": "",
   "pid": "ChIJgfY1LgCluIURgLIU-TjyfyE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.3214601,
-  "lng": -96.5896568
+  "lng": -96.5896568,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCrunGbCiejZM8c_QJEaKZOOxvnoFMk2lbZgvk8NUO0JK5Io_Fau0o7tPlxmkc6uzQeKvCwfjcnHK3c30Z74Ognc74TlFQJ4KRZNGBApoInq78C5wDq21C7J7IghJAqTTNi9koRiRqIOex=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salón de Usos Múltiples “Gardenias es un jardín de eventos en Miahuatlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Miahuatlán"
+   ]
+  ]
  },
  {
   "slug": "quinta-los-cipreses",
@@ -4408,10 +5902,36 @@
   ],
   "facebook": "",
   "pid": "ChIJV8Cll_4zx4UR8QVdGdgY9Lg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.959736499999998,
-  "lng": -96.4916476
+  "lng": -96.4916476,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8wwFY3BOIXU1FPt_-yP1SgMFGNPHjxBCCN9FqPaFTkjd-mbywMLHXNinlIzvN0Mr0y6uvnptAQVArzXEc30R2r0wejW3ZY-hVnHrZQZIDeX2KEkTZURkKD8dKksjw3uaGg-s2eg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QPPYTQ2ty-1OXgQ5NRdcpqko2DuvNyFWpCwp-K51IaA4Z0PHd7SPFHM_kV2XYEDxRzQ2s8QH7wXWRYgit71kzbpEEW7jSP0pfa7WosjKTsST6ztZcI23rpoY_XstcxVLjvd2BcYQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qu1zCCbvixIl82oODif-i7U5nUDnZcD_fWzm6xJEsavj5Tdh4DkFJ-95wgBQbpB0hR92J3EDcZB4NYnyrcO2I-0Adh12x5BBRPXdrpCe2j2L5x0fPHGyLG3eD1z9-XpF5tBS0y=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqcDJYGyj0Ha-MCDsutNTXcKQprvw3RDNCtW5sX6ih04vlybtwpNwr3c47CdVNTm4WA_5FDzX31nW2UtuInWEKDScmKgHf2tBizmaZc6jdid8ovG8GQBNSpb5_FUarnyQ9pX-E=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Quinta Los Cipreses es un quinta para eventos en Tlacolula, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlacolula"
+   ]
+  ]
  },
  {
   "slug": "quinta-palmer",
@@ -4429,10 +5949,35 @@
   ],
   "facebook": "",
   "pid": "ChIJtdIyq-8zx4URnCzB6DcKqMQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.948760399999998,
-  "lng": -96.46965329999999
+  "lng": -96.46965329999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0EfGjbmu2reeA9S6vwfoy6gBbMZgmAxHlzkWz8hfHSIkYcXP-OHzY2p49dpmSAX5zuYWRnCnrHLUhaBj8t5KZuMb9tQpCpP2FD-heTxd1NBb8TTzB_W-pVPEiSBPqoC2dLg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCZyDc5GjZrHZyBq58XYLAf2FyRDK88LGpHloMGUiU7jJOnkfCBKSVThwTZCK9HyHgZLMMN23O7iGiubMDrN92pMZxiaJN7E8fdcDhDrwWB_Xfsehigk9VMkVJ11BQTSUNKzPq=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXKt0bPBy1pKgsko2vzrRS8I0C5PQDm9NOsk_FdTxhIaR5TErYKmc2URhKOU7EHSkwwDA-kyS_STxZGLlntuxi1XYU6c3JcORwz6vQlWU9TYNZ4X1ud7wqR5vUeicr4F2rbfY=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Palmer es un quinta para eventos en Tlacolula, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlacolula"
+   ]
+  ]
  },
  {
   "slug": "quinta-san-agostin",
@@ -4450,10 +5995,34 @@
   ],
   "facebook": "",
   "pid": "ChIJe-AqbTUyx4URzQu1sN8_R9Y",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.9537348,
-  "lng": -96.4729756
+  "lng": -96.4729756,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Toccgb_BlHGFR1o5rMyfdLXXTJ2iNeh6ixlQK1-qwt3Z4CQp6Zuu0yi8gs8FG29zUL2nSI9xwRfBLMLjOx4ABVdqruQPPfdWWWetLusCw4-7_zjQtqx_tPE9FNw61vYxOy3Q49Hw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOL6P4Dq6IQBSTJD8j-hXNKm0YIGOXPc4T9ebWrt_HAWQZsKNdA_asiUDpImCK3Ssr_9-lc2hATsCJhPFyaIYr-C_X3oZY3IeOEvCg6Jy_ZXx-4N5yCb8oc2sDAQ5F3CI6nkiK8A=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Quinta San Agostín es un quinta para eventos en Tlacolula, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlacolula"
+   ]
+  ]
  },
  {
   "slug": "casa-yatareni",
@@ -4471,10 +6040,35 @@
   ],
   "facebook": "",
   "pid": "ChIJmQqEr3cjx4URhZ0ftwTnDpI",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0744901,
-  "lng": -96.67825289999999
+  "lng": -96.67825289999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sl-lL_fTuMt4aXPnCK7TdHnY8wlKuM7DasJCJhoKo33-3OH8YrlDCvcQKkSitEbSu-rNGyUQITimMqOkImnxe-RoS7_66GZ0U_4H4mIv-yhp8Ubd5HOeYCF0Dp7wk1f5Jndg7h=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpgyL5-aiFvPBcxFd5dnF1EkWvXBg-kqzqd_DbVP7-y8wAaPTGOAq7Irf7rQQWkvHWZC0aSCbUAtWuRecJ9th4AqcshAagEe5Alj-AIFG1C8Nk2YSxUHN1W9WozYgr7SxCOMEN_g=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RW7mu7gNN9K_aeDOKUqm6veAlKhgE9QaT0wa3Guy44PYnKJq74wUewNzo72G975y3ywv7f0R--hSUtX9-lnfa-tUzz7mmcPsZDW7OiSNGtHwZ6C_K15bxjoPnyBF4MZ2HhCr8e2A=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Casa Yatareni es un salón de eventos en San Agustín Yatareni, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Agustín Yatareni"
+   ]
+  ]
  },
  {
   "slug": "jardin-san-agustin-eventos-sociales",
@@ -4492,10 +6086,34 @@
   ],
   "facebook": "",
   "pid": "ChIJC2_ZHLEfx4URx1fusyU_iE8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.127634399999998,
-  "lng": -96.7630391
+  "lng": -96.7630391,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SgMoqYqP9E5KBVHXj9mUoA096hmkBSyTFD8krolZwX92XPKm6bvnagwxAt-lWbCmCuxZmNU7MVkHo2gA_iLLgZrLlaocHmDWAuDqUcZopo0Pn2BQeeBcrTyuItm5K3_EdZ3tnvpA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7LzxKVJyx_Wd7qoGbO7-K6gCxFaBWZLbcPm98UMsGsR14cuBuPnf9zZzJU2znvK4KXL9panbowEeHsnc7y9oRfziDcurXREUhXU5i4SrXzAUwxqGp9Mrl1fKGL7oI_VrCMpBK=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Jardin \"San Agustin\" eventos sociales es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "quinta-asuncion",
@@ -4513,10 +6131,34 @@
   ],
   "facebook": "",
   "pid": "ChIJUyueXVQkx4UR2xKhhjiQx6M",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.045122000000003,
-  "lng": -96.62411230000001
+  "lng": -96.62411230000001,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sl9YzV196gXYUeP-1RxMQkGp01_-c3LdZVDGN7Ib0mWXYN1PCwwgnipEyrlHAkhFRfAm-0gJzRHdn6wHT5Y3szWS8gkZt1VvIuD7QK97S10OOiBUKhu07uzLUxpLYkdIs-XUxx=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSOU4ZaFfBSU3PbWKKponQloPZeZp-u2SlpWDoKTDLFnYtW5ZOsvMvPg3FDBmaSts-MU5gq5QjD-z_tOkvE_Qe4yG35YI5JEpfFjg_7DN2yop_6L0JOnYutR6BL5eLzjJfcr14=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Asunción es un quinta para eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "quinta-trinidad-el-tule",
@@ -4534,10 +6176,34 @@
   ],
   "facebook": "",
   "pid": "ChIJUfI9Lwwlx4URVhIgwmW6vXQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0453293,
-  "lng": -96.6386613
+  "lng": -96.6386613,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-YmcEPvxsUKTk9UWc9axSpeWvY7UoMo24yA8BMoMGIn1N0JEXbDeOLnmU0S4uUsj-GYjf_yAM0Tw5akQLyo43fhFYOZlUsOwXFOha8jPZCbjzD8d1hdxfKSn6ktAjDe_fvbyJrF2zibox=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TbxifeywiRJeiye6PbZgBQ8bKzsnhh0vUF4G_YAepoZiqHyUKlzY8upmpehG0426DnJ9jGT5JpzYZqSJS8V9LnXvoiNIiodVPcDyzg4qhs2u-pRsM4CXut-SqRRYmoOBNs_KnT=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Trinidad El Tule es un quinta para eventos en Santa María del Tule, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa María del Tule"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-los-encinos",
@@ -4555,10 +6221,34 @@
   ],
   "facebook": "",
   "pid": "ChIJU2zsHY8Xx4URWxcDoBi7dYs",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.9442782,
-  "lng": -96.7505558
+  "lng": -96.7505558,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rhoh0ZRqnc_2JYG9A2-F6B4Jx4mbMT_qSIsCfdTCb8IiyFR7xoM4s5G6EDEyJDRYg6cztTgx27RXwAJ9HO6bDCqcH-Y9x_CNmvqFlIxv0IFqQeL63dyfLdtUyftNwR0EQ7-0gOxw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNldR0owmORT7xOGDC2X8SjRGxNYValFFaRoDyYpCDuVF8yH536ko4NzSEUK-zydmffV53mUYyHcFfTsZ4rvyaWUl-AEX8gSyUB35EN4SDUnpiSynmD_nzSeftLC_NyeYlkwilyg=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon de Eventos \"Los Encinos es un salón de eventos en Zaachila, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zaachila"
+   ]
+  ]
  },
  {
   "slug": "lani-eventos",
@@ -4576,10 +6266,33 @@
   ],
   "facebook": "",
   "pid": "ChIJQ-ORZiQYx4URcq39JNgi_FI",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.9584931,
-  "lng": -96.7586335
+  "lng": -96.7586335,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T7uxjPaq9eRqZdDWDoTC-oxftQenCWmUvyGCu5mhDV5tA38EN57-je9SI0FUycUz9VhAVufFvx3QwaDno3MHSOV5htJxexrp9Kcj55QyNlgEksW5fhEoFDnCIiNgNCRQkODCo=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Lani Eventos es un salón de eventos en Zaachila, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zaachila"
+   ]
+  ]
  },
  {
   "slug": "casa-cuilapam-jardin-de-eventos",
@@ -4597,10 +6310,35 @@
   ],
   "facebook": "",
   "pid": "ChIJx_ch1TAZx4URiftyPUtndyI",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.992292,
-  "lng": -96.7782876
+  "lng": -96.7782876,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYiRNxmaeQs2LNSsIN5G7p7ZWUstBxk5wXfJk8FZb3BUWNGAfeu9qCJRp6nsVwmM63iKOSb9QTQntM8s8A0ql9MX3WV4DArfd58m2tosIe65FjhXzFUVhteA_Q-Uw_7YYzr1c0=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7TK4GFsSEzThdrwZLnWDLUagxGKrkOrojkkS_GI4UGI6Jygsl0Fn2XLVEEjeom2jF9wdQV-DnYsXb-V7AMc-hM5Q4dAitibEUe1mmoPkvQHhCBrYvl87OJpeUiJb4xc5bxMTESw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SADYxlHJ6F_WYK7GqGt1V154byTW-Q5pex6eJllGXH5y4HS-OkmXkLYfmDhgmvfsHOqw2RY7C5Lcslq9Cqc99g3mA0r41znEWFWC-fwaRWKhPn1zORvXXrImeU7XRieyA8JUnj=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Casa Cuilápam Jardín de Eventos es un jardín de eventos en Cuilápam de Guerrero, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Cuilápam de Guerrero"
+   ]
+  ]
  },
  {
   "slug": "quinta-diaz",
@@ -4618,10 +6356,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ3at5TuAfx4URbbopC0SNWmE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0950131,
-  "lng": -96.7577455
+  "lng": -96.7577455,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZzwVuLYn-OEIZSco_7-IZ_sdg3sse0hDolK5f7p7BGTwbO1bGPFU-g7uZRUWj2Vb3eKiAMKLSUCIXFeoFiUP7L02-IMNVFDdg16LbPtWAmtLhKceMpqhjzM8YCQql8Xx5ZtQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkdVDAHZw5EuskwrrFZwCr7I2XQy-HiMDdS4dTr7xHnexiGM6MVPX77g3YpgZT9gFJqC9fucxPGtY7ZNspMm9ZzA7iBjaRbDd9ZGgf5NAT8-WgS1ujLikt_Hq5LL4Dcgmq-zdavvKGKll7=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZjL2lyBRRiT9Xf9c2r_N7AEDestRykxG6jXkCJ7bLy46bFSbgcNSHXwIjYGYBUKlYBRINBT8fwNqqgOgmo1jOVm3uKh9csTphegnCLTAQK7FG70WZvt_JSkaIvHeBTxJGxU2khMTwrLM=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Quinta Diaz es un quinta para eventos en San Jacinto Amilpas, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Jacinto Amilpas"
+   ]
+  ]
  },
  {
   "slug": "villa-santa-maria",
@@ -4639,10 +6402,35 @@
   ],
   "facebook": "",
   "pid": "ChIJdVPXWYkfx4URkS_ICXaqyIo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.147860899999998,
-  "lng": -96.7545628
+  "lng": -96.7545628,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRlalOWTSf2_o0nmP44IA1Y9SxBFJWh9QAo2KuzqyFzqEHI8f_JASoRetRkH7ZHLQ-EXz87MkJM2biBBtsYpPan1ZbsumnFF0o6OGPRpPp12VHAG5BGwMtayDsZ4KyH3fuFyMl0w=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QEhBczTreRQfMuw6flgqX-unIN0CpKy-XNS2vrR32zw9noOV9r_Zwnt7FX35k2vMAXyV5WfWkJz9B4fNLi7RCi5IRmeA7RvzmxI9m4AN2DkUTC9Mh8M0cHfiS8fzYmY6klb_nt1g=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RP1fsXGEXWy5WaY-9rHA5ALgW4KHRtOe3wdDE__T7c_TjU10jdto6Fhs1dKLrEKm0Nkdvx6RYKgRs_3uiX6Skyy6ekglaLn7ejdbdLx-8wBYjQrXT70St_RbW6TF8p2B3uRlEL=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Villa Santa María es un salón de eventos en San Pablo Etla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Pablo Etla"
+   ]
+  ]
  },
  {
   "slug": "quinta-esmeralda",
@@ -4660,10 +6448,35 @@
   ],
   "facebook": "",
   "pid": "ChIJe-6GlGUfx4URgRmZ-2rk8Wg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.157581999999998,
-  "lng": -96.7803436
+  "lng": -96.7803436,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdXFDT2067l905E-Qgsqb8Q3T1S9ii1hzKyVixUNhBAesfYz3nc_IFBukq59tThsBcy90nbmRH8CI-3Vcued3069fMYF9poflwy_JZRl3kjCbswwCkt4jgCcPe0R4_HAPavtshTA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBTE1H3Rlogy-a6nqEXJ1o_h9DgT2oeU3qmM7kIDVo71fjdSgKP7PvybnrrRrZ9uuIJ2Ft4ULdqvi3wSwWDslXMkG4Cd74f-zZYKnORIOIGlm0J7aPr6aYhYpPDrn18fDNBpDqtI2F7gU=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMhE4vaW_oLAZrTIGt_kfwouUh6eREI7H5tmObCMaeqPOZEucKoZR1Vf-pI5UibnbMzTjQVm-W0YDrr0VW2zBTTRCP5V8O2wqArUjlzX2zV-B1JNibqek9mw2lDvnuBU0uVw_sBigTHww5=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Quinta Esmeralda es un quinta para eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "quinta-marieta",
@@ -4681,10 +6494,34 @@
   ],
   "facebook": "",
   "pid": "ChIJaRk70r3hxoURCQFyC2AmDMQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.2054795,
-  "lng": -96.7928472
+  "lng": -96.7928472,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSZGaI9q_yPywuWA4BhiSBDDYNVLQtB0b4haKq_wBnCKLBufe4ZbJQa86zISSCUOyl1OD0EwV0NaR0edWsraPsDAiZmYbFRDIUxU0DB0_5WmUUiPpxyzHvd1Bv3r5eyvDgYNAI=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzWsjsn86qn43WllcAb6eGpVCoee2Pp48RAEwYk6CWiKx1FEAc7uDvSCMYA45WJ1qL0IBzcZJ0T33k1v9gwLTYf41jZ1uGg3ZkMoGy9Hv7mZzYUfLoImkPphR5iuUwCD4inVMBxArBP9w=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Marieta es un quinta para eventos en San Miguel Etla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Miguel Etla"
+   ]
+  ]
  },
  {
   "slug": "quinta-del-carmen",
@@ -4702,10 +6539,35 @@
   ],
   "facebook": "",
   "pid": "ChIJnT3s69Ifx4UR_-SMGaoFK2g",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.166160899999998,
-  "lng": -96.79061899999999
+  "lng": -96.79061899999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2baA8aA9HfdRocrDWx_U_Re19kyOqyljfvr57M5ct_S2k1vN1ifSoqLpcZFssxvgDpPL0GAvZKzoCzJEeG7KkscBpliojNOM12VyoRrKcVaNGTszAyj9b-IcAr4fw5BF6o6JpNw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGy5lz_ceCMe1HIz6stGVzzDvjUxG3aAnZTqs682lKDzMJIoQ82yxbzpyqUEpK2SA6Bj27W_nx0trGNVmyOtjtdBCCGFY4TBwIu9XyuSdBaOdEENnRpH2NjSf3jIrxFrQs-XWphg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RlceGap0GC3tMknDE7BtpFx0WM_X49aB2CdHumSziqzk3XC89sYs6k820FwPBSe01qYUQF8lSNqs13--gZ378hbANP1FfYYjllo5Skpk7nFDSaIApIKb2rfiQLHy8PoHyEhbj8CtAIvmu0=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta del Carmen es un quinta para eventos en San Sebastián, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Sebastián"
+   ]
+  ]
  },
  {
   "slug": "quinta-helena",
@@ -4723,10 +6585,37 @@
   ],
   "facebook": "",
   "pid": "ChIJpYa7Etcjx4UR3g5TqfA2tUU",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0340785,
-  "lng": -96.71654509999999
+  "lng": -96.71654509999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAYsSG0tsCpLvTAiPR_jc_MnbVwwIdNpk-R6CNTit_XaBSyv6zZEgaxlLgmUPFN-zuplB3ZX_hvgr3l_SzD5C00SSRmeZETO1Yxp3YNzHzL5rgN4zP5y4UN0GcQf_fq6P7CIuGUA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvLKNObbB7dgnGKQw4-c0loSfd57JlHjwcK1DfwozME5kxV6J7-VFlJXKTLa1nVwjTPkGQTzZgh7eLHMq1nvBDBFI4pIRFPOQ4E2m0CgmlkPCPfTYY-tKPMh9ksWY4Q-eEI1bTVbjHkjbU=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFd97iZdqjIoICwyFP1B7dR6iNy8erjClkAxuit6142UnELiR159w4tZEluztl6V_3frn8lrW53LZR_ZnnAS-lOB1QxqDWBV1e9A0Aq7FqCMVYycE6DLRDK-wWuMg9gbnrPmGn=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q0prvbhjVx1t8dE_1GAaNFN1yd3AQllpwuSNBfTdL9Lmxa_fC53Q6F6awGr4Y36wHT8__h2I-ixPswLikM6OstKH6_bR_BPdLddHK4McneYTQbQfRlaLg6Vc_pniKJdHixlYcvVQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RB1x8zbwSG5YdMBfFA3r_Zrd6UN9kpq3F-C6qVurnSTjAfkHIbyRjcxd1ncDLIcanZiBgpOW4SSpUTZh-wnjjL21FTGScHD3VGVpwtQDt7HOB89y7MgVkImOm_D-swizQynAPl=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Quinta Helena es un quinta para eventos en Santa Cruz Xoxocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Cruz Xoxocotlán"
+   ]
+  ]
  },
  {
   "slug": "quinta-la-herencia",
@@ -4744,10 +6633,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ2elWDr0fx4URq3pnCIU6N8w",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.1311908,
-  "lng": -96.7806482
+  "lng": -96.7806482,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJ4XPzcIPcfHfmpUXslienGmcdEJD8pSpvx2x1xPnt4QWqieJkdKUSJrQGH0KWxLYxI_B21mfwE_Nm5qHAIyAduso1peAYRy1JT-hCcPj_AKTGBCnYekQn4TYN_WRR5UNUDBoA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QYyFnZZ5JILq3TMpbIG0fb1GHutOFX3qWo-CUfrqp4vZRd4OXnPRTeUjmI9vvuAlulonBD1hydtSh_7ndnGQjIwTsljkfaCnjhF0KGc4DqwJWqgJskuUP68B34hREQgLyY3uA5=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Quinta La Herencia es un quinta para eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "el-asador-patio-de-eventos",
@@ -4765,10 +6678,34 @@
   ],
   "facebook": "",
   "pid": "ChIJubTUQsRBx4UR9Xwyld1nCEg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.798159,
-  "lng": -96.67495679999999
+  "lng": -96.67495679999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJoobNLXARXY2eq5BPui0sAcXH3ca0hfTDGMccveEqQdKSXHHmXZ1biGFAhv6gjA3kYvRP9WhI30BKjxujdN4bbrhRS1E5P4yTiotgeeQ2tY3Jxzzx1D363HWmqxsk6S-DEiZQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGGSt5OIcsLEunkpgc-J1BNcLpsrYIGV4BXy_59s93FN4FhPy0DkxBshS9kmJ427oBajQVMA00NgBDLUWO_A4HPTZ9lbmNp5SOVZCFSGxNQ190l6pLYKIZ3lWLZHR9AhwYyQJS7Q=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "El Asador Patio de Eventos es un salón de eventos en Ocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ocotlán"
+   ]
+  ]
  },
  {
   "slug": "la-casa-de-la-abuela",
@@ -4786,10 +6723,34 @@
   ],
   "facebook": "",
   "pid": "ChIJpcUCcK9Ax4URglDpaf1j8nw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.7960544,
-  "lng": -96.6737972
+  "lng": -96.6737972,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QOummissKFyAs73U1HPl22lTbTI-zL0l6JvOjN6zCUHorTgzhs2udP0X3DDYTvrfVY9HicwqS1aVml38j4u7C4gt0uGN2ukbjU3Aocwa9PuVXpMIM0eFCytSp5R4xT5oYqTznc=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFRoAoRb6OiovjfVN-w23KfabqvTU06KNWXkA5aAgCiEWDyhAtcMZAo4nW-YpjwIkhWC1oELSYqLKJlSKm3cvjd6ifW_KX6KH51YbThzNeYh9bxWOyqCeD1EaE4xd2b8zrsm2n-A=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "La Casa de la Abuela es un salón de eventos en Ocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ocotlán"
+   ]
+  ]
  },
  {
   "slug": "carpe-diem-jardin-de-eventos",
@@ -4807,10 +6768,35 @@
   ],
   "facebook": "",
   "pid": "ChIJXfhjswE_x4URA3NGN-rqhZw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8083025,
-  "lng": -96.66597929999999
+  "lng": -96.66597929999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-VVw6r4NLucMoTG7erso29FYsXsKIEq6D2C-J-jcWTbWfOMnmo3vPVj37hjMmuPMHS9Qp0dJCwpov6vsa29sjcNUj2FgqGnp2lUg338_-qo2o3-Qzoh6OSwpWp-GglvjdcG10hrsVv_HI=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWZCIAIAvNNpylAWMtOOgMz-31hs_nJvXHU1beGtRIOquyZ2z3olhrY6WrIZfpm-UJoSI0A_2_Ig9rIF00ny1dBTdaX9e5gkevavx3Ly5JRNIYAtyu89ZfY0AZlR0AKLBzm-QndSTvvR5l=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQn5vNqpk5OGvVRsnKaQXjFMrTD-164ODZaBzg5ueSVkZIUCRfvxcci8PwEt9pnMNqhhyk1s--eoe0pgqisjadd5vAKnl0WNdXwUAAhhqMUcR7Aq-7chesCnapWZhekQGdJP3IhlOQySGN=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Carpe Diem Jardin de eventos es un jardín de eventos en Ocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ocotlán"
+   ]
+  ]
  },
  {
   "slug": "quinta-elisa",
@@ -4828,10 +6814,35 @@
   ],
   "facebook": "",
   "pid": "ChIJG_Y6mbpBx4URt1_GHNAKSak",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8008353,
-  "lng": -96.6710907
+  "lng": -96.6710907,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoXKS-LSF05naoYe0Ou3HUi5No9sDa-S8Vj-YWWf0pyvllbxTqUPqxsEjU724BFL5y8O0aqO9b-UtTVxL0vWmmcnu48mQmJDFORZjRGgNGhMZ884XW4ds6esZf0zyuwTY5h50PljhttWKJ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfCGdfo5wwksHFjRKwMCGmjXJAIOHwPlfLLFt9_MeXuFrls4jf6lyflInS2nuQdIEZDKHFurYANrIJE1oWBpxOl4-UIL7Xgo8r-gQ-Lliv138VhEDdA3TPNvXRoAR96za_HEXP0tiLfq4=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tl7ZuEGuNdIX3obtlEajSM7bBZmZFCuxMRVOaIAMAIDgMtBEYSMXjjpSL-jO6URO2c5GwfZh7bNm5y68xTDd13tYt3eEgTULRxsboXqTiy2OdSesBf_1dFo1KEI9p6wIJbnnZHnsrfULSr=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Elisa es un quinta para eventos en Ocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ocotlán"
+   ]
+  ]
  },
  {
   "slug": "salon-chrisbellys",
@@ -4849,10 +6860,33 @@
   ],
   "facebook": "",
   "pid": "ChIJ40jKTMVdx4URZHTWFmbvzJU",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.5661307,
-  "lng": -96.7270279
+  "lng": -96.7270279,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2xSrI9z_F50hRPoVcR1wAAixzwcKHuMw5hWociuHjHlcgNxnh56r3EIiIsLTDZ2lrFwcw-kM3PtiTLMglbHbzy93LMu5YCGIe3rmoiYNz6Vd3IcDppw8bZA910YQUFZzlZtjmPQ=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salón Chrisbellys es un salón de eventos en Ejutla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Ejutla"
+   ]
+  ]
  },
  {
   "slug": "jardin-el-roble",
@@ -4870,10 +6904,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ7dePp7Ijx4URXeVq0guuVBQ",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.054403,
-  "lng": -96.6642964
+  "lng": -96.6642964,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QjqbZBAeBrXVkF3SnWUhtfwAiDhuxxDRZ_r-KlWLPWL2BrUfKaPLSDAYdjs1qPX73jrgSutkNwdIZved81j1CL3J2VMYIrruElQtjN5X7DxmZWNFuTIdi-Gox35v4kYIxE-BU2tyQTsAo=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q64JuLICsYgR0a17ZZX7WGTh4G49DsPbd-aAfeZls5gS5nlpXYmwldGxVgBLvfo2iEtU92fb88BSQHiMfeBxQgDxAjAz4T89qyA0LIePMkkCOM8kBPT-xFRQHSRo6NPOveBzHfqLoUNUWX=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QJmZfakSCyHtz7CHtxPSAzIuGdyHVd2ghyTTWbZQwmW9882_IZwWnYiVZpfCK0AZl1jT7lH_gh4SGtrNH2E29rsjgIsskOSUcdEbt9I1V9pxzIGok2X4A7U0mcLUMcshgS4OTj07uqMpPW=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Jardín El Roble es un jardín de eventos en Tlalixtac de Cabrera, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlalixtac de Cabrera"
+   ]
+  ]
  },
  {
   "slug": "jardin-44-catering-eventos",
@@ -4891,10 +6950,34 @@
   ],
   "facebook": "",
   "pid": "ChIJGylzeKfnv4URkx93EBYC52w",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.1835337,
-  "lng": -95.18527619999999
+  "lng": -95.18527619999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFYwt8u2B43_flxXoUNWofP7YwaUCI4C8gFKTM1C9y23-3oQsfbxs7Wemty0XFSGwPVJbvj33ZXA0LCTBN7xuW-lqy-diADEVHuOg6UJ33FbrR5Q4pkCSzXAYcFIi_U8tQXE1Lun0w_WEm=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SKrECbhofCnRrbmJbsWpH8tIrsFmQeee19gNXgihHPm25W3ICTKDEP7HZq8vqEmfi_4LEQ-Us2SEiN7-ypGew4vrYlST1pnUC6omYnzOQrWGEQdwjJccaDKwgUuUl03ThgleLWfa3a5ks=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Jardín 44 Catering Eventos es un jardín de eventos en Salina Cruz, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Salina Cruz"
+   ]
+  ]
  },
  {
   "slug": "el-jardin-de-vivi",
@@ -4912,10 +6995,35 @@
   ],
   "facebook": "",
   "pid": "ChIJn67T_bsfx4URvBZYtig1Ir4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.1043585,
-  "lng": -96.77368589999999
+  "lng": -96.77368589999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1SycAY36zF7JKIAwq5K-iOW1HHuNeXtRivHEkTvaf2WRvefQEbNPZ0PnWwVWV63wO9w1TPWeHORjctvUkrdC3vJRIr56vnUjn6HbNl00ptsU7gykE4v583vm8oGIjJpYpHduV=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TDo4pU4zEFT8BI1qzEr4xeVxtlwqWaMPaPufc3ady9KSuQboRiqamLC8J53wY0k8cg14L8X8T1pmjnHUxnB7pCxjTM_eudxeLG4uCbTtxnUs7IqK9AjF1OvOWkKc7usjLB2RJE1w=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFEeH_H9ebK4JzI60MTx3UmDiS9LJedl8Kd_Ydb60lJP4_7AwL-ffdMUIYhhOeEOSjK9GkKQ1RjylGrnOJ-A2IXIDy3qvbO7OSnGjbnOF8vyeq4hM6QYyNLeXpyUwqsv1KXUXy=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "El Jardin De Vivi es un jardín de eventos en Santa María Atzompa, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa María Atzompa"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-quinta-yucunitza",
@@ -4933,10 +7041,34 @@
   ],
   "facebook": "",
   "pid": "ChIJLbCwBUIfx4URPW5rFBZ_FvY",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.1052125,
-  "lng": -96.7749502
+  "lng": -96.7749502,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Stw0X4aECpx9b8VtiPGrOHANkZZ58o7VTBESRwRSaQuQcvjzS5YrD0nmlw5OvXpOdc4UevjcdUwz5WudK_-wt1y5aFsIonXrd9rh8lGa0sdl38SrJNbUPR2Qe_OmsV-VMUx6bN=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qk421i-soKk9jDWQkQk-Cl5fMWFYztAB4DRv0ozYQrGhj3Brhtan0Q0lD0u3WI4zKsngvzgF5K00WkAcIhbQJ8rt75-wnOOGfcYO49AvedxNTic7DyZobC-CeOWSkHWE44MO5GgQ=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon de eventos quinta yucunitza es un quinta para eventos en Santa María Atzompa, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa María Atzompa"
+   ]
+  ]
  },
  {
   "slug": "jardin-real-san-antonio",
@@ -4954,10 +7086,37 @@
   ],
   "facebook": "",
   "pid": "ChIJ10olwu0jx4URo_38npLgd1s",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0293785,
-  "lng": -96.7049392
+  "lng": -96.7049392,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3YQtB6Pui3OSmV-W6auFNt11-CKgzbAUSwV1LCHEFtq8IYheGPxLlNEl5PBqefDbyetveC6ql9dDebJDm5DQ5Hg-eAFzNAwHutg3_iwEBKttd5ch9JPFVLuhWQrAe-XQNYmB2FLKDlBkM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9KFRiDBLYN06Ku0cEfTe3FTsW08d7s03PYQDfKMx2OwBUxwhL2GNsVOvrFEPMt6suS4YEjds49IQD_sfYvutUWYCwHKLA3HLOocHdmbQM2uImYHTTNoAm0fNG5TaS3QvH_x_F=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGHeTSlNlVziDltVRgI03DbFd4R7mrVi-LDzOiil9XdRwPaAL2Y10RNMlxa6xPSR4JeqZDQRFpya1ZCFYE2FOasjn3_LeKXgEndKumfrqjR7izsUYYC9k52NO6KP9K1b8849V8=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RokG1ik-oOVCV3oq6jKK1F86RtyuJSYxrZfREeuyL5HG8CN_3jpR2aMRj2DRx0DwjctOJrk3vq8XsqewHSe4tfnmKwtXJ1TjzosYYtl2aY_fPRKfW9FR_T8g550mNVXAfE5zYL=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qq5zvEr0zip4JABDF2euAHL4R_dVGsnO6UEin56AYgojMH5fX9HUQA6UVju276F9sQrQEfcXjeTVeahQtai69knXDHELafJD27sS-YV7exdiZHS6vhac_eqx6T1Z32_CIQQ9iv=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Jardín Real San Antonio es un jardín de eventos en San Antonio de la Cal, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Antonio de la Cal"
+   ]
+  ]
  },
  {
   "slug": "eventos-la-experimental",
@@ -4975,10 +7134,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ8czAm08jx4URv-mUS0He1LE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0247867,
-  "lng": -96.70883409999999
+  "lng": -96.70883409999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RvfcyogxKhStxdc-geVMBfd_2ztVkHqA_-jgdwbTk9A4kiAoHZDgtNemPABe7kTcBlE3D66Kj3_RZSOm4XzFNC3wqpOJKqnw4AT1BoF9D5HYPbPH5Q8cNI-OHczIv2ZHj64jjiDw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R52Pp5R5Si5euoYSUn9hMbo1Lftxt7nAYSNjrQq7ZcWuIoQC69H45lRMVE7x5Nm1hGL_Y1TbK1yuyOu6gpH-8ElSTB6MGwencec7ybZi8tm-g0o3i4QV7KHWvCSHYSMmt1veA=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Eventos La Experimental es un salón de eventos en San Antonio de la Cal, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Antonio de la Cal"
+   ]
+  ]
  },
  {
   "slug": "jardin-isabella",
@@ -4996,10 +7179,34 @@
   ],
   "facebook": "",
   "pid": "ChIJCVYJYQAjx4URiFSBeFf3hrg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.024671899999998,
-  "lng": -96.7153525
+  "lng": -96.7153525,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7SKZ_Jbj2omAxBB87rnR4mF4XvlTqemGSQSVeWHU0rC3SMHMaPQFakrIELgypvrgGZKrHHSB27lIOdkvq-aGxRI5Wo-uyrUxkUHZWxIdGlk8fp7uaE6rp-67dSv9ZKQhI8E9ZfaI_IyEv=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4lAuSirOMqwHv2VkXhFDCcy86MvrWbeCaxLlPo_rkWYAM05ZrAlzcPM_f4A0TVu2vjX_S3hOx6mBQ72vuHAYt4xXYOSw_yz3h4Ri_7I0gHHMA1sr7YXdUVnR6O5UCTd1EiJSacSyWbsk=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Jardín Isabella es un jardín de eventos en San Antonio de la Cal, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Antonio de la Cal"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-quinta-real-tlalixtac",
@@ -5017,10 +7224,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ52oU3lYlx4URWL-cj0n3OnA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.055148,
-  "lng": -96.65105469999999
+  "lng": -96.65105469999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3R5ZZo3Szu_OfhQoW5W6k_64sGbuib9vn1H19Z8wgy1odcYYGi4owXaKzKggRTIM-e9w_mF9idtoOudxFrJVMxQnTppQKGsrxHO7gcyxBJaciM6iEN06O0K_S1fRoqFwGUyhhqDimFbo=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPSzo0rDefvO1Pw1JX4TFdwTa68s7IaLpB1tI7qAoGfgG8dyZDk_yHK32deXcWqtu7GZ7bWG7jQL1wxNucaGbL2W2o-U6MZJ8D0JqHbMnHdHAElGFILyGNMwANJIRXOqy6WLQy3OPpsRUT=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon De Eventos - Quinta Real Tlalixtac es un quinta para eventos en Tlalixtac de Cabrera, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlalixtac de Cabrera"
+   ]
+  ]
  },
  {
   "slug": "lisianthus-jardin-de-eventos",
@@ -5038,10 +7269,36 @@
   ],
   "facebook": "",
   "pid": "ChIJLQ6hQgMlx4URN_DNhZopfyA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0546857,
-  "lng": -96.6573949
+  "lng": -96.6573949,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKCC1wBwidRzSzueyyiFLyw9ngLPcRIkOrK4QANI5KvsLfNLxNiA0AcZQ-7ZzxYm0070qEl9prx6-1dpHBrFIBGz4py2cqAHuMs6cBoUn70n5cCeoi2dC5lolbWSFG_ncSCt8Lsw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rfe6PCfazhToYckaLhgBlLoC4B_FFHk3d5rBQD5oJxmaiNLPuv0oNWGDuiBmORRhJ_b1ueCh8BfCUZoQdvzYivo0rvM1nvJodLvWXO-YQNFC8kyzTaLMUHUWeznPFLOZ4ABFw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RzZ4JstPUFD4fvMF1_shsEIjQawtf5xn-OyfY1ZjshGxv0EpJFnYZr6Go4p5q4iZVFNzZoU2R-qCrBu6Tojo-n2-my-1uouJP6fGLRsXHJXOVixmrZQL-qa3nPe7RUGswKu1vpQw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuU0dv0wJ1TtpAmxQDdtVoAIcW1xn_l5W6-GLu4muPAmQGYEhgoXD-OOmntcFRTssVS03bOWqx5NT1SNf_K9YE0t2DFxnzAynb_-n0Ym0gYyelm6_L6wZzZGAgrq9akB3MhnU=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Lisianthus - Jardín de Eventos es un jardín de eventos en Tlalixtac de Cabrera, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tlalixtac de Cabrera"
+   ]
+  ]
  },
  {
   "slug": "rosa-real-jardin-de-eventos",
@@ -5059,10 +7316,35 @@
   ],
   "facebook": "",
   "pid": "ChIJO56SAOI8x4UR98SJqC6iijc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.9613183,
-  "lng": -96.7065867
+  "lng": -96.7065867,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROTn2kop7arYiJTeAiSG0O6pYqJrw6KAHW9m-vtUiTyOVU6vtHuMpuTrH84GJC1eCP1dpysupZ50wt02H2Fz1ZkspGzcXVkCR0dbdeHtW2zMw5QneI9yHaAV1wuudOPq1Jw8rhGQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_RUhgmusDzJbbznS-Ic1SlFLdmKZlDymF7o1Hci6mqBOIb2gLiUuylstmsDEC-oZPO-O9CsIzPeuBaAX61It0RIU1i59Fusk3FU1UdrgKW5e-3eTzCQux40bTqCkxMMqBE1pJnD84K26k=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R55EG0-V1ZEKxn9RUtprq55IJ7KBTV8iifISaAfOPTRwlw-E0J8cmpi5YJNFx6HK2fV-nSHZoI3KWmvGYBYnFwZO7kPGzdUT9vNoR859OKrm20p7-NpW51zhxqPVM6F0FAF0SClcbJJLY=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Rosa Real, Jardín De Eventos. es un jardín de eventos en San Bartolo Coyotepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Bartolo Coyotepec"
+   ]
+  ]
  },
  {
   "slug": "jardin-las-azucenas",
@@ -5080,10 +7362,35 @@
   ],
   "facebook": "",
   "pid": "ChIJm_c6sSA9x4URCPOxUZ-YPpI",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.972790400000004,
-  "lng": -96.7080415
+  "lng": -96.7080415,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TpxEoyEKabrAN3WqaGASCWo6JzXCZz2ZLlAVdfI4X8h24y_JYKz5IkDcRbILHQ18guhVZQeTn4sE-K84WdUEPcZDOkQ-UgxdZM2sMTKXnik7lGYIeiqrR1qNLsCR-fdBIHOU8o=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TnP1s2Ow7aYY3jRBd3XQZ8NwqI2UZlXmr-6dK9XHIisPdB-luAuexeikNO2KNnqzmMR9XyM30sSfggMiuz39qDKPwOf9MjrwfTeofFRQQ0tymmNuR5L3leOYDyubr0PmyyY8-b=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T4B64VZjsf3EGT5CEMAS2fBWklWW60uTUATB8KNQjMNeUvdwkJnBcTAJAS3OANi9bXkLgOVDcYViRm9TaXCd6KmRfnHrk4OOVnIWjTSgihqUDsLWfR9_phKXGcTQ0QyNnK6RX0Ng=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Jardín Las Azucenas es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "instante-s-jardin-de-eventos",
@@ -5101,10 +7408,34 @@
   ],
   "facebook": "",
   "pid": "ChIJGcTCdwDnw4URkafnTchN3Ww",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 18.094470599999998,
-  "lng": -96.1050691
+  "lng": -96.1050691,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScN7NWwDvPvW4alTNwrS7c256HENjtET7pPYtkzYj_xRUAuT6cbtmUYdXVrN0nBQbClbw3XiZJAuvxfvfa0hvF4EfoUd8bwzDbyViJMLCA5qn7iMdo3CCy7VqZyZgb6Elvr0uQRg9rkj0=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rtj0GaPg4a0fw4uRop8hR_pFqTqj6WVDYeVbH9PnPAhM7cPcZ6vMU-6skcXQ956hN38dAfTu2U0H6MxgYp7ASfCl1tTs-_CoJNp6JWhx019_BRM6-hxI1UJxxmHWOYjmW-uNwdUMuN9h5R=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Instante's Jardín de Eventos es un jardín de eventos en San Bartolo Coyotepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Bartolo Coyotepec"
+   ]
+  ]
  },
  {
   "slug": "jardin-valeria",
@@ -5122,10 +7453,34 @@
   ],
   "facebook": "",
   "pid": "ChIJa9n-ZkI9x4URojemfIQ8OX0",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.9598837,
-  "lng": -96.71146569999999
+  "lng": -96.71146569999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLTP0PCX33E77F7weQ3E93MuyJ3RSZ1-UxHhBel48AVcDaPQNmcf9OSnaoB8N1tuZrfww9F8mwZWjf4vzfnraJpPIMu4Nj3x4r15--Ri4Rkvihyp9ETydWhTVbCTJ5RYuyhrud-NpjxOs=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVwepD5b8zfQRGAXwpN68cxSfxi9C3dDX7q-23Cbz5cag18L1BqLzHBXpiZza9rntxRhTb3M3ScZaPK8-1mxwft85MYwSUeYecOQNTT0cNqfGl1GFW5xOI8CNB6wUSdlN_B-knzt2av3A=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Jardín Valeria es un jardín de eventos en San Bartolo Coyotepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Bartolo Coyotepec"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-polinesia",
@@ -5143,10 +7498,34 @@
   ],
   "facebook": "",
   "pid": "ChIJH5sBR1Yjx4UR6yXVfTXkI7E",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0591723,
-  "lng": -96.6863734
+  "lng": -96.6863734,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3FcwHF6xfxKvAkppQuHfk0QXoEA0Uoen0Ge63E6XZM9zuk7qsGJxIUkw3wixSAUsoQBMCVNEmM7FO5pmlWJi_dAbca6FAbr3kej0VXHna4WraRzV0SfHiPDtQKwyxQuSKe1Ic=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SxBmxJ2ZWlav3aMJV9EFVERfR_-VOf2TYZfyRidOQvxXgwwjituroFhS2eN1XORC40u895w2m8vfof6sFdox0cGHaYxa_Xq3fS5JhtEvQU5mKePj_bPwPlumgYaQOx5860A8Dq=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Salón de Eventos Polinesia es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "quinta-luz",
@@ -5164,10 +7543,35 @@
   ],
   "facebook": "",
   "pid": "ChIJ7bEc87gjx4URK5oHLTfkLhw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.057006299999998,
-  "lng": -96.67507479999999
+  "lng": -96.67507479999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RA54wUIjmlH8yXnWfBTVzDe87qcbk6NR9ETsSdoU0IodUyHy4rizqMNziqJlxT4y8bJxYPhW8OhYZDMu8sJcu116y3KNYsnPGIsBc3K8eLjY8ZFy3kAvcjsVg0KKirV_eMeSMEW5gHWBN6=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SIx21ZQ-cLxtZA9RbBIpSOmKYtAMmy-IiLnwKfcPB_bygHsCmhByAF1V8F0D_jm6iAFEQFau1CBCO-j3YKw1k8gI_ma-IANvwFJrZspyn_ZTB_CRQLwhlJYLRjLdke_JNtt3X5JDWSdHni=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZna_Zr65IcEFUJaycVrb5jP_LlgaQtvUkiyX_3LwM0UJlVXVHgPxe_UjDsPJZImuBMLKZt7SacPoGzbROaSOBnjTYJogSBn1Z6WWAt_xplbkEwDe933lwpE7bFdOieoOD3tfHAEgystXp=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Quinta Luz es un quinta para eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "el-nogal",
@@ -5185,10 +7589,33 @@
   ],
   "facebook": "",
   "pid": "ChIJNdvdZbsjx4URs0GCXv5uTsA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0612322,
-  "lng": -96.6817974
+  "lng": -96.6817974,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SgHvecWK0SlYsspSuoUiCFuV69xsb0Ase1u9yjIxpfDjo2yqlMSKjNZU4gTm4bFhyVKNQ7pUsApHdlx90gI1R-rjzw6AjVIHKTc92tusN_XOyNAwh1icHOTlIRh9X5NUVym1fG=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "El nogal es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-el-pochote",
@@ -5206,10 +7633,33 @@
   ],
   "facebook": "",
   "pid": "ChIJv6WIorQjx4URBC6ZJTM9Oz8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0530726,
-  "lng": -96.6776417
+  "lng": -96.6776417,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROvO3y43PhFtyeaMbew7EuAuvVUmFXTeq-uwk4zNWkcFTXD6x7n1fyAcLlZAiKCzVcZGazCMmFrKkVa7oFwYExSMc8uBufm6MWXTmCeCjd27daEA_b2SIyqqBiWzn387RKU9rd=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón de Eventos El Pochote es un salón de eventos en San Sebastián Tutla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Sebastián Tutla"
+   ]
+  ]
  },
  {
   "slug": "quinta-real-san-pedro",
@@ -5227,10 +7677,34 @@
   ],
   "facebook": "",
   "pid": "ChIJZcjv1bsVx4URHNDY-7ERyos",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8651133,
-  "lng": -96.7782376
+  "lng": -96.7782376,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ryx1fwux1oUIMoSYtH7l0_aXWFF6BnVJKe_rcCfcsfOWcRNBY4bgfkPqIhRjbryxKoE4dazn2Ord-BlQUlQZ0s8l95ofSo8uooFdMEr-zhMKDTLLXFPah0gOujpP4tx_CPNc_H=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RnAK0-gn4Exa4sxBQi4MUoWl7ob8ICpxNSd8Yfwoh0PoO2SXw9SOBj-AfumoFHc6LRl2_-YjjSp6yxmdCKv-HT5il9g7uM_AkhwJ5OEwG1geqBtNbpsj-UbAXwA9d7V3c3hyIPLA=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Real San Pedro es un quinta para eventos en Zimatlán de Álvarez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zimatlán de Álvarez"
+   ]
+  ]
  },
  {
   "slug": "la-casa-del-rey",
@@ -5248,10 +7722,34 @@
   ],
   "facebook": "",
   "pid": "ChIJBUSRTgEVx4UR2n708rdTTig",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8651275,
-  "lng": -96.78707879999999
+  "lng": -96.78707879999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjhZjoJ2JsfYb6ga7AcW0GGDhnqgqDWPRGDT9OEgRmZKAViTpn5OjzE3H4-SBtnjutCZwc6rnYILKDjFxsT_2v3SmPhm3jTSA-U5Fgom-qShhNRI1C4qbRkyBxeSSUfnCqNFdvTg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkDDIiNA0EOR5SJLTZvs2VuH4boEwr6PTg1kNoH7XYY1Lie8fA7UbK_8Dq4ApSicDmorrClOm7DlU1hcU1JJyeHDSyMF1jqe2QbM05H8hBcTkoN8p9n6r2g2XLeIMtNQb0ZbfW=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "La Casa del Rey es un salón de eventos en Zimatlán de Álvarez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zimatlán de Álvarez"
+   ]
+  ]
  },
  {
   "slug": "quinta-don-javier",
@@ -5269,10 +7767,36 @@
   ],
   "facebook": "",
   "pid": "ChIJz_6fI7gVx4UR_54W3PdN-es",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8609196,
-  "lng": -96.7815588
+  "lng": -96.7815588,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFbr5KET4KLSwpAYK_LUaHKF5KiJpbJ9XaW8C1sVQuaFFFvIrslvpqJwmT8i36bnmhVAJ88y_pJqgiIwXVvB8WWsYcwMDXFsDr7G8x2xioABDpPwA9rD43oTC3K1iXbPAwa6pjWo4TC-pr=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSFu25dCP1CWu_6jdMLmRPug04tIlQSZ-cvyNe4e-GKjjtfQi2Z1QG5xNPqtty9EgVIPUdB6JNku0XmZ3yV8Avf19q-meu8xHwIEBQb0bVbA0Cb4XaEWfWGttj-BevffheCv3oZQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4753moSiZ9IQO_gJqJggChdn1TsDUlNdkz-UHvQxxIwqgdS4dFvowxsxFAT-CJf350WC-Rhy-7gGuS9U2cxIjpoBwqzEAhj3a-6gUDBShKdLB0sw0unHEaYm5LTfSklyAVxY=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0lzBteTLsLc2By5DU1Jlj3OibOlYxJ0pdbqcTmIuDw4lXfz5sCAz7CdJKQIQ3Bqc_JMliGFpIztm0J2mhXKc319sO6IvS4cI4VKsBBw8kPrcjkGsajE3hbZQ4LhKNu9df-qw=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Quinta Don Javier es un quinta para eventos en Zimatlán de Álvarez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zimatlán de Álvarez"
+   ]
+  ]
  },
  {
   "slug": "centro-de-eventos-sociales-chabacano",
@@ -5311,10 +7835,34 @@
   ],
   "facebook": "",
   "pid": "ChIJk2rOupMjx4URwL72Xo0XghA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0577449,
-  "lng": -96.6781082
+  "lng": -96.6781082,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6uDIKjcc69Yc0zy6Ba-QP6lKoQctoezGDFFfsxpWFdGrtQkeUoZD8t5AoxXo3tMBpn40v3aPAPz0TQAcPTdDDvh8yZiqU95489kXjaXqM1NKx2Jv-SVKrHuCXiXgTWrgmRLg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TI7euSzw_dJdNMH_Yx3g6gJ4CwsDvFD0zwKWVPu3HxQnxLCZp6mW6_EqEjmcqCL44pffqWQVQE7GnnnCP_uKeOg1W6WAcWaM_HlrKqxdA8afpIvcXyBwfiFeL6-XkCX0Ttk2wY=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Jardin el huaje es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "jardin-con-alberca",
@@ -5332,10 +7880,35 @@
   ],
   "facebook": "",
   "pid": "ChIJecp5IgAZx4URLRU055LobX4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0053064,
-  "lng": -96.7551773
+  "lng": -96.7551773,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNhNIcgAGxXv6KoWm0J-xA9p9-GXHXXe-0mTXGUxshlGDO2N6pZN0EXJVRsfoBHTK4PyDqto23xPyROJlZ4uj8QVK54QuOArAU82cK6564-yDIhPqowFDGkCzAMt537Tn6MwIwdk33c-k=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RWRuMAAgkvxIbN3KlF2eJAobG1VrJc3I_sc9GMbjZgdhGsLThk-pKQlGlhpsSAxg9kEJ_w905_0vFNfdYsXBKgV3qQpW_kVqXzBYo9oIK7xQM4zd4v8oKhRjhmyPlXSBpf_dbQBZBIHY8=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qy66znFWbGZGL0EQ1q_MVNla8GS_B0bFHQUKj9ACbQSzcRD4uNumB3LvM8CWrdONI-V_dhwSpgm8mVnImBz0_kQxCxLXQrIEKfUATsw_RRa8eNFoBLE8t97O_CqfE8bO5j9qTMuGQGCRlK=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Jardín con alberca es un jardín de eventos en Santa Cruz Xoxocotlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Cruz Xoxocotlán"
+   ]
+  ]
  },
  {
   "slug": "terraza-san-lucas-eventos-petit",
@@ -5353,10 +7926,36 @@
   ],
   "facebook": "",
   "pid": "ChIJuVWW0WkZx4UR5BmofWfS0C8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0792668,
-  "lng": -96.754195
+  "lng": -96.754195,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q39WRX7JB1YS1q6KHJ1wWUzCgEXFe_ICC94xFAk1J2p6pK4HJG0WfZuna5xYm_rYGgUxDQafqVibxIXLOK8vl2buR-aMxdmC_tE2jTDqe88yl-c613ZDhBTYX9-7obInui0CvqhkzKsXPg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SslCsLcWRQidedpA-la_VvPviqLJmtQUpjw8E9XLKgB7S_ZAZYJw_myPdp35Pai4x1cFQgXSMrSX02uJTHL0fA2fNKaBn9cluyENVsnlXU7WmMuWaM-5vTt9QRgQgBbUdTn3LQ0llNuj1i=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZpshyuhmtHhYhm7FEeaysyJzpjorwvoEeeRDzoo-z4RQ7nryPb74hFkHjttav7w-wITvSBnb84tgD4JLveDE9mPrwce7ThZwq72PjMYMAiip3yUXBpGVyslbKTH4gDgSs7pd6BUAq5QI=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkEoP6PrnyT8T7A5xn7g4vm1h9zVyWF6PrwUVPMIEvqXXTzY0V51leoIugZPJDA3taUd0MgLHTF90IkcFF2j1qkn7mn7B1AOpUHaav-uuOCEhjrFKHoPCMMBF8XUg61MxUYP2LMm-aoDo=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Terraza San Lucas/Eventos Petit es un terraza para eventos en San Jacinto Amilpas, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Terraza para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Jacinto Amilpas"
+   ]
+  ]
  },
  {
   "slug": "salon-jardin-d-marel",
@@ -5374,10 +7973,36 @@
   ],
   "facebook": "",
   "pid": "ChIJp04sJIoBxoURPqrG75gVaO8",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.8037024,
-  "lng": -97.7731463
+  "lng": -97.7731463,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TyGzD16dzoPlBa7rQeoCh3h1aAyswZeW4I-jTdeoYfYAGRXSr5fgGDNdzbeeKB0TF0TmstVxhsB2aGOiLuXIrYpQk2BJGupHQ4r-IIKCU6SgOb2TAftrhsaYyiw1m5PCNYE8iKOg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RfDQmhPkt_Zb0Xy-fFJngbkr4KWv5F6r_kJPs8ReMRA-rnNGkMXL2U2LL51OjavXPDQz91Y1SybmXoN7KPVblF3iov6av_u5Y7mR2gacfBouJSY-BA6_DEu9sSEvCb1dPzxOoRTA=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXKDILYZqdu8UQyDvK-khaZ-CSBl4fwC5BLpeJTay3H4VmnnmhRLAl7_1tIMCkYryjl3kUDeBr-xsM50OPyZqJU0FjGcTRMHA79PnZobCXlWoBRD4Cx6g9zKBAu9ysoI4EQfxK=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SzWzq_kPwAzFJ0B-9pWaW1HoQlcu-JCaD6iV-JLM20Plun6LkKwyrOb77wQ6QfA3CXu3G7KTszGFLsj52tyAEsr6iW7FKcOa-ZNL3v2wxB4x3GXFpKTAjdZNSlYvNKCYNccFLR=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Salón-Jardín D' Marel es un jardín de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "el-gran-palacio-huajuapan-centro-de-eventos",
@@ -5395,10 +8020,33 @@
   ],
   "facebook": "",
   "pid": "ChIJFfkIYMGryIURPYrnd0-7IGw",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.8063617,
-  "lng": -97.808404
+  "lng": -97.808404,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TAh2E9zH24aTipMtCoOwHiltBWqfiQY4y1-p-TgYXHEAEN7RtRNJ0mYQ8AGlb1qjzny_gZamvfDdKR7-vWrN_Tr55EMhbs22x4PB0n3EcRPjr3CYpsWiP0pXMxx_F26QCF8lv2=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "El Gran Palacio Huajuapan Centro De Eventos es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "buyo-s-palapa",
@@ -5416,10 +8064,34 @@
   ],
   "facebook": "",
   "pid": "ChIJK4wBRqvxv4URpLFBJkUPSCA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.322439799999998,
-  "lng": -95.23970539999999
+  "lng": -95.23970539999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TxsmQ2LpShq7-Jy-JQ9qpETvQY4AKVpdCUTRdSjfred0i4AxLl9FiuK9woBxadXQygEamFThaPVA6kzvs4V6j-V1iToWwYROopBoY7iyeGnmPwmPpz8akatwR36B7w5WRwxw_euQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T7P_6AukufppzXNkMEFYEC2nbta6Fb1kNK17mTkaqjNKglb7xDVe5Qae2lQhb-H79AgM52VI4_-uLEPv5abUgAcJyE61iepaUzGD4U3Ez2K6lU_8HDZ6CpPxOfB3l0JDDhMLhzWw=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Buyo´s Palapa es un salón de eventos en Tehuantepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Tehuantepec"
+   ]
+  ]
  },
  {
   "slug": "quinta-alborada",
@@ -5437,10 +8109,35 @@
   ],
   "facebook": "",
   "pid": "ChIJpUQ9AMkjx4URUHSwFqmzEYA",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.064772899999998,
-  "lng": -96.6986372
+  "lng": -96.6986372,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGNlaysFtGlanol1FHdp7g6Pi0oT0V3Ese4rql5wumOsKpR3HY11LX4d1k_jaNNkK2fi6iaa_N-JEmHZwF3uvnvmta8kiH2yOToj-SxUBgC-hXVGQfGccAuZ2Dl1NxC8Kih75e=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RnYN40TBQvjf1yCGiWwlJ7sPBR5ytfQf7gXfQxl_rpB1NoEIchf2N2nN8JvkEGKJTcKZT-MjrBw10sM5cLFOvq26GSOL1Jg-b98T4jb9UbR1iZTf1INPw3SurWy9QcBvi4ed6p=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSKuzGs2O9WCzPI4eSTKcoN2w91-a6UH1xUKWnKLLh1RMH-IkPQAt8BNqKuItepGqXXWM0niPzBZbpqPCpzMK5ZN-bEodTiXtaHR4BdLpShYsy85XLePDYR6ni_N1RlPjfBK6L=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Alborada es un quinta para eventos en Santa Lucía del Camino, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Lucía del Camino"
+   ]
+  ]
  },
  {
   "slug": "quinta-marisol",
@@ -5458,9 +8155,33 @@
   ],
   "facebook": "",
   "pid": "ChIJq6pO4sYjx4URSfDkrcHLHjc",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0649941,
-  "lng": -96.69232149999999
+  "lng": -96.69232149999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5siQuz2Br--T1G1zO-EWse_orQUr0Oysayqou5d4YulDnQu4fGgAi0Q_ghhI2tzX1GPcy7em52JYSfmFcjHaL_nJePIN5WXetwIKAmxZBJ4ScSQvmwAEXAckUN7HR-q9pWXGqGQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNI2zAs8gT96pM17mKsOypJgVnPfKTHqlny0PotOycJ2hS_WiNJf-W1fOmPKRWlU9vdc0Cp8xI_phT4r_NNtixTPKr9bpfyc45SEdyk0-7mdQbhzYSNUSQF7gQWx2mPwvNRbRaxQ=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "Quinta Marisol es un quinta para eventos en Santa Lucía del Camino, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa Lucía del Camino"
+   ]
+  ]
  }
 ]
