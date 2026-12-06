@@ -60,6 +60,12 @@ function navidad(cont){
 }
 function luces(cont){let h='';const cols=['#FFB21A','#FF2E7E','#14C4A2','#fff','#7B3BF5'];for(let i=0;i<40;i++)h+=`<span style="left:${(i+.5)*2.5}%;top:${6+Math.sin(i*.55)*6}px;background:${cols[i%5]};animation-delay:${(i%7)*.3}s"></span>`;cont.innerHTML=h}
 
+const temporada=()=>{const d=new Date(),m=d.getMonth();return m===11||(m===0&&d.getDate()<=6);};
+function contar(el,fin){if(!el) return; const ini=+(el.dataset.v||0); el.dataset.v=fin; const t0=performance.now(), f=x=>'$'+Math.round(x).toLocaleString('es-MX');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||ini===fin){el.textContent=f(fin);return;}
+  const paso=t=>{const k=Math.min(1,(t-t0)/380), e=1-Math.pow(1-k,3); el.textContent=f(ini+(fin-ini)*e); if(k<1) requestAnimationFrame(paso);}; requestAnimationFrame(paso);}
+function revela(sel){if(!('IntersectionObserver' in window)) return; const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.15});
+  document.querySelectorAll(sel).forEach((el,i)=>{if(el.classList.contains('in')) return; el.classList.add('rv'); el.style.transitionDelay=(i%4)*60+'ms'; io.observe(el);});}
 const waNum = t => t.replace(/\D/g,'');
 const ventasLink = msg => `https://wa.me/${WA_VENTAS}?text=${encodeURIComponent(msg)}`;
 
@@ -74,24 +80,27 @@ function iniciaHome(){
   const datos = (window.SALONES||[]);
   const grid=document.getElementById('grid'), lista=document.getElementById('lista'), mas=document.getElementById('mas'), conteo=document.getElementById('conteo');
   const q=document.getElementById('q'), zonaSel=document.getElementById('zona');
-  let capV='0', soloFav=false, rap='';
+  let capV='0', soloFav=false, rap=''; const capSel=document.getElementById('cap');
   [...new Set(datos.map(s=>s.zona))].sort().forEach(z=>zonaSel.insertAdjacentHTML('beforeend',`<option>${z}</option>`));
-  const capOk=(c,v)=>{v=+v; if(!v) return true; if(!c) return false; return v===50?c<=50:v===100?c>50&&c<=100:v===150?c>100&&c<=150:c>150;};
+  const capOk=(c,v)=>{v=+v; if(!v||!c) return true; return v===999?c>150:c<=v;};
   const money=n=>'$'+n.toLocaleString('es-MX');
-  const rapOk=s=>!rap||(rap==='alb'?s.alb:rap==='jardin'?/jard|quinta|finca/i.test(s.tipo+' '+s.nombre):rap==='c100'?s.cap&&s.cap<=100:rap==='c150'?s.cap>150:rap==='precio'?!!s.desde:true);
-  document.querySelectorAll('.rap').forEach(b=>b.addEventListener('click',()=>{rap=rap===b.dataset.rap?'':b.dataset.rap; document.querySelectorAll('.rap').forEach(x=>x.classList.toggle('on',x.dataset.rap===rap)); render(); document.getElementById('salones').scrollIntoView({behavior:'smooth'});}));
+  const rapOk=s=>!rap||(rap==='alb'?s.alb:rap==='jardin'?/jard|quinta|finca/i.test(s.tipo+' '+s.nombre):rap==='inf'?/infantil|kids|chiki|diverti|candy/i.test(s.tipo+' '+s.nombre):rap==='c100'?s.cap&&s.cap<=100:rap==='c150'?s.cap>150:rap==='precio'?!!s.desde:true);
+  document.querySelectorAll('button.rap').forEach(b=>b.addEventListener('click',()=>{rap=b.dataset.rap; document.querySelectorAll('button.rap').forEach(x=>x.classList.toggle('on',x.dataset.rap===rap)); render(); b.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}));
+  capSel&&capSel.addEventListener('change',()=>{capV=capSel.value;render();});
   const bf=document.querySelector('.busca-fija'), b3=document.querySelector('.b3');
   if(bf&&b3&&'IntersectionObserver' in window){new IntersectionObserver(([en])=>{bf.hidden=en.isIntersecting}).observe(b3); bf.querySelector('button').onclick=()=>{scrollTo({top:0,behavior:'smooth'});setTimeout(()=>q.focus(),400)};}
   const filas=document.getElementById('filas');
   const mini=(s,i=0)=>`<a class="card mini" href="/${s.slug}/" style="animation-delay:${Math.min(i,8)*60}ms"><div class="portada"><img class="foto" src="${s.foto}" alt="${s.nombre}" loading="lazy">${s.logo?`<img class="logo-mini" src="${s.logo}" alt="">`:''}${s.desde?`<span class="precio-b">Desde ${money(s.desde)}</span>`:''}</div>
-      <button class="fav" data-slug="${s.slug}" aria-label="Guardar en mi lista">${icon('corazon')}</button>
-      <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div><div class="linea">${icon('usuarios','ic mini')}${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</div></div></a>`;
+      <button class="fav" data-slug="${s.slug}" aria-label="Guardar en mi lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 6.6a4.5 4.5 0 0 1 8 2.9C20 15.2 12 20 12 20z"/></svg></button>
+      <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div>${s.cap?`<div class="linea">Hasta ${s.cap} personas</div>`:''}</div></a>`;
   function hazFilas(){
     const act=datos.filter(s=>s.activo&&s.foto), zn=(s,k)=>s.zona.toLowerCase().includes(k);
-    const def=[['Recién agregados',act.slice(0,10)],['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
+    const pago=l=>[...l].sort((a,b)=>(b.pago?1:0)-(a.pago?1:0));
+    const tem=temporada()?[['Para tu posada y cena de fin de año',pago(act.filter(s=>!/infantil|kids|chiki|diverti|candy/i.test(s.tipo+' '+s.nombre)&&(!s.cap||(s.cap>=40&&s.cap<=250))))]]:[];
+    const def=[...tem,['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
       ['Con precio publicado',act.filter(s=>s.desde).sort((a,b)=>a.desde-b.desde)],['En Xoxocotlán',act.filter(s=>zn(s,'xoxo'))],['En Etla',act.filter(s=>zn(s,'etla'))],
-      ['En Atzompa',act.filter(s=>zn(s,'atzompa')||zn(s,'azompa'))],['Para más de 150 personas',act.filter(s=>s.cap>150)],['Todos los salones',act]];
-    return def.filter(([,l])=>l.length>=3).map(([t,l])=>`<section class="fila-s"><h3>${t}<span>${l.length}</span></h3><div class="fs-track">${l.map(mini).join('')}</div></section>`).join('');
+      ['Para más de 150 personas',act.filter(s=>s.cap>150)],['Todos los salones',act]];
+    return def.filter(([,l])=>l.length>=3).map(([t,l],n)=>`<section class="fila-s${tem.length&&n===0?' navidena':''}"><h3>${t}<span>${l.length}</span></h3><div class="fs-track">${l.map(mini).join('')}</div></section>`).join('');
   }
   function render(){
     const txt=q.value.trim().toLowerCase(), z=zonaSel.value, cv=capV, f=favs();
@@ -102,7 +111,9 @@ function iniciaHome(){
     if(libre){filas.innerHTML=hazFilas(); filas.querySelectorAll('.fav').forEach(b=>b.classList.toggle('on',f.includes(b.dataset.slug)));}
     conteo.textContent=`${ok.length} ${ok.length===1?'lugar':'lugares'}`;
     grid.innerHTML = top.length ? top.map(mini).join('') : (base.length?'':`<div class="vacio">${icon('buscar')}<p>No encontramos lugares con esos filtros.<br>Prueba con otra zona o capacidad.</p></div>`);
+    grid.querySelectorAll('.fav').forEach(b=>b.classList.toggle('on',f.includes(b.dataset.slug)));
     mas.style.display = base.length ? '' : 'none';
+    revela('#filas .card, #grid .card');
     lista.innerHTML = base.map(s=>`<a class="fila" href="/${s.slug}/"><div><b>${s.nombre}</b><span>${s.tipo} · ${s.zona}</span></div><span class="ver">Ver ${icon('flecha','ic mini')}</span></a>`).join('');
   }
   document.querySelectorAll('.chip[data-cap]').forEach(ch=>ch.addEventListener('click',()=>{document.querySelectorAll('.chip[data-cap]').forEach(c=>c.classList.toggle('on',c===ch)); capV=ch.dataset.cap; render(); ch.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});}));
@@ -119,11 +130,12 @@ function iniciaHome(){
   const sl=[...document.querySelectorAll('.slide')], dots=[...document.querySelectorAll('.dots i')], cap=document.querySelector('.slide-cap');
   let k=0; const pon=n=>{sl[k].classList.remove('on');dots[k]&&dots[k].classList.remove('on');k=n;sl[k].classList.add('on');dots[k]&&dots[k].classList.add('on');
     cap.href=sl[k].dataset.u; cap.querySelector('.sc-n').textContent=sl[k].dataset.n; cap.querySelector('.sc-z').textContent=sl[k].dataset.z;};
-  if(sl.length){pon(0); if(sl.length>1) setInterval(()=>pon((k+1)%sl.length),6000); dots.forEach((d,i)=>d.addEventListener('click',()=>pon(i)));}
+  if(sl.length){pon(0); if(sl.length>1) setInterval(()=>pon((k+1)%sl.length),5000); dots.forEach((d,i)=>d.addEventListener('click',()=>pon(i)));}
 
-  const palabras=['posada','boda','XV años','fiesta infantil','bautizo','graduación'];
+  const palabras=temporada()?['posada','cena navideña','fiesta de fin de año','boda','XV años']:['boda','XV años','fiesta infantil','bautizo','graduación','posada'];
   const g=document.querySelector('.gira'); let i=0;
-  setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2800);
+  if(!temporada()) g.innerHTML='<span>boda</span>'; if(!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(()=>{i=(i+1)%palabras.length; g.innerHTML=`<span>${palabras[i]}</span>`},2600);
+  revela('.servicios .card, .paso');
   document.querySelectorAll('[data-ventas]').forEach(a=>a.href=ventasLink('Hola, tengo un salón de eventos y quiero activar mi perfil en EnQentra.'));
 }
 
@@ -165,16 +177,15 @@ function iniciaPerfil(){
     const msg = `Hola, encontré ${s.nombre} en EnQentra (enqentramx.com). ¿Tienen disponible ${fecha} para ${tipo.value.toLowerCase().replace('xv años','XV años')}${inv.value?` de aproximadamente ${inv.value} invitados`:''}? Me gustaría saber precios y paquetes. Gracias.`;
     btn.href = `https://wa.me/${waNum(s.tel)}?text=${encodeURIComponent(msg)}`; document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
     btn.querySelector('span').textContent = sel ? `Preguntar por el ${sel.getDate()} de ${meses[sel.getMonth()]}` : 'Preguntar disponibilidad';
+    const bb=document.querySelector('.barra-wa b'), bs=document.querySelector('.barra-wa span'), ba=document.querySelector('.barra-wa a');
+    if(bb&&sel){bb.textContent=`${dias[sel.getDay()].slice(0,3)} ${sel.getDate()} ${meses[sel.getMonth()].slice(0,3)}${inv.value?' · '+inv.value+' invitados':''}`; bs.textContent='Cambiar fecha'; if(window.__selPrev!==+sel){window.__selPrev=+sel; ba.classList.remove('pulso'); void ba.offsetWidth; ba.classList.add('pulso');}}
   }
   document.querySelector('.p-hero')?.insertAdjacentHTML('beforeend','<span class="bajar" aria-hidden="true"></span>');
-  document.body.insertAdjacentHTML('beforeend',`<a class="wa-flot" target="_blank" rel="noopener" aria-label="Preguntar por WhatsApp">${icon('whatsapp')}</a>`);
-  document.body.insertAdjacentHTML('beforeend',`<div class="barra-wa"><div><b>${s.cap?'Hasta '+s.cap+' personas':'Pregunta capacidad'}</b><span>Respuesta directa del salón</span></div><a target="_blank" rel="noopener">${icon('whatsapp')}Cotizar</a></div>`);
-  document.querySelectorAll('.wa-flot,.barra-wa a').forEach(x=>x.href=btn.href);
-  const fl=document.querySelector('.wa-flot'), ped=document.getElementById('pedir');
-  const chk=()=>{const r=ped.getBoundingClientRect(); fl.classList.toggle('ver', window.scrollY>300 && (r.bottom<0||r.top>innerHeight));};
-  addEventListener('scroll',chk,{passive:true}); chk();
+  document.body.insertAdjacentHTML('beforeend',`<div class="barra-wa"><div><b>${s.cap?'Hasta '+s.cap+' personas':'Pregunta por tu fecha'}</b><span role="link" tabindex="0">Elige tu fecha</span></div><a target="_blank" rel="noopener">${icon('whatsapp')}Cotizar</a></div>`);
+  document.querySelector('.barra-wa span').onclick=()=>document.getElementById('fecha').scrollIntoView({behavior:'smooth',block:'start'});
+  document.querySelectorAll('.barra-wa a').forEach(x=>x.href=btn.href);
   if('IntersectionObserver' in window){
-    const els=document.querySelectorAll('.p-cuerpo .bloque, .dueno-banner, .galeria.foto a, .evento, .parecidos .card');
+    const els=document.querySelectorAll('.p-cuerpo .bloque, .dueno-banner, .evento, .parecidos .card, .anfitrion');
     els.forEach(el=>el.classList.add('rv'));
     const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const d=[...en.target.parentNode.children].indexOf(en.target);en.target.style.transitionDelay=Math.min(d,5)*70+'ms';en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.12});
     els.forEach(el=>io.observe(el));
@@ -195,7 +206,7 @@ function iniciaPerfil(){
   // leer más
   const st=document.getElementById('sobre-txt'), lm=document.querySelector('.leer');
   if(st&&lm){const chk=()=>{lm.hidden=st.scrollHeight<=st.clientHeight+4&&st.classList.contains('corto')}; chk();
-    lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Leer más':'Leer menos';}; window.__leerChk=chk;}
+    lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Mostrar más':'Mostrar menos';}; window.__leerChk=chk;}
 }
 
 /* Visor de fotos flotante */
@@ -280,7 +291,7 @@ function cotizador(){
     (C.partes||[]).forEach((g,gi)=>{const o=g.op[st.partes[gi]]; if(!o.pu) return; const q=Math.ceil(n/(o.por||1)); t+=q*o.pu; L.push(`• ${q} × ${g.t.toLowerCase()}: ${o.n}`);});
     if(C.elige&&st.elige.size) L.push(`• ${C.elige.t.replace(/\s*\(.*\)/,'')}: ${[...st.elige].map(i=>C.elige.opciones[i]).join(', ')}`);
     (C.extras||[]).forEach((x,i)=>{const q=st.ex[i]; if(!q) return; t+=(x.p||0)*q+(x.pp||0)*n; L.push(`• ${x.cant?q+' × ':''}${x.n}`);});
-    document.getElementById('cz-total').textContent=$m(t);
+    contar(document.getElementById('cz-total'),t); contar(document.getElementById('bw-t'),t); const bws=document.getElementById('bw-s'); if(bws) bws.textContent=`${n} invitados · estimado`;
     document.getElementById('cz-det').textContent=`${n} invitados${fe.value?' · '+new Date(fe.value+'T12:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'}):''}`;
     const cnt=document.getElementById('cz-cnt'); if(cnt) cnt.textContent=`${st.elige.size}/${C.elige.max}`;
     const msg=`Hola, vi ${P.nombre} en EnQentra y quiero cotizar:\n\n${fe.value?'Fecha: '+new Date(fe.value+'T12:00').toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})+'\n':''}Invitados: ${n}\n${L.join('\n')}\n\nTotal estimado en EnQentra: ${$m(t)}\n¿Tienen disponible?`;
@@ -299,6 +310,9 @@ function cotizador(){
   document.getElementById('cz-wa').addEventListener('click',()=>{try{cuenta(location.pathname.split('/')[2],'wa')}catch(e){}});
 }
 document.addEventListener('DOMContentLoaded',async()=>{
+  if(temporada()) document.body.classList.add('temporada');
+  document.addEventListener('click',e=>{const a=e.target.closest('a.card'); if(!a||e.target.closest('.fav')) return; const im=a.querySelector('img.foto'); if(im) im.style.viewTransitionName='foto';});
+  if(document.body.dataset.pagina==='servicio') revela('.p-cuerpo .bloque, .parecidos .card');
   document.querySelectorAll('[data-ventas-s]').forEach(a=>a.href=ventasLink('Hola, doy servicios para eventos y quiero anunciarme en EnQentra.'));
   if(document.body.dataset.pagina==='perfil') rastrea();
   if(document.body.dataset.pagina==='perfil') await aplicaPanel();
@@ -314,6 +328,6 @@ document.addEventListener('DOMContentLoaded',async()=>{
     const pg=document.getElementById('pg'), n=document.getElementById('pg-n');
     if(pg){pg.addEventListener('scroll',()=>{n.textContent=Math.round(pg.scrollLeft/pg.clientWidth)+1},{passive:true}); const t=document.querySelector('.pg-todas'); if(t) t.onclick=()=>pg.querySelector('a').click();}
     const st=document.getElementById('sobre-txt'), lm=document.querySelector('.leer');
-    if(st&&lm){lm.hidden=st.scrollHeight<=st.clientHeight+4; lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Leer más':'Leer menos';};}
+    if(st&&lm){lm.hidden=st.scrollHeight<=st.clientHeight+4; lm.onclick=()=>{st.classList.toggle('corto'); lm.textContent=st.classList.contains('corto')?'Mostrar más':'Mostrar menos';};}
   }
 });
