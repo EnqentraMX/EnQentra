@@ -140,8 +140,32 @@ def servs_home():
     cards = "".join(f'''<a class="card mini" href="/servicios/{v["slug"]}/"><div class="portada"><img class="foto" src="{e(v["fotos"][0])}" alt="{e(v["nombre"])}" loading="lazy">{f'<img class="logo-mini" src="{e(v["logo"])}" alt="">' if v.get("logo") else ""}</div><div class="info"><h3>{e(v["nombre"])}</h3><div class="zona">{e(v["categoria"])}</div><div class="linea">{e(v["lema"])}</div></div></a>''' for v in SERV_F)
     hay = {v["categoria"] for v in SERVICIOS}
     cuenta = lambda n: sum(v["categoria"] == n for v in SERVICIOS)
-    cats = "".join(f'<div class="cat{" si" if n in hay else ""}">{ic(i)}<b>{n}</b><small>{(str(cuenta(n)) + (" proveedores" if cuenta(n) > 1 else " proveedor")) if n in hay else "Próximamente"}</small></div>' for i, n in CATS)
+    cats = "".join((f'<a class="cat si" href="/servicios/c/{cslug(n)}/">' if n in hay else '<div class="cat">') + f'{ic(i)}<b>{n}</b><small>{(str(cuenta(n)) + (" proveedores" if cuenta(n) > 1 else " proveedor")) if n in hay else "Próximamente"}</small>' + ('</a>' if n in hay else '</div>') for i, n in CATS)
     return (f'<div class="fs-track serv-track">{cards}</div>' if cards else "") + f'<div class="cats">{cats}</div>'
+
+def cslug(n):
+    import unicodedata, re as _re
+    t = unicodedata.normalize("NFKD", n.lower()).encode("ascii", "ignore").decode()
+    return _re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+def tarjeta_sv(v):
+    f = (v.get("fotos") or [None])[0]
+    port = f'<img class="foto" src="{e(f)}" alt="{e(v["nombre"])}" loading="lazy">' if f else f'<div class="foto sin">{ic("camara")}</div>'
+    return f'''<a class="card mini" href="/servicios/{v["slug"]}/"><div class="portada">{port}</div><div class="info"><h3>{e(v["nombre"])}</h3><div class="zona">{e(v["tipo"])} · {e(v["zona"])}</div></div></a>'''
+
+def categoria(n):
+    lista = sorted([v for v in SERVICIOS if v["categoria"] == n], key=lambda v: (not v.get("fotos"), v.get("alta", "") != ""))
+    zonas = sorted({v["zona"] for v in lista})
+    filtro = "".join(f'<button type="button" class="chip" data-z="{e(z)}">{e(z)}</button>' for z in zonas)
+    cuerpo = f"""<body data-pagina="categoria">{SPRITE}{NAV}
+<section class="p-cab"><div class="wrap"><div class="migas"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / {e(n)}</div>
+<h1>{e(n)} en Oaxaca</h1><p class="lema">{len(lista)} proveedores para tu evento. Escríbeles directo por WhatsApp.</p>
+<div class="zfiltro"><button type="button" class="chip on" data-z="">Todas las zonas</button>{filtro}</div></div></section>
+<div class="wrap"><div class="grid cat-grid">{"".join(tarjeta_sv(v).replace('<a class="card mini"', f'<a data-zona="{e(v["zona"])}" class="card mini"', 1) for v in lista)}</div></div>
+<style>.cat-grid{{margin:24px 0 60px}}.cat-grid .card.mini .foto{{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}}.foto.sin{{display:grid;place-items:center;background:var(--linea,#eee);color:#999}}.zfiltro{{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px}}.zfiltro .chip{{white-space:nowrap;border:1px solid #ddd;background:#fff;border-radius:99px;padding:7px 14px;font:inherit;cursor:pointer}}.zfiltro .chip.on{{background:#2b1d16;color:#fff}}a.cat{{color:inherit;text-decoration:none}}</style>
+<script>document.querySelector('.zfiltro').onclick=e=>{{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.zfiltro .chip').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.cat-grid [data-zona]').forEach(c=>c.style.display=!b.dataset.z||c.dataset.zona===b.dataset.z?'':'none')}}</script>
+{FOOT}"""
+    return HEAD.format(titulo=e(f"{n} para eventos en Oaxaca | EnQentra"), desc=e(f"{n} para bodas, XV años y fiestas en Oaxaca. Encuentra proveedores y escríbeles directo por WhatsApp."), url=f"{DOMINIO}/servicios/c/{cslug(n)}/", extra="", og=f"{DOMINIO}/compartir.jpg?v=" + VER) + cuerpo
 
 def og_ext(x):
     f = (x.get("fotos") or [""])[0]
@@ -307,6 +331,10 @@ def main():
     for v in SERVICIOS:
         (PUB / "d" / f'{v["slug"]}.json').write_text(json.dumps({"servicio": True, **{k: v.get(k) for k in ("slug", "nombre", "tel", "fotos", "descripcion", "facebook", "instagram", "items", "cotiza")}}, ensure_ascii=False), encoding="utf-8")
     (PUB / "d" / "_lista.json").write_text(json.dumps([{"slug": s["slug"], "nombre": s["nombre"], "tel": s["tel"], "pagado": s.get("pagado")} for s in SALONES if s.get("activo")], ensure_ascii=False), encoding="utf-8")
+    for _, n in CATS:
+        if any(v["categoria"] == n for v in SERVICIOS):
+            d = PUB / "servicios" / "c" / cslug(n); d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(categoria(n), encoding="utf-8")
     for v in SERVICIOS:
         d = PUB / "servicios" / v["slug"]; d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(servicio(v), encoding="utf-8")
