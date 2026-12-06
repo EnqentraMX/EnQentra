@@ -67,7 +67,7 @@ NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-lab
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=16"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=17"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 
@@ -76,7 +76,7 @@ def home():
     activos = [s for s in SALONES if s.get("activo") and s.get("fotos")]
     chips = "".join(f'<button class="chip{" on" if v=="0" else ""}" data-cap="{v}">{ic(i)}{n}</button>' for v, n, i in [("0","Todos","todos"),("50","Menos de 50","usuarios"),("100","Hasta 100","usuarios"),("150","Hasta 150","usuarios"),("999","Más de 150","usuarios")])
     alb = lambda s: "alberca" in (s["tipo"] + " " + s.get("descripcion", "") + " " + " ".join(t for _, t in s.get("datos", []))).lower()
-    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde")} | {"foto": (s.get("fotos") or [None])[0], "alb": alb(s)} for s in SALONES], ensure_ascii=False)
+    datos = json.dumps([{k: s.get(k) for k in ("slug", "nombre", "tipo", "zona", "eventos", "activo", "logo", "cap", "desde", "alta")} | {"foto": (s.get("fotos") or [None])[0], "alb": alb(s)} for s in SALONES], ensure_ascii=False)
     orden = ["salon-ensamble", "salon-los-magueyes", "jardin-de-ale", "salon-alberca-emilio", "el-recreo-jardin"]
     hero = sorted(activos, key=lambda s: orden.index(s["slug"]) if s["slug"] in orden else 99)[:6]
     slides = "".join(f'<figure class="slide{" on" if i==0 else ""}" data-n="{e(s["nombre"])}" data-z="{e(s["zona"])}" data-u="/{s["slug"]}/"><img src="{e(s["fotos"][0])}" alt="{e(s["nombre"])}" {"" if i==0 else "loading=\"lazy\""}></figure>' for i, s in enumerate(hero))
@@ -88,7 +88,7 @@ def home():
 <h1>Encuentra el lugar para tu <em class="gira"><span>posada</span></em> en Oaxaca</h1>
 <form class="buscador b3" onsubmit="return false">{ic("buscar")}<input id="q" placeholder="Busca salón o zona: Xoxo, Etla…" autocomplete="off"><button id="buscar">Buscar</button></form>
 <div class="rapidos"><button type="button" class="rap" data-rap="alb">{ic("chispa")}<span>Con alberca</span></button><button type="button" class="rap" data-rap="jardin">{ic("todos")}<span>Jardines</span></button><button type="button" class="rap" data-rap="c100">{ic("usuarios")}<span>Menos de 100</span></button><button type="button" class="rap" data-rap="c150">{ic("usuarios")}<span>Más de 150</span></button><button type="button" class="rap" data-rap="precio">{ic("calendario")}<span>Con precio</span></button></div>
-<p class="h3-stats"><b>{len([x for x in SALONES if x.get("activo")])}</b> salones con fotos · <b>{zonas}</b> zonas · <b>0%</b> comisión</p>
+<p class="h3-stats"><b>{len([x for x in SALONES if x.get("activo")])}</b> salones con fotos · <b>{zonas}</b> zonas</p>
 </div></section>
 <div class="busca-fija" hidden><button type="button">{ic("buscar","ic mini")}Busca salón o zona</button></div>
 

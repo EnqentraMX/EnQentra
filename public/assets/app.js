@@ -88,9 +88,10 @@ function iniciaHome(){
       <div class="info"><h3>${s.nombre}</h3><div class="zona">${s.zona}</div><div class="linea">${icon('usuarios','ic mini')}${s.cap?'Hasta '+s.cap+' personas':'Capacidad: pregunta'}</div></div></a>`;
   function hazFilas(){
     const act=datos.filter(s=>s.activo&&s.foto), zn=(s,k)=>s.zona.toLowerCase().includes(k);
-    const def=[['Recién agregados',act.slice(0,10)],['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
+    const rec=[...act].sort((a,b)=>(b.alta||'').localeCompare(a.alta||'')).slice(0,12);
+    const def=[['Recién agregados',rec],['Con alberca',act.filter(s=>s.alb)],['Para menos de 100 personas',act.filter(s=>s.cap&&s.cap<=100)],
       ['Con precio publicado',act.filter(s=>s.desde).sort((a,b)=>a.desde-b.desde)],['En Xoxocotlán',act.filter(s=>zn(s,'xoxo'))],['En Etla',act.filter(s=>zn(s,'etla'))],
-      ['En Atzompa',act.filter(s=>zn(s,'atzompa')||zn(s,'azompa'))],['Para más de 150 personas',act.filter(s=>s.cap>150)],['Todos los salones',act]];
+      ['En Atzompa',act.filter(s=>zn(s,'atzompa')||zn(s,'azompa'))],['En Juchitán y el Istmo',act.filter(s=>['juchit','espinal','ixtepec','tehuantepec','salina','unión hidalgo','ixtaltepec'].some(k=>zn(s,k)))],['En Tuxtepec',act.filter(s=>zn(s,'tuxtepec'))],['En la Costa',act.filter(s=>['puerto escondido','huatulco','pochutla','pinotepa','río grande'].some(k=>zn(s,k)))],['En la Mixteca',act.filter(s=>['huajuapan','tlaxiaco','nochixtl','juxtlahuaca'].some(k=>zn(s,k)))],['Para más de 150 personas',act.filter(s=>s.cap>150)],['Todos los salones',act]];
     return def.filter(([,l])=>l.length>=3).map(([t,l])=>`<section class="fila-s"><h3>${t}<span>${l.length}</span></h3><div class="fs-track">${l.map(mini).join('')}</div></section>`).join('');
   }
   function render(){
