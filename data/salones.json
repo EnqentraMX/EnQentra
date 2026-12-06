@@ -8183,5 +8183,522 @@
     "Santa Lucía del Camino"
    ]
   ]
+ },
+ {
+  "slug": "jardin-san-juan",
+  "nombre": "Jardín San Juan",
+  "tipo": "Jardín de eventos",
+  "zona": "Salina Cruz",
+  "direccion": "Calle Salina Cruz esq. Chahuites, Istmeña, Salina Cruz",
+  "tel": "+52 971 106 2935",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJ2yG2Ytblv4URC-ZTiLHSGMA",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 16.1918778,
+  "lng": -95.190851,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rr-eFiMsWZPkK_Nvi9T0VWnAo3rZ4hnWHk4eRdr5Zc734Je3XtxIeiFtgFs2nw5hHtzaNLO5Jf0BXCr8xB4TsOHPaOwP38hkXuaHl7aXf8N42JmwCamFsTUpNloKmLZwtHNpturIRElLZ_=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXkrr5GfW9xssoDmoQO8tRnfj0SXmkdvHVaKHEaI4_nSb7vj6WxBJ3xODA8BqHHTpz7Xe1yJZ4HIGO5T8Ni-obweavXFI3VmWf39WAgcHR9X4ZBK0SlOvooroJ2DKsF3SAfau0ObTjA7Ck=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCiMgboLGTcTYopiwMBSJiRftYii0mq6m8NEQdI5XJ4rmDMKfag_9-GW9adFyYDVeSy6Qlx6xfyTz5vyKDf6Ljy3aGI-TbIccX4Unb9upYGLrCEZ_LMrWLvAEr3U30clrCfY04Mz6hI8U=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Jardín San Juan es un jardín de eventos en Salina Cruz, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Salina Cruz"
+   ]
+  ]
+ },
+ {
+  "slug": "w-garden",
+  "nombre": "W Garden",
+  "tipo": "Jardín de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Lic. Julio Bustillos Montiel 219, Reforma, 68050 Oaxaca de Juárez",
+  "tel": "+52 951 162 1657",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJn2-SPQkjx4URppeLJnQh_yY",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.0838228,
+  "lng": -96.7155161,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_THt71HCUZexaP6vRhpGpN1S_fmOSPecD39p_1g8_ph0lJMCENysz_-KEM42yzEOQNHeH5JBsKflWXa5sSV_wa2iCYhLJVTTb7YQTDSjkUwQRHL9YvnNcJgKe1uWCZacPiyYmVw=w1280-h860-k-no"
+  ],
+  "lema": "Donde tus eventos lucen",
+  "descripcion": "W Garden es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "tobala-garden",
+  "nombre": "Tobalá Garden",
+  "tipo": "Jardín de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "C. Almendros 403A, Reforma, 68050 Oaxaca de Juárez",
+  "tel": "+52 951 402 1739",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJ9Vcdc_cjx4URmCrvv8cpPBI",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.0730202,
+  "lng": -96.7139473,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TM9HIyscfQJ9b8DiHjBAACXs4Kt3vkapdKHUjEIpDyWqSDdWY_e4UXouGnCPrBXQgmotENXl4RdsHdO48e9kcAoQD9lZDf8E7XYWklIgHFvsiWu7Mp-huxYkSx5cLHRpnm7no=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RPVrfSZO8PRhRtiCphF8pTLhxUYVMwLCbMcN-xV7YJKzfQJZ1gjFZCY27YCgiSAWgn6xkXiPr_1tpdgADgXhcSFRqXcAWsbt_4A8DuRr3Ddnj26Dmo_f-oQlxpNXgwrtF5bO_XBQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBNDDiuNhKmjYr-_ZF0UVp7sDWlm00XBmRmAEolOGef9PEtyyTaJxj7bhRh21n2_M6DGc_tqg7wZRFu9kh58xjxqhMq-f64PFL_SknwhsecB0e3iLk-H2QjSJ0h81qcSnv9Hz2qWZqddQc=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Tobalá Garden es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "d-happy-place",
+  "nombre": "D´happy place",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Calz. San Felipe del Agua 679, San FELIPE, Agencia Municipal de San Felipe del Agua, 68020 Oaxaca de Juárez",
+  "tel": "+52 951 408 6954",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJUyqufN0hx4URQ57Li98GuI8",
+  "activo": false,
+  "alta": "2026-12-06",
+  "lat": 17.0951126,
+  "lng": -96.7153609
+ },
+ {
+  "slug": "salon-los-pinos",
+  "nombre": "Salon Los Pinos",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Venustiano Carranza 208, Agencia Municipal de San Juan Chapultepec, 68150 Oaxaca de Juárez",
+  "tel": "+52 951 126 5888",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJgzWQAnIix4URAMcJoAc-6bk",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.0545276,
+  "lng": -96.7393666,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StilaOHx4hX-RHlkTDg6FrXBeGSLaXBoj3RZF33dyi96nvxlQ6QpCm_woXPJyxuW0S0DZ21jMX4JjzgjYqK4UBhG2z9j1a1f356uQJbmZwnHV0YoPQNJaD-r4NRqISIs3Sghij=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ShwDXaO1U4kJ9fWEmfxIQ_pNTNJtq3b8La1ue9wnImp8V3IjDNbDyqkC7KxVSL4N54rS2hWkOWOArOlgkzQiOO211nq7natjyuvJxPTWagJ0yU1K13VBG3mnxhnfP1wJe_Xk7qSQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rz2EaeqodRReEL-nvADO8b2QVuyQCGbACMRzm7h7JMZ3JhFAKOc0VwKSCmQT7ne7I6_bMKz_eoBUiQ2b8AtMijLwJg1WPbDLSTIyndBTaGPdTitSKSTYKeenYn7uGKLmxdAMwWWQ=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Salon Los Pinos es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "casa-boulevard",
+  "nombre": "Casa Boulevard",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "68000, Barrio de Jalatlaco, 68050 Oaxaca de Juárez",
+  "tel": "+52 248 183 5836",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJ0QGZJbMjx4URBQYSoXRvAuw",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.0616207,
+  "lng": -96.7141836,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S-vtqNx2l7ZIQvDsRx6w_jg3tCKPtDW5wt7C1XuZuJYBM1Nv9Xpeic959W4nH1qCZTIZW-SVRcEfXgQVGeVa01XCgQcte5rmdCAoNiuGeCvzUY9VgIdo-Ts0ZRxERomT-UPVQ4=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SC-swAg1ZeMG1c0Riz7MfgxnwEiuoQmN_2cujMiAf60lXMG_ia9UV8A1moQZwF2Z6Dwsvi7dMcKHHl_FeHq89pbzvl3PrU4Y_lA7rZdrAc6jjzo9w-K3pUGahfavaRen3O8ucakw=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Casa Boulevard es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "calantha-salon-de-eventos",
+  "nombre": "Calantha Salón de eventos",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Orquídeas Esquina Almendros, Colonia, Las Flores Sur, 71245 Oaxaca de Juárez",
+  "tel": "+52 951 110 1332",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJ5YKjhwcjx4UR4PVeJ6ENnlA",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.071548900000003,
+  "lng": -96.703335,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9kHzLjN-Z5Kysz2d1EOKfUagCeyrCRCLkjCtmSKeFNmfr2l-kw7te4_vkPEZPp_2De-M3b6ubC67ZFog6QN3MkUYWWG5vKE-oHw_oZPXFJiiUH71fClkqTSc00IGTUMjzGZUg=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWyvuYWvouxz4dr4oFZGPJEfbEKiH_5srap-Mce6z3fz8sMrVzfTpbWed7JHXh0EVQmZY24Qfbc2bBJQ5VdIUWXohV9dLgoJW19JP3IsYuMkcOavdPCZ4kVLO-wxDHzbZAjSYNGZuAebPu=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Calantha Salón de eventos es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "salon-de-eventos-atelier",
+  "nombre": "Salón De Eventos Atelier",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Calz. del Panteón 107, Centro, 68080 Oaxaca de Juárez",
+  "tel": "+52 951 644 0344",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJo89LtFkjx4URdLzzEUNCRs0",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.0621495,
+  "lng": -96.7135186,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SO-L71e1y_W-x61O9BIRhoS1CyrtJ2iLBp0FREbccU1Gg6lxxdO-iIb9hQQ40qXd0qGb8vSSXouBgBhKgOSUK2MDSIxvm6Ijd3G-Uyau_YVit95OE7ftgbOZcAQZj-O8V3rzFWi2G1dATT=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Salón De Eventos Atelier es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "grupo-luna",
+  "nombre": "Grupo Luna",
+  "tipo": "Salón de eventos",
+  "zona": "San Pablo Etla",
+  "direccion": "Francisco I. Madero, 1a Secc, 68258 San Pablo Etla",
+  "tel": "+52 951 234 7001",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJlZ9ocbYfx4URSKaHRhLoF9s",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.145141499999998,
+  "lng": -96.76226199999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QAySQKD2bnCbk1DNKyr08FZwVtc1Fn8r23g_2Wdn9hWC3Isw28DZe5BWzK118BuwJUjs_Z5zTeZuj5bXjBvlTNnyhC0bmOv-IDHd29cq-4kWpwLMBswgxJo2dXucm_Gcx7nfA5=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Grupo Luna es un salón de eventos en San Pablo Etla, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "San Pablo Etla"
+   ]
+  ]
+ },
+ {
+  "slug": "casa-benach",
+  "nombre": "Casa Benach",
+  "tipo": "Salón de eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Hidalgo 778, 1ra Secc San Pablo Etla, 68258 Oaxaca de Juárez",
+  "tel": "+52 951 228 7227",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJRVOJz-wfx4URpQdt6zn-d7A",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.1438,
+  "lng": -96.76359079999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt39VSN-UJfqq66LWJqYwzJR9mQ-Dp0Rn8Ppr6uLNFFAr-Y7-DCeBAIP_D8sfcDuJMGX1dm_5tNaDqXV0juRJuNrMoxROKlCgQqZF6-gHpb00Tm618pwLoRShpdyuG5W4EXHM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ThaW7ERq2G6k79-2Oy5a6IdTWTJW5pJ0gTKvdwVjvveDrnbti-EnsEVR8pb56vKEgUgazEZbaYN2qWMSnnvtoNkjuGFCldbSKyJOVE5mt3DAjLafmPrixDfTfvPHSPvEm95CTE=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Casa Benach es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "quinta-imperial-valley",
+  "nombre": "Quinta Imperial Valley",
+  "tipo": "Quinta para eventos",
+  "zona": "Oaxaca de Juárez",
+  "direccion": "Libramiento 500, Col del Maestro, 69006 oaxaca",
+  "tel": "+52 953 122 1215",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJM3S5NDMBxoURhugluyZ-mn8",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 17.8263236,
+  "lng": -97.7731037,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STMKRjWJnPIA3HYMTY8dPj9-7YWEsysgwqlkFbZ_IxYVqzKrkVfg_qcctTFJz__5P2sO_5tC0rCl8teLi20pv9zpI_uuVk-V3SBq_pz5H6M-SpP8PRs3iVOnSdfBTmLC09COm7=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SV4XvoTqArdRh0jWtxUpItVrGkaE9sj2krnMd3V3jCuQwKnJCbSqyXDit4WuBxcewZwYzBouGOWxmReAe5ocIhmkpZ4SIYrpM7-UZePHzLNJWkTXsa-osnIR1hyYkoOQn2YiA7kQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SG0d77yrZ6CelJJDfziKsyBUx31aCiRP6Vrka5FG5pynITlvc2riXsdq3pBzMTXc9jXv2V6_4LMerLLsJhpZ7ioKYpPjfMHKvH-jmd01HkqcHAgIweH2ssLMo9KdlCDmpHQMc=w1280-h860-k-no"
+  ],
+  "lema": "El lugar para celebrar en grande",
+  "descripcion": "Quinta Imperial Valley es un quinta para eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
+ },
+ {
+  "slug": "salon-de-eventos-quinta-real",
+  "nombre": "Salon de Eventos Quinta Real",
+  "tipo": "Quinta para eventos",
+  "zona": "Asunción Ixtaltepec",
+  "direccion": "Carr. Juchitán - Ixtepec S/N, 5ta Seccion, 70140 Asunción Ixtaltepec",
+  "tel": "+52 971 222 1991",
+  "eventos": [
+   "Bodas",
+   "XV años",
+   "Cumpleaños",
+   "Bautizos",
+   "Reuniones familiares"
+  ],
+  "facebook": "",
+  "pid": "ChIJMW1ftZmr6oUR9C4PO7Jj-5I",
+  "activo": true,
+  "alta": "2026-12-06",
+  "lat": 16.4950163,
+  "lng": -95.0484166,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjdXaemCPyxIVphyN6w2S5DA5nroePXWEHOINrkPLxWvN1xO_Xhsi9wsyJNV60oSxdFUEyuWHsAvxULYRdnva0RgX666xEocJj51afMBVqwtSYHRnogCC90S4pvh1u79mxoITBWQ=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhY2-bkGbiMMclrZjgksAhP_bOccD8o5wA6Glj8cziDE9eh5qlgM-XjRq7I1z2kz0BnVLvgNFySjpct0JpwB2e-lbc9Aww7ssS6D0xunLenEGQ88TpuNuoi_sJ7UZH7fSa-is=w1280-h860-k-no"
+  ],
+  "lema": "Tu fiesta, como la soñaste",
+  "descripcion": "Salon de Eventos Quinta Real es un quinta para eventos en Asunción Ixtaltepec, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Quinta para eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Asunción Ixtaltepec"
+   ]
+  ]
  }
 ]

@@ -143,6 +143,10 @@ def servs_home():
     cats = "".join(f'<div class="cat{" si" if n in hay else ""}">{ic(i)}<b>{n}</b><small>{(str(cuenta(n)) + (" proveedores" if cuenta(n) > 1 else " proveedor")) if n in hay else "Próximamente"}</small></div>' for i, n in CATS)
     return (f'<div class="fs-track serv-track">{cards}</div>' if cards else "") + f'<div class="cats">{cats}</div>'
 
+def og_ext(x):
+    f = (x.get("fotos") or [""])[0]
+    return f.split("=")[0] + "=w1200-h630-k-no" if f.startswith("http") else ""
+
 def servicio(v):
     fotos = v["fotos"]; tel = "".join(c for c in v["tel"] if c.isdigit())
     msg = urllib.parse.quote(f'Hola, vi {v["nombre"]} en EnQentra (enqentramx.com) y quiero cotizar para mi evento.')
@@ -181,7 +185,7 @@ def servicio(v):
 <div class="barra-wa sv"><div><b>{e(v["nombre"])}</b><span>Respuesta directa del proveedor</span></div><a class="wa-sv" href="https://wa.me/{tel}?text={msg}" target="_blank" rel="noopener">{ic("whatsapp")}Cotizar</a></div>
 {FOOT}"""
     titulo = f'{v["nombre"]} · {v["tipo"]} en {v["zona"]} | EnQentra'
-    return HEAD.format(titulo=e(titulo), desc=e(v["descripcion"][:155]), url=f'{DOMINIO}/servicios/{v["slug"]}/', extra="", og=f'{DOMINIO}/servicios/{v["slug"]}/compartir.jpg?v=' + VER) + cuerpo
+    return HEAD.format(titulo=e(titulo), desc=e(v["descripcion"][:155]), url=f'{DOMINIO}/servicios/{v["slug"]}/', extra="", og=og_ext(v) or f'{DOMINIO}/servicios/{v["slug"]}/compartir.jpg?v=' + VER) + cuerpo
 
 def lista(evs):
     evs = [x.lower().replace("xv años", "XV años") for x in evs]
@@ -285,7 +289,7 @@ def perfil(s, todos):
     titulo = f'{s["nombre"]} · {s["tipo"]} en {s["zona"]}, Oaxaca | EnQentra'
     desc = f'{s["nombre"]}: {s["tipo"].lower()} en {s["zona"]}, Oaxaca, para {evs}. Revisa ubicación y pregunta por tu fecha.'
     extra = '<meta name="robots" content="noindex,nofollow">' if s.get("demo") else ""
-    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/', extra=extra, og=f'{DOMINIO}/{s["slug"]}/compartir.jpg?v=' + VER) + cuerpo
+    return HEAD.format(titulo=e(titulo), desc=e(desc), url=f'{DOMINIO}/{s["slug"]}/', extra=extra, og=og_ext(s) or f'{DOMINIO}/{s["slug"]}/compartir.jpg?v=' + VER) + cuerpo
 
 def main():
     # Posadas: los lugares para adultos también reciben posadas
