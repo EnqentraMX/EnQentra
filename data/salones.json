@@ -8717,10 +8717,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ_zA2sGcBxoURA8XKj386QWg",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.799641299999998,
-  "lng": -97.77738509999999
+  "lng": -97.77738509999999,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TzQcvcaigCeQQnX2xT1xt1FU_FetyYP7pak6cpvdqvyuKhuV9T6foV0zti99YF9ChA8Rul6iVdJyT1Z26K_Z7QS3pWGcOUqFof4D7vjrFYx4s64h4C9ozZy6j5t5pDOJHwiJjVczdFLGMX=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEsP6OvBidiuBBpZxXX3GymebljcuCrzCFg0yDgKrO-tldbBXVqH7Et82qogAKgAAaQ6RfXnybzZPwiGhtxGA-XNKlPGdCciqzbdrB63rMZsv0Fk2IQEeA5yEYqTM4ujv8HoOiCBoxlpZJ=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Salón de eventos Gladiolas es un salón de eventos en Huajuapan de León, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Huajuapan de León"
+   ]
+  ]
  },
  {
   "slug": "mi-fiesta",
@@ -8738,10 +8762,33 @@
   ],
   "facebook": "",
   "pid": "ChIJpZ5i8uGluIURvJgNb2XCb9U",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.336336799999998,
-  "lng": -96.5949756
+  "lng": -96.5949756,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SGRNz61iUQ36D3hFnZM_aTGYystjvnHmUkhGLEe4SBsUp7mPS8yT2aGEchHON43W5Jl9H2pqudsZ87KrCpuZnvn4yYKqMu8alX1SWtP_DrY0TmLciYYSFogYH_lWNI0jUXcIm5=w1280-h860-k-no"
+  ],
+  "lema": "Celebra con los tuyos",
+  "descripcion": "Mi Fiesta es un salón de eventos en Miahuatlán, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Miahuatlán"
+   ]
+  ]
  },
  {
   "slug": "hacienda-piedra-azul",
@@ -8759,10 +8806,34 @@
   ],
   "facebook": "",
   "pid": "ChIJzYXzAVAkx4URIbsnAlHW-jE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0525627,
-  "lng": -96.6312055
+  "lng": -96.6312055,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SyWgi9ItuJG7OZD17NKt2V6Vf2aOY4u3CY-UTQojUWETowYggjX8EfhgV0mGPTTWUeWMAC3SL6H_S58ut6HQlWrYJFkRe9pcYRVqxEyP2TQzHMcpdSP8dK3efR2kNgut-sYbM=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RpD1OS5WyDneIV2GxAgvAuuXVPHLahJPPwdVlXRkwWBNlvBkMCCaqy5tR1Bc3pbRK-axDCyLwLTc0HL-I72QyY-3RId4o5YmAFj5tkGzDGmP_HyksRSO8CycwZMWbY7FVnLPAJeg=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Hacienda Piedra Azul es un salón de eventos en Santa María del Tule, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Santa María del Tule"
+   ]
+  ]
  },
  {
   "slug": "luna-dorada",
@@ -8780,10 +8851,35 @@
   ],
   "facebook": "",
   "pid": "ChIJZdO8nwYfx4URZObmQi67_Zo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.1003002,
-  "lng": -96.7665485
+  "lng": -96.7665485,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPS6ZRLIewAhO_Zl7BSeqjTBZSzUzIo4lhB27ndvtcEw1eWg-Qj2TfFebRgxVNqhldOpvUQrIwP9872FKj5y14QIoRdUlIwfFOJ7Hfw-WdqWLRJ9gxE02EZT8UCEjzZXWmFggn=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjOTS6g7gtFSACSAjlHfws5kXCOhvlRowmwbYYTTnI69kDzvWmssQr4h9khR7Ak1xc7NfXbbQuWAepCHvSWqlIDetNhVEKPXeo5vRzIpoiMBlgg4u-oCq0MtrbygIETI6OyiXo=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROlLvy5xAuaMUsHunhlcyxlgXvMhFlM3wGVRlbfKq_TH5ZsZhKXwOUFXy-iFRZQRqt13mQ_mQvhNOLbGLxLhAaMeZzqE0oE7CTNHpS0pxiY2M6vOZkXI6EybZNUbADmZ0VBncw=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Luna Dorada es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "el-jardin-de-los-abuelos",
@@ -8801,10 +8897,35 @@
   ],
   "facebook": "",
   "pid": "ChIJHTT1AdIfx4URN0-SqPYulv4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.0913379,
-  "lng": -96.7619203
+  "lng": -96.7619203,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-30HxmVQFU04uZUbNe4anHGmp4Xc9WNYB4WePERdb9pSlbd1_y4ri-BJDWNh3us9S1gGHiXbhSAnlQWh3Bl-z7wS2h3Lu8RpWdIX3AuSyBvUktxjdvu8RDsABVXHl3nMXPp6T3Mf0WqFt=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyyxjyQkk8ym-K1TajWIhZgic0bMjGHx0IS2XfzcITPRofpMgv62cUq5dM_6Sm99CNEwDBolphxEDfi5zZHVashlxWoeEdfsNcKXldE7zLFlPRW9vQ9sLscwVQmoNInHEvWw8=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNoyh4zgwlYFx5PPz1bbcvgQmSz9iazhdx1MlBcvNuPdEHQxe_OiykaDQb4bASf9XIIuvtKf-003N5bqFVGAKFbVa1LyK1FeKq66-K9TaJ_8TG3ogOzyb8RvcGeagYv1prEfRIhvzshIvy=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "El Jardin de los Abuelos es un jardín de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Jardín de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "casa-cantarranas",
@@ -8822,10 +8943,33 @@
   ],
   "facebook": "",
   "pid": "ChIJ73yGbSMVx4URHKSwPtK9vpo",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.8608096,
-  "lng": -96.7860299
+  "lng": -96.7860299,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIyGZt2hVj0P-cZC8p4QabrQao-9zDWJQyqun-VjMnshay517SJF1-97l53j6nSHMpxbBGhzEqM8Prs9bJuyXZOnDpyVTfdlod1baRHWSYE7v7YkBuB4aq_Rz3pJoMUwogtdIJtA=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Casa Cantarranas es un salón de eventos en Zimatlán de Álvarez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Zimatlán de Álvarez"
+   ]
+  ]
  },
  {
   "slug": "casa2lagos",
@@ -8843,10 +8987,34 @@
   ],
   "facebook": "",
   "pid": "ChIJ1dc7A68Yx4URnZDnbwEqOGE",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 17.073624,
-  "lng": -96.761731
+  "lng": -96.761731,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCaoh9sD0zwWEa68niCTIsKjMYcrB-0oXePIjxwYdL4-lgj3QV-GfxSfwaDZ1lzHS1vTc1c4q9I3pzn1rFCvJ5GhvwPs4EDxz-4aDP_RnqsmXiRGqoaJw0EjTBN61U-lggIa_8vw=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6YmOAZHIvz-jCeSTWQvzPP2NeozZbTnWG5hwlXQtychqdzHBqaoKY3mLnX-PlUjeNJdw-1C7sqcryLh3ZLttC6QttKO0lkQ54Syxz-NRpJT2q9p7XlmnYQ8-NiMmqMq47ZX4X=w1280-h860-k-no"
+  ],
+  "lema": "Espacio para tus mejores momentos",
+  "descripcion": "Casa2Lagos es un salón de eventos en Oaxaca de Juárez, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "Oaxaca de Juárez"
+   ]
+  ]
  },
  {
   "slug": "salon-ulloa",
@@ -8864,10 +9032,34 @@
   ],
   "facebook": "",
   "pid": "ChIJQ7SsTLGq6oUR_FKtrMSnPI4",
-  "activo": false,
+  "activo": true,
   "alta": "2026-12-06",
   "lat": 16.4812836,
-  "lng": -95.0441161
+  "lng": -95.0441161,
+  "fotos": [
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SskDSkJ2rviBk72PNYJT2nlCir9eIEnRZlvRZif-R3ze3MAXTKt7QierhKvgVDI-hLpgdrge0uIZ7Qm9NzwfwIXGy_DOHm1dhH__eKvQnS2ZblcOYUXDXzQORegIn5pSI9YtIN=w1280-h860-k-no",
+   "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROV9D4vGC7Y9dyg2u-tTickgDLDEAef8-zPtGspDCfIZPODVFRrkpPbhVm1305fEy7qB_kVSGjpK3UaeI6ORAetX7_Rl9ylfpNq4M2LNkWQbvG2aiSQtlUPPisMTBL-u2m74PVrg=w1280-h860-k-no"
+  ],
+  "lema": "Hecho para festejar",
+  "descripcion": "Salón Ulloa es un salón de eventos en El Espinal, Oaxaca, para bodas, XV años, cumpleaños, bautizos, posadas y reuniones familiares. Elige tu fecha en el calendario y escríbeles directo por WhatsApp para conocer paquetes, precios y capacidad.",
+  "datos": [
+   [
+    "todos",
+    "Salón de eventos"
+   ],
+   [
+    "usuarios",
+    "Eventos sociales y familiares"
+   ],
+   [
+    "calendario",
+    "Pregunta por tu fecha por WhatsApp"
+   ],
+   [
+    "pin",
+    "El Espinal"
+   ]
+  ]
  },
  {
   "slug": "salon-de-eventos-la-herencia",
