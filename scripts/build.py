@@ -60,7 +60,7 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=12"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=13"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
@@ -190,7 +190,7 @@ def servicio(v):
 <div class="candado">{ic("candado")}<b>Fotos próximamente</b><span>Se publican cuando el proveedor activa su perfil</span></div></div></div>'''
     else:
         cabeza = None; bloqueo = ""
-    cuerpo = f"""<body data-pagina="servicio">{SPRITE}{NAV}
+    cuerpo = f"""<body data-pagina="servicio" data-cat="{e(v["categoria"])}" data-tipo="{e(v["tipo"])}">{SPRITE}{NAV}
 {cabeza or f'''<section class="p-gal"><div class="pg-track n{min(len(fotos),5)}" id="pg">{"".join(f'<a href="{e(u)}" data-lb><img src="{e(u)}" alt="{e(v["nombre"])}, foto {i+1}"{"" if i == 0 else ' loading="lazy"'}></a>' for i, u in enumerate(fotos))}</div>
 <span class="pg-cont"><b id="pg-n">1</b>/<span id="pg-t">{len(fotos)}</span></span><button class="pg-todas" type="button">{ic("camara","ic mini")}Ver las {len(fotos)} fotos</button></section>
 <section class="p-cab"><div class="wrap"><div class="migas"><a href="/">Inicio</a> / <a href="/#servicios">Servicios</a> / {e(v["categoria"])}</div>

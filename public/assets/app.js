@@ -299,7 +299,36 @@ function cotizador(){
   [inv,fe].forEach(x=>x.addEventListener('input',calc)); calc();
   document.getElementById('cz-wa').addEventListener('click',()=>{try{cuenta(location.pathname.split('/')[2],'wa')}catch(e){}});
 }
+function tira(){
+  const b=document.body, pag=b.dataset.pagina; if(pag!=='perfil'&&pag!=='servicio') return;
+  if(pag==='servicio'&&!document.querySelector('.wa-flot')){const a=document.querySelector('.wa-sv'); if(a){document.body.insertAdjacentHTML('beforeend',`<a class="wa-flot" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp">${icon('whatsapp')}</a>`);}}
+  const llave='enq-tira-'+location.pathname; try{if(localStorage.getItem(llave)) return;}catch(e){}
+  const t=((b.dataset.tipo||'')+' '+(b.dataset.cat||'')).toLowerCase(), tp=(b.dataset.tipo||'').toLowerCase();
+  const F=pag==='perfil'?['¿Tienes un evento? Contáctanos','Aparta tu fecha antes de que se ocupe','Pregunta por tu fecha sin compromiso','Cotiza directo con el salón']
+    :/banquet|taquiza|comida|cocina|buffet|catering|cazuela/.test(tp)?['El mejor sabor para tu evento','Tus invitados hablarán de la comida','Cotiza tu menú sin compromiso']
+    :/snack|barra|dulce|postre|pastel/.test(t)?['Sorprende a tus invitados','Dale un toque dulce a tu fiesta','Tus invitados lo van a amar']
+    :/banquet|taquiza|comida|cocina|buffet|catering|snack/.test(t)?['El mejor sabor para tu evento','Tus invitados hablarán de la comida','Cotiza tu menú sin compromiso']
+    :/decora|globo|flor/.test(t)?['Hacemos realidad tu idea','Que tu fiesta luzca espectacular']
+    :/mobiliario|carpa|renta/.test(t)?['Todo listo para tu evento','Mobiliario elegante para tu fiesta']
+    :['¿Tienes un evento? Contáctanos','Cotiza sin compromiso'];
+  const frase=F[Math.floor(Math.random()*F.length)];
+  let hecho=false;
+  function sale(){
+    if(hecho||scrollY<220) return; hecho=true; removeEventListener('scroll',sale);
+    try{localStorage.setItem(llave,'1');}catch(e){}
+    const fl=document.querySelector('.wa-flot'); if(fl) fl.classList.add('ver');
+    const ref=document.querySelector('.wa-flot,.wa-sv,.barra-wa a');
+    const el=document.createElement('a'); el.className='tira'; el.target='_blank'; el.rel='noopener';
+    el.href=(ref&&ref.href)||'#'; el.innerHTML=`<span>${frase}</span><b>Escríbenos ${icon('whatsapp','ic mini')}</b>`;
+    document.body.appendChild(el);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('abre')));
+    setTimeout(()=>{el.classList.remove('abre'); el.classList.add('cierra'); setTimeout(()=>el.remove(),700);},3100);
+  }
+  addEventListener('scroll',sale,{passive:true});
+  if(pag==='servicio') addEventListener('scroll',()=>{const fl=document.querySelector('.wa-flot'); if(fl){const a=document.querySelector('.wa-sv'); if(a) fl.href=a.href; fl.classList.toggle('ver',scrollY>300);}},{passive:true});
+}
 document.addEventListener('DOMContentLoaded',async()=>{
+  setTimeout(tira,0);
   document.querySelectorAll('[data-ventas-s]').forEach(a=>a.href=ventasLink('Hola, doy servicios para eventos y quiero anunciarme en EnQentra.'));
   if(document.body.dataset.pagina==='perfil') rastrea();
   if(document.body.dataset.pagina==='perfil') await aplicaPanel();
