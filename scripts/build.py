@@ -60,14 +60,14 @@ HEAD = """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="/assets/marca.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=13"></head>"""
+<link rel="stylesheet" href="/assets/style.css?v=14"></head>"""
 
 NAV = """<header class="nav"><div class="wrap"><a href="/" class="logo" aria-label="EnQentra inicio">%s<span class="wm">en<b>q</b>entra</span><small>OAXACA</small></a>
 <nav><a href="/#salones">Salones</a><a href="/#como">Cómo funciona</a><a href="/#duenos" class="cta">¿Tienes un salón?</a></nav></div></header>""" % MARCA
 
 FOOT = """<footer><div class="wrap"><a href="/" class="logo">%s<span class="wm">en<b>q</b>entra</span></a>
 <span>Salones, jardines y quintas para tu evento en Oaxaca · © 2026 EnQentra</span></div></footer>
-<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=17"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
+<script>window.ENQ_WA="%s";</script><script src="/assets/app.js?v=18"></script></body></html>""" % (MARCA.replace("enqG","enqG2").replace("enqB","enqB2"), WA_VENTAS)
 
 ADORNO = '<div class="navidad" aria-hidden="true"></div><div class="luces" aria-hidden="true"></div>'
 

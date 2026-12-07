@@ -723,7 +723,7 @@ body[data-pagina="servicio"] .p-cuerpo{padding-top:30px}
   background:var(--noche,#1E1512);color:var(--crema,#F3EBDF);box-shadow:0 14px 34px -10px rgba(30,21,18,.55);
   clip-path:inset(0 0 0 100% round 999px);opacity:0;transition:clip-path .75s cubic-bezier(.22,.8,.2,1),opacity .4s;white-space:nowrap;text-decoration:none}
 .tira span{font-family:var(--display,"Instrument Serif",serif);font-size:1.12rem;line-height:1.05;letter-spacing:.005em}
-.tira b{font-family:var(--texto,Manrope,sans-serif);font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cempa,#E8A23B);display:flex;align-items:center;gap:5px}
+.tira b{font-family:var(--texto,Manrope,sans-serif);font-size:.74rem;font-weight:700;letter-spacing:.02em;max-width:68vw;overflow:hidden;text-overflow:ellipsis;color:var(--cempa,#E8A23B);display:flex;align-items:center;gap:5px}
 .tira b .ic{width:13px;height:13px}
 .tira::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--cempa,#E8A23B);border-radius:3px}
 .tira.abre{clip-path:inset(0 0 0 0 round 999px 0 0 999px);opacity:1}

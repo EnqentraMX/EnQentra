@@ -311,7 +311,14 @@ function tira(){
     :/decora|globo|flor/.test(t)?['Hacemos realidad tu idea','Que tu fiesta luzca espectacular']
     :/mobiliario|carpa|renta/.test(t)?['Todo listo para tu evento','Mobiliario elegante para tu fiesta']
     :['¿Tienes un evento? Contáctanos','Cotiza sin compromiso'];
-  const frase=F[Math.floor(Math.random()*F.length)];
+  const C=pag==='perfil'?['Será un gusto recibirte','Te esperamos con gusto','Celebra con nosotros','Hagamos tu evento inolvidable']
+    :/banquet|taquiza|comida|cocina|buffet|catering|cazuela/.test(tp)?['Será un gusto atenderte','Cocinamos para ti','Con todo el sazón para tu fiesta']
+    :/snack|barra|dulce|postre|pastel/.test(t)?['Será un gusto endulzar tu fiesta','Será un gusto atenderte','Hecho con mucho cariño']
+    :/decora|globo|flor/.test(t)?['Será un gusto decorar tu fiesta','Creamos momentos para ti']
+    :/mobiliario|carpa|renta/.test(t)?['Será un gusto atenderte','A tus órdenes para tu evento']
+    :['Será un gusto atenderte'];
+  const pick=a=>a[Math.floor(Math.random()*a.length)], frase=pick(F), cierre=pick(C);
+  const nom=((window.SALON&&window.SALON.nombre)||(window.PROV&&window.PROV.nombre)||(document.querySelector('h1')||{}).textContent||'').trim();
   let hecho=false;
   function sale(){
     if(hecho||scrollY<220) return; hecho=true; removeEventListener('scroll',sale);
@@ -319,7 +326,7 @@ function tira(){
     const fl=document.querySelector('.wa-flot'); if(fl) fl.classList.add('ver');
     const ref=document.querySelector('.wa-flot,.wa-sv,.barra-wa a');
     const el=document.createElement('a'); el.className='tira'; el.target='_blank'; el.rel='noopener';
-    el.href=(ref&&ref.href)||'#'; el.innerHTML=`<span>${frase}</span><b>Escríbenos ${icon('whatsapp','ic mini')}</b>`;
+    el.href=(ref&&ref.href)||'#'; el.innerHTML=`<span>${frase}</span><b>${cierre}${nom?' · '+nom:''}</b>`;
     document.body.appendChild(el);
     requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('abre')));
     setTimeout(()=>{el.classList.remove('abre'); el.classList.add('cierra'); setTimeout(()=>el.remove(),700);},3100);
